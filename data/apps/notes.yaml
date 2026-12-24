@@ -7,3 +7,14 @@ install:
     cask: notes-better
   - method: download
     url: https://github.com/nuttyartist/notes/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:27:33Z"
+  release_tag: v2.3.1
+  source_url: https://github.com/nuttyartist/notes/releases/download/v2.3.1/Notes.2.3.1.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 137755805
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

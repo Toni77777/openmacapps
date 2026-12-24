@@ -7,3 +7,13 @@ install:
     cask: thaw
   - method: download
     url: https://github.com/thaw-app/Thaw/releases
+bundle:
+  checked_at: "2026-12-24T22:27:49Z"
+  release_tag: 3.0.2
+  source_url: https://github.com/thaw-app/Thaw/releases/download/3.0.2/Thaw.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 42555225
+  architectures:
+    - arm64
+  min_macos: "27.0"

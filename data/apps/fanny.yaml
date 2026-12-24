@@ -7,3 +7,13 @@ install:
     cask: fanny
   - method: download
     url: https://github.com/DanielStormApps/Fanny/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:27:21Z"
+  release_tag: 26.2.0
+  source_url: https://github.com/DanielStormApps/Fanny/releases/download/26.2.0/Fanny_26-2-0.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 12838387
+  architectures:
+    - arm64
+  min_macos: "27.0"

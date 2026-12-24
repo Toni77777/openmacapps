@@ -7,3 +7,14 @@ install:
     cask: notational-velocity
   - method: download
     url: https://github.com/scrod/nv/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:27:31Z"
+  release_tag: v2.5.2
+  source_url: https://github.com/scrod/nv/releases/download/v2.5.2/NotationalVelocity-2.5.2.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 7049111
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.5"

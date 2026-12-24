@@ -7,3 +7,14 @@ install:
     cask: swiftbar
   - method: download
     url: https://github.com/swiftbar/SwiftBar/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:27:48Z"
+  release_tag: v2.1.1
+  source_url: https://github.com/swiftbar/SwiftBar/releases/download/v2.1.1/SwiftBar.v2.1.1.b597.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 7069361
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

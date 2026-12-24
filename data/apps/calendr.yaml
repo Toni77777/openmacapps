@@ -7,3 +7,14 @@ install:
     cask: calendr
   - method: download
     url: https://github.com/pakerwreah/Calendr/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:27:19Z"
+  release_tag: v1.26.6
+  source_url: https://github.com/pakerwreah/Calendr/releases/download/v1.26.6/Calendr.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 16277667
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "15.0"

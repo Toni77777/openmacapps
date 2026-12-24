@@ -7,3 +7,14 @@ install:
     cask: trex
   - method: download
     url: https://github.com/amebalabs/TRex/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:28:10Z"
+  release_tag: v2.1.0
+  source_url: https://github.com/amebalabs/TRex/releases/download/v2.1.0/TRex-2.1.0.zip
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 27423106
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.0"

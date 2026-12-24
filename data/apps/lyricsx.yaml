@@ -7,3 +7,14 @@ install:
     cask: lyricsx
   - method: download
     url: https://github.com/ddddxxx/LyricsX/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:27:27Z"
+  release_tag: v1.6.3
+  source_url: https://github.com/ddddxxx/LyricsX/releases/download/v1.6.3/LyricsX_1.6.3%2B2351.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 41318602
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.11"

@@ -7,3 +7,14 @@ install:
     cask: menumeters
   - method: download
     url: https://github.com/yujitach/MenuMeters/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:27:30Z"
+  release_tag: 2.1.7
+  source_url: https://github.com/yujitach/MenuMeters/releases/download/2.1.7/MenuMeters_2.1.7.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 4415222
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"
