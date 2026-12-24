@@ -15,6 +15,7 @@ import {
   parseFilters,
   serializeFilters,
 } from "@/lib/catalogue";
+import type { Subcategory } from "@/lib/subcategories";
 import { AppList } from "./app-list";
 import styles from "./catalogue.module.css";
 import { Glyph } from "./glyph";
@@ -23,6 +24,8 @@ interface CatalogueProps {
   entries: Entry[];
   /** The facets that make sense on this page. */
   facets: readonly Facet[];
+  /** Splits the list under these headings. Missing: one list. */
+  groups?: Subcategory[];
 }
 
 /**
@@ -38,7 +41,7 @@ export function Catalogue(props: CatalogueProps) {
 }
 
 /** Keeps the filters in the URL, so that a filtered list can be shared and survives "Back". */
-function FilteredCatalogue({ entries, facets }: CatalogueProps) {
+function FilteredCatalogue({ entries, facets, groups }: CatalogueProps) {
   const searchParams = useSearchParams();
   const [filters, setFilters] = useState(() =>
     parseFilters(searchParams.toString(), facetOptions(entries)),
@@ -61,7 +64,15 @@ function FilteredCatalogue({ entries, facets }: CatalogueProps) {
     ownSearch.current = search;
   }, [searchParams, entries]);
 
-  return <CatalogueView entries={entries} facets={facets} filters={filters} onChange={update} />;
+  return (
+    <CatalogueView
+      entries={entries}
+      facets={facets}
+      groups={groups}
+      filters={filters}
+      onChange={update}
+    />
+  );
 }
 
 interface CatalogueViewProps extends CatalogueProps {
@@ -70,7 +81,7 @@ interface CatalogueViewProps extends CatalogueProps {
   onChange?: (filters: Filters) => void;
 }
 
-function CatalogueView({ entries, facets, filters, onChange }: CatalogueViewProps) {
+function CatalogueView({ entries, facets, groups, filters, onChange }: CatalogueViewProps) {
   const options = facetOptions(entries);
   const visible = filterEntries(entries, filters);
   const isFiltered = filters.query.trim() !== "" || facets.some((facet) => filters[facet].length > 0);
@@ -100,12 +111,28 @@ function CatalogueView({ entries, facets, filters, onChange }: CatalogueViewProp
           : `${entries.length} apps, most starred first`}
       </p>
       {visible.length > 0 ? (
-        <AppList entries={visible} />
+        <Groups entries={visible} groups={groups} />
       ) : (
         <p className={styles.empty}>No app matches. Try fewer filters or a shorter search.</p>
       )}
     </>
   );
+}
+
+function Groups({ entries, groups }: { entries: Entry[]; groups?: Subcategory[] }) {
+  if (!groups) return <AppList entries={entries} />;
+  return groups.map(({ id, name }) => {
+    const members = entries.filter((entry) => entry.subcategory === id);
+    if (members.length === 0) return null;
+    return (
+      <section key={id} id={id} className={styles.group}>
+        <h2>
+          {name} <span className={styles.count}>{members.length}</span>
+        </h2>
+        <AppList entries={members} />
+      </section>
+    );
+  });
 }
 
 interface FacetMenuProps {

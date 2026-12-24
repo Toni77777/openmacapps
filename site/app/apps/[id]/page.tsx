@@ -5,7 +5,7 @@ import { AppIcon } from "@/components/app-icon";
 import { AppList } from "@/components/app-list";
 import { CopyButton } from "@/components/copy-button";
 import { getApp, getAppIds } from "@/lib/apps";
-import { valueLabel } from "@/lib/catalogue";
+import { type Entry, valueLabel } from "@/lib/catalogue";
 import { getEntries } from "@/lib/entries";
 import { REPOSITORY_URL } from "@/lib/site";
 import type { InstallMethod } from "@/lib/types";
@@ -32,9 +32,15 @@ export default async function AppPage({ params }: PageProps<"/apps/[id]">) {
   const app = getApp((await params).id);
   const category = valueLabel("category", app.category);
   const categoryUrl = `/categories/${app.category}/`;
-  const related = getEntries()
-    .filter((entry) => entry.category === app.category && entry.id !== app.id)
-    .slice(0, RELATED_APPS);
+  const others = getEntries().filter(
+    (entry) => entry.category === app.category && entry.id !== app.id,
+  );
+  // Closest first: the same subcategory, then the rest of the category.
+  const isClose = (entry: Entry) => entry.subcategory === app.subcategory;
+  const related = [...others.filter(isClose), ...others.filter((entry) => !isClose(entry))].slice(
+    0,
+    RELATED_APPS,
+  );
 
   return (
     <article>

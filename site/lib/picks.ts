@@ -15,7 +15,7 @@ export const SMALL_MENU_BAR_APPS: Collection = {
   title: "Small apps for the menu bar",
   description: "Native menu bar apps that take up less than 10 MB.",
   includes: (entry) =>
-    entry.category === "menu-bar" &&
+    entry.isMenuBarApp &&
     entry.runtime === "native" &&
     entry.sizeBytes !== null &&
     entry.sizeBytes < SMALL_BYTES,

@@ -14,7 +14,9 @@ function entry(id: string, values: Partial<Entry> = {}): Entry {
     stars: null,
     sizeBytes: null,
     framework: null,
-    category: "menu-bar",
+    category: "system",
+    subcategory: "displays",
+    isMenuBarApp: true,
     runtime: "native",
     license: "MIT",
     status: "active",
@@ -43,7 +45,7 @@ test("small menu bar apps need a measured size below the limit", () => {
   assert.equal(includes({ sizeBytes: 10_000_000 }), false);
   assert.equal(includes({ sizeBytes: null }), false);
   assert.equal(includes({ sizeBytes: 1, runtime: "electron" }), false);
-  assert.equal(includes({ sizeBytes: 1, category: "notes" }), false);
+  assert.equal(includes({ sizeBytes: 1, isMenuBarApp: false }), false);
 });
 
 test("an app without its own icon gets the icon of its category", () => {

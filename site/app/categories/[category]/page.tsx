@@ -5,6 +5,7 @@ import { PageHeading } from "@/components/page-heading";
 import { FACETS, valueLabel } from "@/lib/catalogue";
 import { CATEGORY_IDS } from "@/lib/categories";
 import { getEntries } from "@/lib/entries";
+import { getSubcategories } from "@/lib/subcategories";
 
 const OTHER_FACETS = FACETS.filter((facet) => facet !== "category");
 
@@ -29,7 +30,7 @@ export default async function CategoryPage({ params }: PageProps<"/categories/[c
   return (
     <>
       <PageHeading title={valueLabel("category", category)} />
-      <Catalogue entries={entries} facets={OTHER_FACETS} />
+      <Catalogue entries={entries} facets={OTHER_FACETS} groups={getSubcategories(category)} />
     </>
   );
 }
