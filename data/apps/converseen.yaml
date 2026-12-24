@@ -1,0 +1,7 @@
+name: Converseen
+description: Converts, resizes, rotates and renames many images at once.
+category: photo
+repository: https://github.com/Faster3ck/Converseen
+install:
+  - method: download
+    url: https://converseen.fasterland.net/download-for-macos/

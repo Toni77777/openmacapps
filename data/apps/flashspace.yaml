@@ -1,0 +1,9 @@
+name: FlashSpace
+description: Switches between virtual workspaces without the macOS animation.
+category: utilities
+repository: https://github.com/wojciech-kulik/FlashSpace
+install:
+  - method: homebrew
+    cask: flashspace
+  - method: download
+    url: https://github.com/wojciech-kulik/FlashSpace/releases/latest

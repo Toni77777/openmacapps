@@ -1,0 +1,9 @@
+name: QLMarkdown
+description: Shows formatted Markdown files in Quick Look.
+category: utilities
+repository: https://github.com/sbarex/QLMarkdown
+install:
+  - method: homebrew
+    cask: qlmarkdown
+  - method: download
+    url: https://github.com/sbarex/QLMarkdown/releases/latest

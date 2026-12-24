@@ -1,0 +1,9 @@
+name: Mixxx
+description: Mixes music live as DJ software, with support for DJ controllers.
+category: audio
+repository: https://github.com/mixxxdj/mixxx
+install:
+  - method: homebrew
+    cask: mixxx
+  - method: download
+    url: https://www.mixxx.org/

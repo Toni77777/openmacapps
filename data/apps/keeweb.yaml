@@ -1,0 +1,9 @@
+name: KeeWeb
+description: Password manager for KeePass files, stored locally or in the cloud.
+category: security
+repository: https://github.com/keeweb/keeweb
+install:
+  - method: homebrew
+    cask: keeweb
+  - method: download
+    url: https://github.com/keeweb/keeweb/releases/latest

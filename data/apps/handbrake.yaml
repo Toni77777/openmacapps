@@ -1,0 +1,9 @@
+name: HandBrake
+description: Converts video files and discs to modern formats.
+category: video
+repository: https://github.com/HandBrake/HandBrake
+install:
+  - method: homebrew
+    cask: handbrake-app
+  - method: download
+    url: https://handbrake.fr/

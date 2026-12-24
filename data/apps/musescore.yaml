@@ -1,0 +1,9 @@
+name: MuseScore Studio
+description: Writes, plays and prints sheet music.
+category: audio
+repository: https://github.com/musescore/MuseScore
+install:
+  - method: homebrew
+    cask: musescore
+  - method: download
+    url: https://github.com/musescore/MuseScore/releases/latest

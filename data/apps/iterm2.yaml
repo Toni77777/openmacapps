@@ -1,0 +1,9 @@
+name: iTerm2
+description: Terminal with split panes, search and profiles.
+category: developer
+repository: https://github.com/gnachman/iTerm2
+install:
+  - method: homebrew
+    cask: iterm2
+  - method: download
+    url: https://iterm2.com/

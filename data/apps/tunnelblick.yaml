@@ -1,0 +1,9 @@
+name: Tunnelblick
+description: Connects to OpenVPN servers.
+category: security
+repository: https://github.com/Tunnelblick/Tunnelblick
+install:
+  - method: homebrew
+    cask: tunnelblick
+  - method: download
+    url: https://www.tunnelblick.net/

@@ -1,0 +1,9 @@
+name: Loop
+description: Arranges windows with a radial menu and keyboard shortcuts.
+category: utilities
+repository: https://github.com/MrKai77/Loop
+install:
+  - method: homebrew
+    cask: loop
+  - method: download
+    url: https://github.com/MrKai77/Loop/releases/latest

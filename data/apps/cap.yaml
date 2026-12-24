@@ -1,6 +1,6 @@
 name: Cap
 description: Records the screen, edits the recording and shares it with a link.
-category: screenshots
+category: video
 repository: https://github.com/CapSoftware/Cap
 install:
   - method: homebrew

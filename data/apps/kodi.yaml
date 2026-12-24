@@ -1,0 +1,9 @@
+name: Kodi
+description: Media centre for films, TV shows, music and photos.
+category: video
+repository: https://github.com/xbmc/xbmc
+install:
+  - method: homebrew
+    cask: kodi
+  - method: download
+    url: https://kodi.tv/

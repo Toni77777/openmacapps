@@ -20,7 +20,22 @@
     },
     "category": {
       "description": "The one category that fits best.",
-      "enum": ["notes", "tasks", "screenshots", "menu-bar"]
+      "enum": [
+        "notes",
+        "tasks",
+        "documents",
+        "photo",
+        "design",
+        "video",
+        "audio",
+        "screenshots",
+        "files",
+        "internet",
+        "security",
+        "menu-bar",
+        "utilities",
+        "developer"
+      ]
     },
     "repository": {
       "description": "Public GitHub repository, without a trailing slash or .git.",

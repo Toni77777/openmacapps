@@ -1,0 +1,9 @@
+name: Zulip
+description: Desktop client for Zulip, a team chat organised by topics.
+category: internet
+repository: https://github.com/zulip/zulip-desktop
+install:
+  - method: homebrew
+    cask: zulip
+  - method: download
+    url: https://github.com/zulip/zulip-desktop/releases/latest

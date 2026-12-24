@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: TeXstudio
+description: Edits LaTeX documents with a built-in PDF viewer.
+category: documents
+repository: https://github.com/texstudio-org/texstudio
+install:
+  - method: download
+    url: https://github.com/texstudio-org/texstudio/releases/latest

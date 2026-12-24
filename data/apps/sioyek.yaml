@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: Sioyek
+description: Views PDF files, with features for research papers and textbooks.
+category: documents
+repository: https://github.com/ahrm/sioyek
+install:
+  - method: download
+    url: https://github.com/ahrm/sioyek/releases/latest

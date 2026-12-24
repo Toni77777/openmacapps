@@ -1,0 +1,9 @@
+name: CotEditor
+description: Edits plain text and code in a native Mac interface.
+category: developer
+repository: https://github.com/coteditor/CotEditor
+install:
+  - method: homebrew
+    cask: coteditor
+  - method: download
+    url: https://github.com/coteditor/CotEditor/releases/latest

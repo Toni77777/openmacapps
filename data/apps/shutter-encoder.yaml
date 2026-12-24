@@ -1,0 +1,9 @@
+name: Shutter Encoder
+description: Converts video, audio and image files, including professional video formats.
+category: video
+repository: https://github.com/paulpacifico/shutter-encoder
+install:
+  - method: homebrew
+    cask: shutter-encoder
+  - method: download
+    url: https://www.shutterencoder.com/

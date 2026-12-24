@@ -1,0 +1,9 @@
+name: OrcaSlicer
+description: Prepares 3D models for printers of many brands and helps calibrate them.
+category: design
+repository: https://github.com/OrcaSlicer/OrcaSlicer
+install:
+  - method: homebrew
+    cask: orcaslicer
+  - method: download
+    url: https://github.com/OrcaSlicer/OrcaSlicer/releases/latest

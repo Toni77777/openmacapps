@@ -1,0 +1,9 @@
+name: BlockBlock
+description: Alerts you when software installs itself to run permanently.
+category: security
+repository: https://github.com/objective-see/BlockBlock
+install:
+  - method: homebrew
+    cask: blockblock
+  - method: download
+    url: https://github.com/objective-see/BlockBlock/releases/latest

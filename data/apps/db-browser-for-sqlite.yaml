@@ -1,0 +1,9 @@
+name: DB Browser for SQLite
+description: Creates, searches and edits SQLite database files.
+category: developer
+repository: https://github.com/sqlitebrowser/sqlitebrowser
+install:
+  - method: homebrew
+    cask: db-browser-for-sqlite
+  - method: download
+    url: https://github.com/sqlitebrowser/sqlitebrowser/releases/latest

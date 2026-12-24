@@ -1,0 +1,9 @@
+name: Signal
+description: Sends end-to-end encrypted messages and makes calls.
+category: internet
+repository: https://github.com/signalapp/Signal-Desktop
+install:
+  - method: homebrew
+    cask: signal
+  - method: download
+    url: https://signal.org/

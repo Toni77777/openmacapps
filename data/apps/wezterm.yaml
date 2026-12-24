@@ -1,0 +1,9 @@
+name: WezTerm
+description: Terminal and multiplexer that is configured in Lua.
+category: developer
+repository: https://github.com/wezterm/wezterm
+install:
+  - method: homebrew
+    cask: wezterm
+  - method: download
+    url: https://github.com/wezterm/wezterm/releases/latest

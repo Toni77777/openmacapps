@@ -1,0 +1,9 @@
+name: VLC media player
+description: Plays most video and audio files, discs and network streams.
+category: video
+repository: https://github.com/videolan/vlc
+install:
+  - method: homebrew
+    cask: vlc
+  - method: download
+    url: https://www.videolan.org/vlc/

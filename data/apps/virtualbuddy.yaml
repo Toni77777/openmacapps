@@ -1,0 +1,9 @@
+name: VirtualBuddy
+description: Runs macOS virtual machines on Apple Silicon.
+category: utilities
+repository: https://github.com/insidegui/VirtualBuddy
+install:
+  - method: homebrew
+    cask: virtualbuddy
+  - method: download
+    url: https://github.com/insidegui/VirtualBuddy/releases/latest

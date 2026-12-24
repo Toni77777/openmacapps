@@ -1,0 +1,9 @@
+name: Hammerspoon
+description: Automates macOS with Lua scripts.
+category: utilities
+repository: https://github.com/Hammerspoon/hammerspoon
+install:
+  - method: homebrew
+    cask: hammerspoon
+  - method: download
+    url: https://github.com/Hammerspoon/hammerspoon/releases/latest

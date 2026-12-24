@@ -1,6 +1,6 @@
 name: QuickRecorder
 description: Records the screen, a window, an app or system sound.
-category: screenshots
+category: video
 repository: https://github.com/lihaoyun6/QuickRecorder
 install:
   - method: homebrew

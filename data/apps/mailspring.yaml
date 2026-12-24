@@ -1,0 +1,9 @@
+name: Mailspring
+description: Email client for several accounts, with a shared inbox and themes.
+category: internet
+repository: https://github.com/Foundry376/Mailspring
+install:
+  - method: homebrew
+    cask: mailspring
+  - method: download
+    url: https://github.com/Foundry376/Mailspring/releases/latest

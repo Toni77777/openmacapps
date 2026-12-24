@@ -1,0 +1,9 @@
+name: Brave
+description: Web browser based on Chromium that blocks ads and trackers.
+category: internet
+repository: https://github.com/brave/brave-browser
+install:
+  - method: homebrew
+    cask: brave-browser
+  - method: download
+    url: https://brave.com/

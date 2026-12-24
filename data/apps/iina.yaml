@@ -1,0 +1,9 @@
+name: IINA
+description: Plays video and audio files. Based on mpv.
+category: video
+repository: https://github.com/iina/iina
+install:
+  - method: homebrew
+    cask: iina
+  - method: download
+    url: https://iina.io/

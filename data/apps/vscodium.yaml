@@ -1,0 +1,9 @@
+name: VSCodium
+description: Builds of the VS Code editor without Microsoft branding and telemetry.
+category: developer
+repository: https://github.com/VSCodium/vscodium
+install:
+  - method: homebrew
+    cask: vscodium
+  - method: download
+    url: https://github.com/VSCodium/vscodium/releases/latest

@@ -1,0 +1,9 @@
+name: LinearMouse
+description: Sets scrolling, speed and buttons for each mouse and trackpad.
+category: utilities
+repository: https://github.com/linearmouse/linearmouse
+install:
+  - method: homebrew
+    cask: linearmouse
+  - method: download
+    url: https://linearmouse.org/

@@ -1,0 +1,9 @@
+name: Element
+description: Chat client for the decentralised Matrix network.
+category: internet
+repository: https://github.com/element-hq/element-web
+install:
+  - method: homebrew
+    cask: element
+  - method: download
+    url: https://element.io/get-started

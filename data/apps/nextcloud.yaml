@@ -1,0 +1,9 @@
+name: Nextcloud Desktop
+description: Synchronises files with a Nextcloud server.
+category: files
+repository: https://github.com/nextcloud/desktop
+install:
+  - method: homebrew
+    cask: nextcloud
+  - method: download
+    url: https://nextcloud.com/

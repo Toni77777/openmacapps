@@ -1,0 +1,9 @@
+name: Plezy
+description: Plays films and series from Plex, Jellyfin and Emby servers.
+category: video
+repository: https://github.com/edde746/plezy
+install:
+  - method: homebrew
+    cask: plezy
+  - method: download
+    url: https://github.com/edde746/plezy/releases/latest

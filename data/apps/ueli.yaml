@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: ueli
+description: Launches apps, finds files and calculates from one search field.
+category: utilities
+repository: https://github.com/oliverschwendener/ueli
+install:
+  - method: download
+    url: https://github.com/oliverschwendener/ueli/releases/latest

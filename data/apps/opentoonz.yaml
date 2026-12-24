@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: OpenToonz
+description: Produces 2D animation from scanned or digital drawings.
+category: design
+repository: https://github.com/opentoonz/opentoonz
+install:
+  - method: download
+    url: https://github.com/opentoonz/opentoonz/releases/latest

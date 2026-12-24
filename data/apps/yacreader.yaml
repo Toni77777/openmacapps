@@ -1,0 +1,9 @@
+name: YACReader
+description: Reads comics and manages a comic library.
+category: documents
+repository: https://github.com/YACReader/yacreader
+install:
+  - method: homebrew
+    cask: yacreader
+  - method: download
+    url: https://github.com/YACReader/yacreader/releases/latest

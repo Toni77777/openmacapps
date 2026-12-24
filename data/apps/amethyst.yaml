@@ -1,0 +1,9 @@
+name: Amethyst
+description: Tiles windows automatically.
+category: utilities
+repository: https://github.com/ianyh/Amethyst
+install:
+  - method: homebrew
+    cask: amethyst
+  - method: download
+    url: https://github.com/ianyh/Amethyst/releases/latest

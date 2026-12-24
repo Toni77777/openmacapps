@@ -1,0 +1,9 @@
+name: Thunderbird
+description: Email client with calendars, contacts and feeds.
+category: internet
+repository: https://github.com/thunderbird/thunderbird-desktop
+install:
+  - method: homebrew
+    cask: thunderbird
+  - method: download
+    url: https://www.thunderbird.net/

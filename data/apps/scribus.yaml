@@ -1,0 +1,9 @@
+name: Scribus
+description: Lays out pages for magazines, brochures and print-ready PDF files.
+category: documents
+repository: https://github.com/scribusproject/scribus
+install:
+  - method: homebrew
+    cask: scribus
+  - method: download
+    url: https://www.scribus.net/

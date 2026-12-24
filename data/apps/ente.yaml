@@ -1,0 +1,9 @@
+name: Ente Photos
+description: Backs up photos with end-to-end encryption and synchronises them between devices.
+category: photo
+repository: https://github.com/ente/ente
+install:
+  - method: homebrew
+    cask: ente
+  - method: download
+    url: https://ente.io/

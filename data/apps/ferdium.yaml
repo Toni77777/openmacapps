@@ -1,0 +1,9 @@
+name: Ferdium
+description: Puts messaging and other web services into one window.
+category: internet
+repository: https://github.com/ferdium/ferdium-app
+install:
+  - method: homebrew
+    cask: ferdium
+  - method: download
+    url: https://github.com/ferdium/ferdium-app/releases/latest

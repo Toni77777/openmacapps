@@ -1,0 +1,9 @@
+name: AltTab
+description: Switches between windows with previews, as on Windows.
+category: utilities
+repository: https://github.com/lwouis/alt-tab-macos
+install:
+  - method: homebrew
+    cask: alt-tab
+  - method: download
+    url: https://github.com/lwouis/alt-tab-macos/releases/latest

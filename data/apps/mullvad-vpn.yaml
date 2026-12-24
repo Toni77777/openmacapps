@@ -1,0 +1,9 @@
+name: Mullvad VPN
+description: Client for the Mullvad VPN service.
+category: security
+repository: https://github.com/mullvad/mullvadvpn-app
+install:
+  - method: homebrew
+    cask: mullvad-vpn
+  - method: download
+    url: https://mullvad.net/

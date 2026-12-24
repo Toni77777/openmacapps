@@ -1,0 +1,9 @@
+name: Pika
+description: Picks colours from the screen and checks their contrast.
+category: design
+repository: https://github.com/superhighfives/pika
+install:
+  - method: homebrew
+    cask: pika
+  - method: download
+    url: https://github.com/superhighfives/pika/releases/latest

@@ -1,0 +1,9 @@
+name: Aegisub
+description: Creates, times and styles subtitles.
+category: video
+repository: https://github.com/TypesettingTools/Aegisub
+install:
+  - method: homebrew
+    cask: aegisub
+  - method: download
+    url: https://github.com/TypesettingTools/Aegisub/releases/latest

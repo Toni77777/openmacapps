@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled on Intel Macs, so it is not listed as an install method.
+name: Pencil2D
+description: Makes hand-drawn 2D animations.
+category: design
+repository: https://github.com/pencil2d/pencil
+install:
+  - method: download
+    url: https://github.com/pencil2d/pencil/releases/latest

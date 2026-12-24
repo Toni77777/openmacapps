@@ -1,0 +1,9 @@
+name: PicView
+description: Views images, including images inside archives and comic books.
+category: photo
+repository: https://github.com/Ruben2776/PicView
+install:
+  - method: homebrew
+    cask: picview
+  - method: download
+    url: https://github.com/Ruben2776/PicView/releases/latest

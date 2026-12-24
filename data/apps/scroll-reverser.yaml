@@ -1,0 +1,9 @@
+name: Scroll Reverser
+description: Sets the scroll direction separately for the trackpad and the mouse.
+category: utilities
+repository: https://github.com/pilotmoon/Scroll-Reverser
+install:
+  - method: homebrew
+    cask: scroll-reverser
+  - method: download
+    url: https://pilotmoon.com/scrollreverser/

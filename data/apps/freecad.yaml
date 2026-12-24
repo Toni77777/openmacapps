@@ -1,0 +1,9 @@
+name: FreeCAD
+description: Designs 3D parts and assemblies that can be changed through parameters.
+category: design
+repository: https://github.com/FreeCAD/FreeCAD
+install:
+  - method: homebrew
+    cask: freecad
+  - method: download
+    url: https://github.com/FreeCAD/FreeCAD/releases/latest

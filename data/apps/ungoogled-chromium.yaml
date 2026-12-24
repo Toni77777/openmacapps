@@ -1,0 +1,9 @@
+name: ungoogled-chromium
+description: Chromium web browser without Google services.
+category: internet
+repository: https://github.com/ungoogled-software/ungoogled-chromium-macos
+install:
+  - method: homebrew
+    cask: ungoogled-chromium
+  - method: download
+    url: https://github.com/ungoogled-software/ungoogled-chromium-macos/releases/latest

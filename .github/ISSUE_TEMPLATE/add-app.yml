@@ -33,8 +33,18 @@ body:
       options:
         - notes
         - tasks
+        - documents
+        - photo
+        - design
+        - video
+        - audio
         - screenshots
+        - files
+        - internet
+        - security
         - menu-bar
+        - utilities
+        - developer
     validations:
       required: true
   - type: textarea

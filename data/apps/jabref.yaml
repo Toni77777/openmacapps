@@ -1,0 +1,9 @@
+name: JabRef
+description: Manages references and bibliographies in BibTeX and BibLaTeX files.
+category: documents
+repository: https://github.com/JabRef/jabref
+install:
+  - method: homebrew
+    cask: jabref
+  - method: download
+    url: https://github.com/JabRef/jabref/releases/latest

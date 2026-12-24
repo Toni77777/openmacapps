@@ -1,0 +1,9 @@
+name: Pinta
+description: Draws and edits images with layers and simple tools.
+category: photo
+repository: https://github.com/PintaProject/Pinta
+install:
+  - method: homebrew
+    cask: pinta
+  - method: download
+    url: https://github.com/PintaProject/Pinta/releases/latest

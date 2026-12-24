@@ -1,0 +1,9 @@
+name: Latest
+description: Shows which installed apps have updates.
+category: utilities
+repository: https://github.com/mangerlahn/Latest
+install:
+  - method: homebrew
+    cask: latest
+  - method: download
+    url: https://max.codes/latest

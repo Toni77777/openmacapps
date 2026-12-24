@@ -1,0 +1,7 @@
+name: Feishin
+description: Plays music from self-hosted Navidrome, Jellyfin and Subsonic servers.
+category: audio
+repository: https://github.com/jeffvli/feishin
+install:
+  - method: download
+    url: https://github.com/jeffvli/feishin/releases/latest

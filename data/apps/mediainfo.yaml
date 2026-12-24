@@ -1,0 +1,9 @@
+name: MediaInfo
+description: Shows technical details of video and audio files, such as codec and bitrate.
+category: video
+repository: https://github.com/MediaArea/MediaInfo
+install:
+  - method: homebrew
+    cask: mediainfo
+  - method: download
+    url: https://mediaarea.net/en/MediaInfo

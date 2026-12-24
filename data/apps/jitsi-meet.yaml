@@ -1,0 +1,9 @@
+name: Jitsi Meet
+description: Desktop client for Jitsi Meet video calls.
+category: internet
+repository: https://github.com/jitsi/jitsi-meet-electron
+install:
+  - method: homebrew
+    cask: jitsi-meet
+  - method: download
+    url: https://github.com/jitsi/jitsi-meet-electron/releases/latest

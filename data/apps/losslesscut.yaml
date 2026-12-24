@@ -1,0 +1,9 @@
+name: LosslessCut
+description: Cuts and joins video and audio files without encoding them again.
+category: video
+repository: https://github.com/mifi/lossless-cut
+install:
+  - method: homebrew
+    cask: losslesscut
+  - method: download
+    url: https://github.com/mifi/lossless-cut/releases/latest
