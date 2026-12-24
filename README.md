@@ -34,6 +34,12 @@ npm test           # run the tests
 | [`test`](test) | Tests |
 | [`roadmap.md`](roadmap.md) | Plans for the project, in Russian |
 
+## Trademarks
+
+Product names and trademarks belong to their owners and are used here only to identify the products. This is an independent project. It is not affiliated with, sponsored by or endorsed by Apple Inc. or any other company whose products it names. Mac and macOS are trademarks of Apple Inc., registered in the U.S. and other countries and regions.
+
+If you own a product named here and something about it is wrong, [open an issue](https://github.com/Toni77777/openmacapps/issues/new/choose).
+
 ## License
 
 The code is under the [MIT License](LICENSE). Everything in [`data`](data) is dedicated to the public domain under [CC0 1.0](data/LICENSE), so you can reuse it without asking or giving credit. The apps themselves keep their own licenses.

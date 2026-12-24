@@ -6,11 +6,15 @@ This page explains where each fact in the catalogue comes from and what it does 
 
 | Section of an app file | Written by | Contents |
 |---|---|---|
-| Top-level fields | People, through pull requests | Name, description, category, subcategory, whether it is a menu bar app, repository, install methods, paid apps it replaces |
+| Top-level fields | People, through pull requests | Name, description, category, subcategory, whether it is a menu bar app, repository, install methods, products it is an alternative to |
 | `github` | A script that reads the GitHub API | License, stars, language, last commit, last release, project status |
 | `bundle` | A script that reads the app's latest release | Native or Electron, framework, size, Apple Silicon support, minimum macOS |
 
 Both scripted sections have a `checked_at` time in UTC. A missing section means that there is no data yet. An empty value (`null`) means that the app was checked but the fact doesn't exist or couldn't be determined, for example the last release of a project that has none.
+
+## Alternatives
+
+`alternative_to` names closed source products that do a similar job. A person decides this from what both projects say about themselves. It does not mean that the features are the same, that the app works with the product's files, or that the owner of the product has anything to do with the app or with this catalogue.
 
 ## GitHub data
 

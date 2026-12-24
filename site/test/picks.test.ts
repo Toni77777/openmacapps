@@ -10,7 +10,7 @@ function entry(id: string, values: Partial<Entry> = {}): Entry {
     id,
     name: id,
     description: "",
-    replaces: [],
+    alternativeTo: [],
     stars: null,
     sizeBytes: null,
     framework: null,
@@ -24,17 +24,17 @@ function entry(id: string, values: Partial<Entry> = {}): Entry {
   };
 }
 
-test("groups open apps by the paid app they can replace", () => {
+test("groups open source apps by the product they are an alternative to", () => {
   const alternatives = findAlternatives([
-    entry("one", { replaces: ["Paid B"] }),
-    entry("two", { replaces: ["Paid B", "Paid A"] }),
+    entry("one", { alternativeTo: ["Product B"] }),
+    entry("two", { alternativeTo: ["Product B", "Product A"] }),
     entry("three"),
   ]);
   assert.deepEqual(
-    alternatives.map(({ paid, first, others }) => [paid, first.id, others.map(({ id }) => id)]),
+    alternatives.map(({ product, first, others }) => [product, first.id, others.map(({ id }) => id)]),
     [
-      ["Paid A", "two", []],
-      ["Paid B", "one", ["two"]],
+      ["Product A", "two", []],
+      ["Product B", "one", ["two"]],
     ],
   );
 });

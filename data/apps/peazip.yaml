@@ -6,5 +6,5 @@ repository: https://github.com/peazip/PeaZip
 install:
   - method: download
     url: https://github.com/peazip/PeaZip/releases/latest
-replaces:
+alternative_to:
   - WinZip

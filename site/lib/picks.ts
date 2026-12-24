@@ -24,22 +24,22 @@ export const SMALL_MENU_BAR_APPS: Collection = {
 export const COLLECTIONS = [SMALL_MENU_BAR_APPS];
 
 export interface Alternative {
-  /** The paid app. */
-  paid: string;
-  /** The first open app that can replace it, in the order of the entries. */
+  /** The closed source product. */
+  product: string;
+  /** The first open source app that does a similar job, in the order of the entries. */
   first: Entry;
   others: Entry[];
 }
 
-/** Paid apps that something in the catalogue can replace, by name. */
+/** Closed source products that something in the catalogue is an alternative to, by name. */
 export function findAlternatives(entries: Entry[]): Alternative[] {
-  const byPaidApp = new Map<string, Alternative>();
+  const byProduct = new Map<string, Alternative>();
   for (const entry of entries) {
-    for (const paid of entry.replaces) {
-      const known = byPaidApp.get(paid);
+    for (const product of entry.alternativeTo) {
+      const known = byProduct.get(product);
       if (known) known.others.push(entry);
-      else byPaidApp.set(paid, { paid, first: entry, others: [] });
+      else byProduct.set(product, { product, first: entry, others: [] });
     }
   }
-  return [...byPaidApp.values()].sort((a, b) => a.paid.localeCompare(b.paid, "en"));
+  return [...byProduct.values()].sort((a, b) => a.product.localeCompare(b.product, "en"));
 }

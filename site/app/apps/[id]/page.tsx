@@ -81,10 +81,10 @@ export default async function AppPage({ params }: PageProps<"/apps/[id]">) {
               Correct the data on this page
             </a>
           </p>
-          {app.replaces && (
+          {app.alternative_to && (
             <>
-              <h2>Can replace</h2>
-              <p>{new Intl.ListFormat("en").format(app.replaces)}</p>
+              <h2>Alternative to</h2>
+              <p>{new Intl.ListFormat("en").format(app.alternative_to)}</p>
             </>
           )}
         </section>

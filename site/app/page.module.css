@@ -101,6 +101,11 @@
   letter-spacing: -0.035em;
 }
 
+.section > h2 + p {
+  margin: -0.75rem 0 1.125rem;
+  color: var(--muted);
+}
+
 .alternatives {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(10.25rem, 1fr));

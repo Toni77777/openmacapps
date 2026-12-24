@@ -8,8 +8,6 @@ install:
     cask: capso
   - method: download
     url: https://github.com/lzhgus/Capso/releases/latest
-replaces:
-  - CleanShot X
 bundle:
   checked_at: "2026-12-24T22:12:09Z"
   release_tag: v1.4.4
