@@ -1,0 +1,80 @@
+# Contributing
+
+Thank you for helping. The most useful contributions are new apps and corrections to existing ones.
+
+## Which apps qualify
+
+An app belongs in the catalogue if:
+
+- it runs on macOS;
+- its source code is in a public GitHub repository, under a license [approved by the OSI](https://opensource.org/licenses);
+- it fits one of the current categories: notes (`notes`), tasks (`tasks`), screenshots (`screenshots`) or menu bar utilities (`menu-bar`).
+
+An app without a ready-made build also qualifies. Use `source` as its install method.
+
+Closed source apps, and apps whose license restricts who can use them or for what, are not listed. Paid apps only appear in `replaces`, as what an open app can replace.
+
+## Suggest an app without writing a file
+
+Open an [Add an app](https://github.com/Toni77777/openmacapps/issues/new?template=add-app.yml) issue.
+
+## Add an app yourself
+
+1. Fork the repository and create a branch from `main`.
+2. Create `data/apps/<id>.yaml`. The id is the app name in lowercase, with words joined by hyphens, for example `my-notes`.
+3. Fill in the fields that people write:
+
+   ```yaml
+   name: My Notes
+   description: Keeps Markdown notes in a folder of plain text files.
+   category: notes
+   repository: https://github.com/example/my-notes
+   install:
+     - method: homebrew
+       cask: my-notes
+     - method: download
+       url: https://github.com/example/my-notes/releases/latest
+   replaces:
+     - Example Paid Notes
+   ```
+
+4. Check the file:
+
+   ```sh
+   npm ci
+   npm run validate
+   ```
+
+5. Open a pull request. The same check runs there.
+
+### Fields
+
+| Field | Required | What to write |
+|---|---|---|
+| `name` | yes | The name as the app's authors write it |
+| `description` | yes | One neutral sentence that says what the app does, 10 to 160 characters |
+| `category` | yes | The one category that fits best |
+| `repository` | yes | The GitHub address, without a trailing slash or `.git` |
+| `install` | yes | Every supported way to install the app, best one first |
+| `replaces` | no | Paid Mac apps that this app can replace |
+
+`install` accepts three methods:
+
+- `homebrew`, with the `cask` token from `brew install --cask <token>`
+- `download`, with the `url` of the page that has the latest build
+- `source`, for apps that people build themselves
+
+Leave out `github` and `bundle`. Scripts write them, as described in [METHODOLOGY.md](METHODOLOGY.md).
+
+## Correct an app
+
+- **A field from the table above:** edit the file and open a pull request.
+- **Anything under `github` or `bundle`:** open a [Wrong data](https://github.com/Toni77777/openmacapps/issues/new?template=wrong-data.yml) issue. The scripts would overwrite a manual edit, so the cause has to be fixed instead.
+
+## Change the code
+
+Run `npm test` and `npm run validate` before you open a pull request. Write code, comments and documentation in English. If you change how a fact is collected or calculated, update [METHODOLOGY.md](METHODOLOGY.md) in the same pull request.
+
+## License of your contribution
+
+By contributing, you agree that your changes in [`data`](data) are released under [CC0 1.0](data/LICENSE) and all other changes under the [MIT License](LICENSE).

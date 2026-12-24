@@ -1,0 +1,81 @@
+# Methodology
+
+This page explains where each fact in the catalogue comes from and what it does and doesn't tell you.
+
+## Three sources
+
+| Section of an app file | Written by | Contents |
+|---|---|---|
+| Top-level fields | People, through pull requests | Name, description, category, repository, install methods, paid apps it replaces |
+| `github` | A script that reads the GitHub API | License, stars, language, last commit, last release, project status |
+| `bundle` | A script that reads the app's latest release | Native or Electron, framework, size, Apple Silicon support, minimum macOS |
+
+Both scripted sections have a `checked_at` time in UTC. A missing section means that there is no data yet. An empty value (`null`) means that the app was checked but the fact doesn't exist or couldn't be determined, for example the last release of a project that has none.
+
+## GitHub data
+
+A [scheduled workflow](.github/workflows/github-metadata.yml) refreshes this section for every app once a day.
+
+| Field | Meaning |
+|---|---|
+| `license` | The SPDX id that GitHub detects. `null` if there is no license file or GitHub can't identify it, so `null` does not prove that a project has no license. Whether the license is OSI-approved is checked by a person when the app is added |
+| `stars` | Number of stars |
+| `language` | The main language GitHub reports for the repository. It is not always the language of the Mac app, especially in cross-platform projects |
+| `last_commit_at` | Date of the latest commit on the default branch. Work on other branches does not count |
+| `last_release` | The release GitHub marks as latest. Drafts, pre-releases and tags without a release do not count. `null` if there is none |
+| `archived` | Whether the owner archived the repository |
+
+If GitHub can't be read for an app, its file keeps the previous data and the previous `checked_at`, and the workflow run is marked as failed. A renamed repository is still read under its old address, and the run shows a warning so that the address can be corrected.
+
+### Project status
+
+The status depends on the last commit or the last release, whichever is newer. The limits are set in [`status.mjs`](scripts/github/status.mjs):
+
+| Status | Last activity |
+|---|---|
+| `active` | Up to 180 days ago |
+| `slow` | More than 180 and up to 730 days ago |
+| `abandoned` | More than 730 days ago, or the repository is archived |
+
+The status only measures activity. A small, finished app can be `slow` and still work well, and a commit that only touches documentation counts as activity.
+
+## Bundle data
+
+A script downloads the Mac build of the app's latest GitHub release, unpacks it and reads the files inside. It never runs the app. Maintainers start the script by hand for now, so this section can be older than the latest release. `release_tag` shows which version was checked, and `source_url` shows which file.
+
+### Which file is checked
+
+Only `.dmg` and `.zip` files are read. Among them, the script prefers files marked for macOS, then universal builds, then builds for Apple Silicon.
+
+If the latest release has no such file with an app in it, or the project has no GitHub release, the data stays as it was. This includes projects that publish their builds elsewhere or only as `.pkg`. `bundle: null` is written only for apps whose sole install method is `source`.
+
+### Native, Electron or other
+
+| `runtime` | Meaning |
+|---|---|
+| `electron` | The app contains the Electron framework |
+| `other` | The app uses another cross-platform toolkit, such as Qt, Flutter, Tauri or Java, or it is a Rust or Go program whose toolkit was not recognised |
+| `native` | None of the above was found and the app is built on Apple's own frameworks |
+
+`framework` names the toolkit. For native apps it is one of these:
+
+| `framework` | Meaning |
+|---|---|
+| `SwiftUI` | The app starts as a SwiftUI app, or uses SwiftUI without linking AppKit directly |
+| `AppKit + SwiftUI` | The app starts through AppKit and also links SwiftUI |
+| `AppKit` | The app links AppKit and not SwiftUI |
+| `Mac Catalyst` | An iPad app built for the Mac |
+
+`null` means that the framework could not be determined.
+
+The script recognises toolkits by the files and code they leave in the app. A toolkit it doesn't know can be reported as `native`, and `native` says nothing about how much of the interface is a web page. If you see a mistake, open a [Wrong data](https://github.com/Toni77777/openmacapps/issues/new?template=wrong-data.yml) issue. The full list of toolkits is in [`analyse.mjs`](scripts/bundle/analyse.mjs).
+
+### Size and compatibility
+
+| Field | Meaning |
+|---|---|
+| `size_bytes` | Total size of the files in the unpacked app, not of the download. A universal build is larger because it contains code for both processors |
+| `architectures` | `arm64` means that the app runs natively on Apple Silicon, `x86_64` that it runs on Intel Macs. If a release has a separate file for each processor, both are counted |
+| `min_macos` | The minimum macOS version the app declares. If it declares none, the version its main executable was built for |
+
+When a release has separate files, every field except `architectures` describes the file in `source_url`. The minimum macOS version is what the developer states. The catalogue does not test whether the app works on that version or on the current one.

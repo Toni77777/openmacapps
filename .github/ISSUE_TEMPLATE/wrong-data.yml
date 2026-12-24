@@ -1,0 +1,43 @@
+name: Wrong data
+description: Report a fact about an app that is wrong or out of date.
+title: "Wrong data: "
+labels: [bug]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: The app name or its file in data/apps.
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: What is wrong?
+      multiple: true
+      options:
+        - Name, description or category
+        - Repository
+        - Install method
+        - Paid apps it replaces
+        - License, stars, language, last commit or last release
+        - Project status (active, slow, abandoned)
+        - Native, Electron or framework
+        - App size
+        - Apple Silicon support
+        - Minimum macOS version
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What does the catalogue say, and what is correct?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: How can we check it?
+      description: A link or the steps you took. For facts about the app itself, include its version.
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Add an app with a pull request
+    url: https://github.com/Toni77777/openmacapps/blob/main/CONTRIBUTING.md
+    about: The quickest way to get an app listed is to add its file yourself.
