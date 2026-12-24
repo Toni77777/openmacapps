@@ -8,3 +8,14 @@ install:
     cask: ferdium
   - method: download
     url: https://github.com/ferdium/ferdium-app/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: Apache-2.0
+  stars: 4888
+  language: TypeScript
+  last_commit_at: "2026-12-08T10:33:31Z"
+  last_release:
+    tag: v7.2.3
+    published_at: "2026-09-07T16:23:40Z"
+  archived: false
+  status: active

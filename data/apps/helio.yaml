@@ -8,3 +8,12 @@ install:
     cask: helio
   - method: download
     url: https://helio.fm/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 3613
+  language: C++
+  last_commit_at: "2026-12-24T13:09:26Z"
+  last_release: null
+  archived: false
+  status: active

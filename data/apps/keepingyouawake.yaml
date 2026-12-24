@@ -20,3 +20,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "10.13"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 7136
+  language: Objective-C
+  last_commit_at: "2026-12-23T21:49:02Z"
+  last_release:
+    tag: 1.6.8
+    published_at: "2025-09-12T11:27:32Z"
+  archived: false
+  status: active

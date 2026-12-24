@@ -8,3 +8,14 @@ install:
     cask: orcaslicer
   - method: download
     url: https://github.com/OrcaSlicer/OrcaSlicer/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: AGPL-3.0
+  stars: 17046
+  language: C++
+  last_commit_at: "2026-12-24T17:20:44Z"
+  last_release:
+    tag: v2.5.4
+    published_at: "2026-12-14T19:49:04Z"
+  archived: false
+  status: active

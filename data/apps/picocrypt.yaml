@@ -6,3 +6,14 @@ repository: https://github.com/Picocrypt/Picocrypt
 install:
   - method: download
     url: https://github.com/Picocrypt/Picocrypt/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 1545
+  language: Go
+  last_commit_at: "2025-09-07T18:57:33Z"
+  last_release:
+    tag: "1.49"
+    published_at: "2025-08-04T03:30:53Z"
+  archived: true
+  status: abandoned

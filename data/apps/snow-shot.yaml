@@ -19,3 +19,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "15.0"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: null
+  stars: 9273
+  language: C++
+  last_commit_at: "2026-12-24T20:05:42Z"
+  last_release:
+    tag: v1.9.6_snow-shot
+    published_at: "2026-12-24T21:20:17Z"
+  archived: false
+  status: active

@@ -8,3 +8,14 @@ install:
     url: https://github.com/CyberTimon/RapidRAW/releases/latest
 alternative_to:
   - Adobe Lightroom
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: AGPL-3.0
+  stars: 11682
+  language: Rust
+  last_commit_at: "2026-12-24T22:58:49Z"
+  last_release:
+    tag: v1.7.4
+    published_at: "2026-12-17T20:12:14Z"
+  archived: false
+  status: active

@@ -8,3 +8,14 @@ install:
     cask: goxel
   - method: download
     url: https://github.com/guillaumechereau/goxel/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 3287
+  language: C++
+  last_commit_at: "2026-07-26T03:18:33Z"
+  last_release:
+    tag: v0.15.1
+    published_at: "2024-07-28T05:22:54Z"
+  archived: false
+  status: active

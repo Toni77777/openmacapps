@@ -8,3 +8,14 @@ install:
     cask: mailspring
   - method: download
     url: https://github.com/Foundry376/Mailspring/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 18145
+  language: TypeScript
+  last_commit_at: "2026-12-24T00:03:17Z"
+  last_release:
+    tag: 2.0.3
+    published_at: "2026-12-24T00:21:41Z"
+  archived: false
+  status: active

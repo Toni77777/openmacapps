@@ -20,3 +20,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "12.0"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-2.0
+  stars: 3099
+  language: Objective-C
+  last_commit_at: "2026-10-28T01:21:36Z"
+  last_release:
+    tag: 2.1.7
+    published_at: "2026-10-28T01:19:20Z"
+  archived: false
+  status: active

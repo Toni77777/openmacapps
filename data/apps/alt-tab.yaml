@@ -8,3 +8,14 @@ install:
     cask: alt-tab
   - method: download
     url: https://github.com/lwouis/alt-tab-macos/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 16691
+  language: Swift
+  last_commit_at: "2026-12-15T08:37:12Z"
+  last_release:
+    tag: v11.12.0
+    published_at: "2026-12-15T08:37:27Z"
+  archived: false
+  status: active

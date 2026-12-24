@@ -8,3 +8,14 @@ install:
     cask: sloth
   - method: download
     url: https://sveinbjorn.org/sloth
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: BSD-3-Clause
+  stars: 9019
+  language: Objective-C
+  last_commit_at: "2026-12-18T09:10:31Z"
+  last_release:
+    tag: "3.6"
+    published_at: "2026-04-22T15:33:08Z"
+  archived: false
+  status: active

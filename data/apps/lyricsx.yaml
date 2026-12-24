@@ -20,3 +20,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "10.11"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MPL-2.0
+  stars: 5263
+  language: Swift
+  last_commit_at: "2022-05-03T05:46:41Z"
+  last_release:
+    tag: v1.6.3
+    published_at: "2022-04-29T11:27:18Z"
+  archived: false
+  status: abandoned

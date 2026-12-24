@@ -7,3 +7,14 @@ repository: https://github.com/szTheory/exifcleaner
 install:
   - method: download
     url: https://github.com/szTheory/exifcleaner/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 2981
+  language: TypeScript
+  last_commit_at: "2026-11-19T18:14:12Z"
+  last_release:
+    tag: v4.8.0
+    published_at: "2026-11-10T10:11:15Z"
+  archived: false
+  status: active

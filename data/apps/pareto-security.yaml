@@ -9,3 +9,14 @@ install:
     cask: pareto-security
   - method: download
     url: https://github.com/ParetoSecurity/pareto-mac/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 470
+  language: Swift
+  last_commit_at: "2026-12-23T14:52:01Z"
+  last_release:
+    tag: 1.55.0
+    published_at: "2026-12-18T13:15:40Z"
+  archived: false
+  status: active

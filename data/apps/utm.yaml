@@ -8,3 +8,14 @@ install:
     cask: utm
   - method: download
     url: https://github.com/utmapp/UTM/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: Apache-2.0
+  stars: 37596
+  language: Swift
+  last_commit_at: "2026-11-18T09:02:51Z"
+  last_release:
+    tag: v5.0.9-2
+    published_at: "2026-11-18T09:03:04Z"
+  archived: false
+  status: active

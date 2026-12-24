@@ -18,3 +18,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "13.0"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 65273
+  language: TypeScript
+  last_commit_at: "2026-12-16T03:27:16Z"
+  last_release:
+    tag: v0.24.0
+    published_at: "2026-12-01T18:08:25Z"
+  archived: false
+  status: active

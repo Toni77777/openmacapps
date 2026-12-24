@@ -8,3 +8,12 @@ install:
     cask: blender
   - method: download
     url: https://www.blender.org/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: null
+  stars: 24249
+  language: C++
+  last_commit_at: "2026-12-24T22:41:14Z"
+  last_release: null
+  archived: false
+  status: active

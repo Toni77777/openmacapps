@@ -8,3 +8,14 @@ install:
     cask: syntax-highlight
   - method: download
     url: https://github.com/sbarex/SourceCodeSyntaxHighlight/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 4386
+  language: C++
+  last_commit_at: "2026-12-18T11:47:40Z"
+  last_release:
+    tag: 2.1.32
+    published_at: "2026-09-16T15:16:42Z"
+  archived: false
+  status: active

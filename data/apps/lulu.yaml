@@ -8,3 +8,14 @@ install:
     cask: lulu
   - method: download
     url: https://github.com/objective-see/LuLu/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 13943
+  language: Objective-C
+  last_commit_at: "2026-12-04T06:26:39Z"
+  last_release:
+    tag: v4.6.0
+    published_at: "2026-11-27T03:02:43Z"
+  archived: false
+  status: active

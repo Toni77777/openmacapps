@@ -8,3 +8,14 @@ install:
     cask: open-video-downloader
   - method: download
     url: https://github.com/jely2002/youtube-dl-gui/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: AGPL-3.0
+  stars: 9938
+  language: Rust
+  last_commit_at: "2026-08-01T05:14:46Z"
+  last_release:
+    tag: app-v3.2.1
+    published_at: "2026-07-05T12:06:40Z"
+  archived: false
+  status: active

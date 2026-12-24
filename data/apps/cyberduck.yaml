@@ -8,3 +8,14 @@ install:
     cask: cyberduck
   - method: download
     url: https://cyberduck.io/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 4974
+  language: Java
+  last_commit_at: "2026-12-24T08:16:47Z"
+  last_release:
+    tag: release-9-7-0
+    published_at: "2026-12-17T15:17:33Z"
+  archived: false
+  status: active

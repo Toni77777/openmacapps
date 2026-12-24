@@ -8,3 +8,14 @@ install:
     cask: mattermost
   - method: download
     url: https://mattermost.com/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: Apache-2.0
+  stars: 2295
+  language: TypeScript
+  last_commit_at: "2026-12-23T14:05:08Z"
+  last_release:
+    tag: v6.4.3
+    published_at: "2026-12-16T10:25:49Z"
+  archived: false
+  status: active

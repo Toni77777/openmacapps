@@ -8,3 +8,14 @@ install:
     cask: linearmouse
   - method: download
     url: https://linearmouse.org/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 7379
+  language: Swift
+  last_commit_at: "2026-12-23T02:42:07Z"
+  last_release:
+    tag: v0.14.0
+    published_at: "2026-12-19T10:21:09Z"
+  archived: false
+  status: active

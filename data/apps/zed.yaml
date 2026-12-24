@@ -8,3 +8,14 @@ install:
     cask: zed
   - method: download
     url: https://github.com/zed-industries/zed/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: null
+  stars: 97570
+  language: Rust
+  last_commit_at: "2026-12-24T13:14:26Z"
+  last_release:
+    tag: v1.33.0
+    published_at: "2026-12-16T17:49:42Z"
+  archived: false
+  status: active

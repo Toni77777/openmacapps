@@ -20,3 +20,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: 10.13.0
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 18083
+  language: Go
+  last_commit_at: "2024-09-10T10:18:23Z"
+  last_release:
+    tag: v2.1.7-beta
+    published_at: "2021-10-29T10:42:32Z"
+  archived: false
+  status: abandoned

@@ -8,3 +8,14 @@ install:
     cask: meshlab
   - method: download
     url: https://github.com/cnr-isti-vclab/meshlab/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 5990
+  language: C++
+  last_commit_at: "2026-07-24T08:20:29Z"
+  last_release:
+    tag: MeshLab-2025.07
+    published_at: "2025-07-22T06:48:34Z"
+  archived: false
+  status: active

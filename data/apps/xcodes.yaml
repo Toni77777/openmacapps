@@ -8,3 +8,14 @@ install:
     cask: xcodes-app
   - method: download
     url: https://github.com/XcodesOrg/XcodesApp/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 8693
+  language: Swift
+  last_commit_at: "2026-11-24T15:02:12Z"
+  last_release:
+    tag: v4.2.1b43
+    published_at: "2026-11-24T15:04:53Z"
+  archived: false
+  status: active

@@ -8,3 +8,14 @@ install:
     cask: db-browser-for-sqlite
   - method: download
     url: https://github.com/sqlitebrowser/sqlitebrowser/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: null
+  stars: 24940
+  language: C++
+  last_commit_at: "2026-12-24T01:51:38Z"
+  last_release:
+    tag: v3.13.1
+    published_at: "2024-10-16T08:42:55Z"
+  archived: false
+  status: active

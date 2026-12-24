@@ -8,3 +8,14 @@ install:
     cask: tabula
   - method: download
     url: https://github.com/tabulapdf/tabula/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 7506
+  language: CSS
+  last_commit_at: "2025-03-14T14:04:33Z"
+  last_release:
+    tag: v1.2.1
+    published_at: "2018-06-04T15:29:12Z"
+  archived: false
+  status: slow

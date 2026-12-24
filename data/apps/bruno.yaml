@@ -8,3 +8,14 @@ install:
     cask: bruno
   - method: download
     url: https://github.com/usebruno/bruno/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 48999
+  language: JavaScript
+  last_commit_at: "2026-12-24T15:08:13Z"
+  last_release:
+    tag: v4.4.0
+    published_at: "2026-11-24T17:37:49Z"
+  archived: false
+  status: active

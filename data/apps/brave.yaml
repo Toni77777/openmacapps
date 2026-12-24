@@ -8,3 +8,14 @@ install:
     cask: brave-browser
   - method: download
     url: https://brave.com/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MPL-2.0
+  stars: 24592
+  language: null
+  last_commit_at: "2026-12-24T16:03:55Z"
+  last_release:
+    tag: v1.101.68
+    published_at: "2026-12-22T02:38:11Z"
+  archived: false
+  status: active

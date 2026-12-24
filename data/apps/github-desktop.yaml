@@ -8,3 +8,14 @@ install:
     cask: github
   - method: download
     url: https://desktop.github.com/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 22277
+  language: TypeScript
+  last_commit_at: "2026-12-23T17:38:24Z"
+  last_release:
+    tag: release-4.0.1
+    published_at: "2026-12-17T09:22:05Z"
+  archived: false
+  status: active

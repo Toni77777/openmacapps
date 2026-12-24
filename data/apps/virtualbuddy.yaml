@@ -8,3 +8,14 @@ install:
     cask: virtualbuddy
   - method: download
     url: https://github.com/insidegui/VirtualBuddy/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: BSD-2-Clause
+  stars: 9219
+  language: Swift
+  last_commit_at: "2026-12-23T19:30:19Z"
+  last_release:
+    tag: 2.2.1
+    published_at: "2026-10-19T12:42:29Z"
+  archived: false
+  status: active

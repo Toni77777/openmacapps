@@ -8,3 +8,14 @@ install:
     cask: supersonic-app/supersonic/supersonic
   - method: download
     url: https://github.com/supersonic-app/supersonic/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 2457
+  language: Go
+  last_commit_at: "2026-12-23T17:36:48Z"
+  last_release:
+    tag: v0.22.1
+    published_at: "2026-08-09T15:29:05Z"
+  archived: false
+  status: active

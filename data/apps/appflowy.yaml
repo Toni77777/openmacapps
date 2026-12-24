@@ -21,3 +21,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "12.0"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: AGPL-3.0
+  stars: 80873
+  language: Dart
+  last_commit_at: "2026-10-28T06:07:24Z"
+  last_release:
+    tag: 0.16.0
+    published_at: "2026-12-23T00:41:54Z"
+  archived: false
+  status: active

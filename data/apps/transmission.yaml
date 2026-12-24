@@ -8,3 +8,14 @@ install:
     cask: transmission
   - method: download
     url: https://github.com/transmission/transmission/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: null
+  stars: 15606
+  language: C++
+  last_commit_at: "2026-12-04T04:20:05Z"
+  last_release:
+    tag: 4.1.5
+    published_at: "2026-12-08T13:42:58Z"
+  archived: false
+  status: active

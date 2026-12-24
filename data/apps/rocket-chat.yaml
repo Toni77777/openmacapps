@@ -8,3 +8,14 @@ install:
     cask: rocket-chat
   - method: download
     url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 1708
+  language: TypeScript
+  last_commit_at: "2026-12-23T16:15:42Z"
+  last_release:
+    tag: 4.20.0
+    published_at: "2026-12-14T02:02:38Z"
+  archived: false
+  status: active

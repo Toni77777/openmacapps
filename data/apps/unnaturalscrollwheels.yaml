@@ -8,3 +8,14 @@ install:
     cask: unnaturalscrollwheels
   - method: download
     url: https://github.com/ther0n/UnnaturalScrollWheels/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 4252
+  language: Swift
+  last_commit_at: "2026-08-03T17:14:00Z"
+  last_release:
+    tag: 1.4.2
+    published_at: "2026-08-03T17:16:14Z"
+  archived: false
+  status: active

@@ -8,3 +8,14 @@ install:
     cask: ganttproject
   - method: download
     url: https://github.com/bardsoftware/ganttproject/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 1138
+  language: Java
+  last_commit_at: "2026-12-22T21:40:11Z"
+  last_release:
+    tag: ganttproject-3.4.3400
+    published_at: "2026-11-17T22:01:38Z"
+  archived: false
+  status: active

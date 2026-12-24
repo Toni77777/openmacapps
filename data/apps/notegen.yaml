@@ -17,3 +17,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "10.13"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 13163
+  language: TypeScript
+  last_commit_at: "2026-12-24T21:21:45Z"
+  last_release:
+    tag: note-gen-v0.42.0
+    published_at: "2026-12-23T11:28:39Z"
+  archived: false
+  status: active

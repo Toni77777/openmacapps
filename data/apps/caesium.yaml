@@ -6,3 +6,14 @@ repository: https://github.com/Lymphatus/caesium-image-compressor
 install:
   - method: download
     url: https://github.com/Lymphatus/caesium-image-compressor/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 6587
+  language: C++
+  last_commit_at: "2026-12-22T08:03:28Z"
+  last_release:
+    tag: v2.8.5
+    published_at: "2025-05-17T12:01:31Z"
+  archived: false
+  status: active

@@ -9,3 +9,12 @@ install:
     cask: itsycal
   - method: download
     url: https://www.mowglii.com/itsycal/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 4075
+  language: Objective-C
+  last_commit_at: "2026-12-02T19:19:43Z"
+  last_release: null
+  archived: false
+  status: active

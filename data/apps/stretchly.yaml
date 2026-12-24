@@ -18,3 +18,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "13.0"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: BSD-2-Clause
+  stars: 6709
+  language: JavaScript
+  last_commit_at: "2026-12-24T08:42:35Z"
+  last_release:
+    tag: v1.23.0
+    published_at: "2026-12-23T19:36:33Z"
+  archived: false
+  status: active

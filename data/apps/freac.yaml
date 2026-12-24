@@ -8,3 +8,14 @@ install:
     cask: freac
   - method: download
     url: https://github.com/enzo1982/freac/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-2.0
+  stars: 2049
+  language: C++
+  last_commit_at: "2026-12-23T00:18:31Z"
+  last_release:
+    tag: v1.1.7
+    published_at: "2023-03-05T20:51:08Z"
+  archived: false
+  status: active

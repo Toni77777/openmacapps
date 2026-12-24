@@ -19,3 +19,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "11.0"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MPL-2.0
+  stars: 4274
+  language: C++
+  last_commit_at: "2026-11-08T15:43:23Z"
+  last_release:
+    tag: v2.3.1
+    published_at: "2024-10-01T12:59:01Z"
+  archived: false
+  status: active

@@ -8,3 +8,14 @@ install:
     cask: upscayl
   - method: download
     url: https://github.com/upscayl/upscayl/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: AGPL-3.0
+  stars: 54847
+  language: TypeScript
+  last_commit_at: "2026-03-27T16:33:02Z"
+  last_release:
+    tag: v2.15.0
+    published_at: "2024-12-25T13:44:34Z"
+  archived: false
+  status: slow

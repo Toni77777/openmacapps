@@ -8,3 +8,14 @@ install:
     cask: netnewswire
   - method: download
     url: https://github.com/Ranchero-Software/NetNewsWire/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 10639
+  language: Swift
+  last_commit_at: "2026-12-24T18:56:18Z"
+  last_release:
+    tag: iOS-7.4.1-7256
+    published_at: "2026-12-20T17:50:42Z"
+  archived: false
+  status: active

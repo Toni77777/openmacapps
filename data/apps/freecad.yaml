@@ -8,3 +8,14 @@ install:
     cask: freecad
   - method: download
     url: https://github.com/FreeCAD/FreeCAD/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: LGPL-2.1
+  stars: 36900
+  language: C++
+  last_commit_at: "2026-12-24T21:58:02Z"
+  last_release:
+    tag: "26.3"
+    published_at: "2026-12-03T15:07:52Z"
+  archived: false
+  status: active

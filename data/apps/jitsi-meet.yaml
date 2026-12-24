@@ -8,3 +8,14 @@ install:
     cask: jitsi-meet
   - method: download
     url: https://github.com/jitsi/jitsi-meet-electron/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: Apache-2.0
+  stars: 1641
+  language: TypeScript
+  last_commit_at: "2026-12-19T16:59:21Z"
+  last_release:
+    tag: v2026.12.1
+    published_at: "2026-12-13T18:26:53Z"
+  archived: false
+  status: active

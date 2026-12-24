@@ -9,3 +9,14 @@ install:
     cask: pibar
   - method: download
     url: https://github.com/amiantos/pibar/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MPL-2.0
+  stars: 344
+  language: Swift
+  last_commit_at: "2026-09-22T08:19:43Z"
+  last_release:
+    tag: macOS-1.2.1
+    published_at: "2026-04-20T05:20:24Z"
+  archived: false
+  status: active

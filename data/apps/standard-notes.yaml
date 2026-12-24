@@ -19,3 +19,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "11.0"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: AGPL-3.0
+  stars: 6779
+  language: TypeScript
+  last_commit_at: "2026-12-05T03:59:43Z"
+  last_release:
+    tag: "@standardnotes/desktop@3.203.0"
+    published_at: "2026-11-02T14:54:13Z"
+  archived: false
+  status: active

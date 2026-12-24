@@ -8,3 +8,14 @@ install:
     cask: calibre
   - method: download
     url: https://calibre-ebook.com/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 26845
+  language: Python
+  last_commit_at: "2026-12-24T17:23:25Z"
+  last_release:
+    tag: v9.21.0
+    published_at: "2026-12-18T05:08:10Z"
+  archived: false
+  status: active

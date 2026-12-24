@@ -8,3 +8,14 @@ install:
     cask: flashspace
   - method: download
     url: https://github.com/wojciech-kulik/FlashSpace/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 3582
+  language: Swift
+  last_commit_at: "2026-10-26T15:11:51Z"
+  last_release:
+    tag: v4.19.83
+    published_at: "2026-10-26T15:15:20Z"
+  archived: false
+  status: active

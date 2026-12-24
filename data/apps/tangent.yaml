@@ -6,3 +6,12 @@ repository: https://github.com/suchnsuch/Tangent
 install:
   - method: download
     url: https://www.tangentnotes.com/Download
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: Apache-2.0
+  stars: 597
+  language: TypeScript
+  last_commit_at: "2026-12-23T21:20:13Z"
+  last_release: null
+  archived: false
+  status: active

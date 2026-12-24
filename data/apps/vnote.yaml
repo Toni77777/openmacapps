@@ -18,3 +18,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "12.1"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: LGPL-3.0
+  stars: 13123
+  language: C++
+  last_commit_at: "2026-12-24T01:20:09Z"
+  last_release:
+    tag: v4.21.0
+    published_at: "2026-12-24T02:12:51Z"
+  archived: false
+  status: active

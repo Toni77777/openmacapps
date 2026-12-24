@@ -8,3 +8,14 @@ install:
     cask: qlmarkdown
   - method: download
     url: https://github.com/sbarex/QLMarkdown/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 3851
+  language: C++
+  last_commit_at: "2026-10-04T06:21:13Z"
+  last_release:
+    tag: 1.5.7
+    published_at: "2026-10-02T10:18:37Z"
+  archived: false
+  status: active

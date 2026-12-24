@@ -6,3 +6,14 @@ repository: https://github.com/sindresorhus/Gifski
 install:
   - method: download
     url: https://apps.apple.com/app/id1351639930
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 8636
+  language: Swift
+  last_commit_at: "2026-09-11T10:57:40Z"
+  last_release:
+    tag: v3.0.6
+    published_at: "2026-09-11T10:59:02Z"
+  archived: false
+  status: active

@@ -8,3 +8,14 @@ install:
     cask: dbeaver-community
   - method: download
     url: https://dbeaver.io/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: Apache-2.0
+  stars: 52807
+  language: Java
+  last_commit_at: "2026-12-24T15:39:12Z"
+  last_release:
+    tag: 26.3.1
+    published_at: "2026-12-20T18:45:41Z"
+  archived: false
+  status: active

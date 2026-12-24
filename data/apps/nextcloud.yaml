@@ -8,3 +8,14 @@ install:
     cask: nextcloud
   - method: download
     url: https://nextcloud.com/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-2.0
+  stars: 4011
+  language: C++
+  last_commit_at: "2026-12-24T05:57:15Z"
+  last_release:
+    tag: v35.0.7
+    published_at: "2026-12-22T17:41:52Z"
+  archived: false
+  status: active

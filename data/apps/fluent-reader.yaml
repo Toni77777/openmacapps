@@ -8,3 +8,14 @@ install:
     cask: fluent-reader
   - method: download
     url: https://github.com/yang991178/fluent-reader/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: BSD-3-Clause
+  stars: 9842
+  language: TypeScript
+  last_commit_at: "2026-10-29T21:19:12Z"
+  last_release:
+    tag: v1.3.2
+    published_at: "2026-10-29T21:29:19Z"
+  archived: false
+  status: active

@@ -20,3 +20,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "10.15"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 9956
+  language: Swift
+  last_commit_at: "2022-01-07T05:48:29Z"
+  last_release:
+    tag: v1.6.2
+    published_at: "2021-08-05T03:32:04Z"
+  archived: false
+  status: abandoned

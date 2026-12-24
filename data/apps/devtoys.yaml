@@ -8,3 +8,14 @@ install:
     cask: devtoys
   - method: download
     url: https://github.com/DevToys-app/DevToys/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 32430
+  language: C#
+  last_commit_at: "2026-09-29T00:45:50Z"
+  last_release:
+    tag: v1.0.13.0
+    published_at: "2023-07-25T14:23:58Z"
+  archived: false
+  status: active

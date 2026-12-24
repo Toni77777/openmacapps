@@ -6,3 +6,14 @@ repository: https://github.com/LibreSprite/LibreSprite
 install:
   - method: download
     url: https://github.com/LibreSprite/LibreSprite/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-2.0
+  stars: 9085
+  language: C++
+  last_commit_at: "2026-12-23T12:26:29Z"
+  last_release:
+    tag: v1.3
+    published_at: "2026-10-02T06:55:09Z"
+  archived: false
+  status: active

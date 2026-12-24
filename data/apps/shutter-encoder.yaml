@@ -8,3 +8,14 @@ install:
     cask: shutter-encoder
   - method: download
     url: https://www.shutterencoder.com/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 3017
+  language: Java
+  last_commit_at: "2026-12-23T20:58:09Z"
+  last_release:
+    tag: "20.6"
+    published_at: "2026-12-15T13:58:53Z"
+  archived: false
+  status: active

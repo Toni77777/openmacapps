@@ -18,3 +18,14 @@ bundle:
     - arm64
     - x86_64
   min_macos: "12.0"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MPL-2.0
+  stars: 2014
+  language: TypeScript
+  last_commit_at: "2026-12-24T21:50:24Z"
+  last_release:
+    tag: v0.15.1
+    published_at: "2026-12-24T23:03:59Z"
+  archived: false
+  status: active

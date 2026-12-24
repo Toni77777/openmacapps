@@ -8,3 +8,14 @@ install:
     cask: sonic-pi
   - method: download
     url: https://sonic-pi.net/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: null
+  stars: 12355
+  language: C++
+  last_commit_at: "2026-12-24T22:35:47Z"
+  last_release:
+    tag: desktop-v5.1.0
+    published_at: "2026-12-20T11:58:51Z"
+  archived: false
+  status: active

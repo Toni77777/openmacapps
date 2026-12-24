@@ -7,3 +7,14 @@ repository: https://github.com/doublecmd/doublecmd
 install:
   - method: download
     url: https://github.com/doublecmd/doublecmd/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-2.0
+  stars: 4968
+  language: Pascal
+  last_commit_at: "2026-12-24T19:09:31Z"
+  last_release:
+    tag: v1.2.12
+    published_at: "2026-12-12T09:37:10Z"
+  archived: false
+  status: active

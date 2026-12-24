@@ -8,3 +8,14 @@ install:
     cask: plezy
   - method: download
     url: https://github.com/edde746/plezy/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 4475
+  language: Dart
+  last_commit_at: "2026-11-23T19:57:33Z"
+  last_release:
+    tag: 2.26.0
+    published_at: "2026-11-09T01:46:46Z"
+  archived: false
+  status: active

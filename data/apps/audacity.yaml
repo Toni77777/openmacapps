@@ -8,3 +8,14 @@ install:
     cask: audacity
   - method: download
     url: https://github.com/audacity/audacity/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: null
+  stars: 19442
+  language: C++
+  last_commit_at: "2026-12-24T14:31:04Z"
+  last_release:
+    tag: Audacity-4.0.2
+    published_at: "2026-11-02T10:01:34Z"
+  archived: false
+  status: active

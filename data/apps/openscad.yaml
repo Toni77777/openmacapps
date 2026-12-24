@@ -7,3 +7,14 @@ repository: https://github.com/openscad/openscad
 install:
   - method: download
     url: https://www.openscad.org/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: null
+  stars: 10994
+  language: C++
+  last_commit_at: "2026-12-24T07:31:36Z"
+  last_release:
+    tag: openscad-2021.01
+    published_at: "2021-02-07T00:14:34Z"
+  archived: false
+  status: active

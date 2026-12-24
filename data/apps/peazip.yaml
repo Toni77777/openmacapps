@@ -8,3 +8,14 @@ install:
     url: https://github.com/peazip/PeaZip/releases/latest
 alternative_to:
   - WinZip
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: LGPL-3.0
+  stars: 8330
+  language: Pascal
+  last_commit_at: "2026-12-23T17:03:01Z"
+  last_release:
+    tag: 11.5.0
+    published_at: "2026-12-05T08:14:24Z"
+  archived: false
+  status: active

@@ -8,3 +8,14 @@ install:
     cask: macpass
   - method: download
     url: https://github.com/MacPass/MacPass/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: null
+  stars: 6911
+  language: Objective-C
+  last_commit_at: "2026-10-29T10:07:41Z"
+  last_release:
+    tag: 0.8.2
+    published_at: "2026-09-04T10:22:26Z"
+  archived: false
+  status: active

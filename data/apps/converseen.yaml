@@ -6,3 +6,14 @@ repository: https://github.com/Faster3ck/Converseen
 install:
   - method: download
     url: https://converseen.fasterland.net/download-for-macos/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 1217
+  language: C++
+  last_commit_at: "2026-11-17T21:34:38Z"
+  last_release:
+    tag: v0.15.2.9
+    published_at: "2026-10-05T16:46:49Z"
+  archived: false
+  status: active

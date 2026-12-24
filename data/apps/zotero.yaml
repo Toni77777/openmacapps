@@ -8,3 +8,12 @@ install:
     cask: zotero
   - method: download
     url: https://www.zotero.org/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: null
+  stars: 16295
+  language: JavaScript
+  last_commit_at: "2026-12-24T03:00:34Z"
+  last_release: null
+  archived: false
+  status: active

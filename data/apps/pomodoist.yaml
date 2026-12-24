@@ -6,3 +6,14 @@ repository: https://github.com/Kabanya/Pomodoist
 install:
   - method: download
     url: https://apps.apple.com/app/pomodoist/id6794391064
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: AGPL-3.0
+  stars: 329
+  language: Dart
+  last_commit_at: "2026-12-01T22:22:32Z"
+  last_release:
+    tag: v1.1.20
+    published_at: "2026-11-24T15:47:33Z"
+  archived: false
+  status: active

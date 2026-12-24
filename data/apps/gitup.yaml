@@ -8,3 +8,14 @@ install:
     cask: gitup-app
   - method: download
     url: https://github.com/git-up/GitUp/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 12201
+  language: Objective-C
+  last_commit_at: "2026-12-07T18:11:41Z"
+  last_release:
+    tag: v1.6.0
+    published_at: "2026-12-07T18:04:43Z"
+  archived: false
+  status: active

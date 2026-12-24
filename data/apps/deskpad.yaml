@@ -8,3 +8,14 @@ install:
     cask: deskpad
   - method: download
     url: https://github.com/Stengo/DeskPad/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: MIT
+  stars: 7990
+  language: Swift
+  last_commit_at: "2026-02-28T13:14:24Z"
+  last_release:
+    tag: v1.3.2
+    published_at: "2024-10-04T09:43:47Z"
+  archived: false
+  status: slow

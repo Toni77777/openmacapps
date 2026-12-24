@@ -7,3 +7,14 @@ repository: https://github.com/synfig/synfig
 install:
   - method: download
     url: https://github.com/synfig/synfig/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 2582
+  language: C++
+  last_commit_at: "2026-12-19T18:15:00Z"
+  last_release:
+    tag: v1.5.5
+    published_at: "2026-03-16T08:26:12Z"
+  archived: false
+  status: active

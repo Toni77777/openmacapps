@@ -7,3 +7,14 @@ repository: https://github.com/wireapp/wire-desktop
 install:
   - method: download
     url: https://github.com/wireapp/wire-desktop/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 1132
+  language: TypeScript
+  last_commit_at: "2026-12-21T07:32:38Z"
+  last_release:
+    tag: windows/3.47.5383
+    published_at: "2026-12-18T13:56:10Z"
+  archived: false
+  status: active

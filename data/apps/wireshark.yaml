@@ -8,3 +8,12 @@ install:
     cask: wireshark-app
   - method: download
     url: https://www.wireshark.org/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-2.0
+  stars: 10686
+  language: C
+  last_commit_at: "2026-12-24T15:26:30Z"
+  last_release: null
+  archived: false
+  status: active

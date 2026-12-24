@@ -7,3 +7,14 @@ repository: https://github.com/LMMS/lmms
 install:
   - method: download
     url: https://github.com/LMMS/lmms/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-2.0
+  stars: 10872
+  language: C++
+  last_commit_at: "2026-12-21T21:39:49Z"
+  last_release:
+    tag: v1.2.2
+    published_at: "2020-07-04T12:35:12Z"
+  archived: false
+  status: active

@@ -8,3 +8,14 @@ install:
     cask: onlyoffice
   - method: download
     url: https://github.com/ONLYOFFICE/DesktopEditors/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: AGPL-3.0
+  stars: 6037
+  language: null
+  last_commit_at: "2026-11-13T11:10:27Z"
+  last_release:
+    tag: v10.0.0
+    published_at: "2026-10-13T10:18:58Z"
+  archived: false
+  status: active

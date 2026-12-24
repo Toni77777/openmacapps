@@ -8,3 +8,14 @@ install:
     cask: ungoogled-chromium
   - method: download
     url: https://github.com/ungoogled-software/ungoogled-chromium-macos/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: BSD-3-Clause
+  stars: 741
+  language: Python
+  last_commit_at: "2026-12-18T22:57:39Z"
+  last_release:
+    tag: 159.0.8154.112-1.1
+    published_at: "2026-12-19T07:36:58Z"
+  archived: false
+  status: active

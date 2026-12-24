@@ -18,3 +18,14 @@ bundle:
   architectures:
     - arm64
   min_macos: "15.0"
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 958
+  language: Swift
+  last_commit_at: "2026-12-23T11:32:48Z"
+  last_release:
+    tag: v0.12.1
+    published_at: "2026-12-23T11:43:26Z"
+  archived: false
+  status: active

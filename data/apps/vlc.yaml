@@ -8,3 +8,12 @@ install:
     cask: vlc
   - method: download
     url: https://www.videolan.org/vlc/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-2.0
+  stars: 20936
+  language: C
+  last_commit_at: "2026-12-24T16:43:14Z"
+  last_release: null
+  archived: false
+  status: active

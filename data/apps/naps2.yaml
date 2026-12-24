@@ -8,3 +8,14 @@ install:
     cask: naps2
   - method: download
     url: https://github.com/cyanfish/naps2/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: null
+  stars: 4965
+  language: C#
+  last_commit_at: "2026-12-06T01:09:44Z"
+  last_release:
+    tag: v8.6.1
+    published_at: "2026-11-19T02:45:45Z"
+  archived: false
+  status: active

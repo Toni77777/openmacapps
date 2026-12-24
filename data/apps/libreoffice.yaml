@@ -8,3 +8,12 @@ install:
     cask: libreoffice
   - method: download
     url: https://www.libreoffice.org/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 4837
+  language: C++
+  last_commit_at: "2026-12-24T18:32:11Z"
+  last_release: null
+  archived: false
+  status: active

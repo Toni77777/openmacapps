@@ -8,3 +8,12 @@ install:
     cask: gimp
   - method: download
     url: https://www.gimp.org/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: null
+  stars: 6685
+  language: C
+  last_commit_at: "2026-12-24T11:20:09Z"
+  last_release: null
+  archived: false
+  status: active

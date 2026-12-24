@@ -8,3 +8,14 @@ install:
     cask: drawio
   - method: download
     url: https://github.com/jgraph/drawio-desktop/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 64601
+  language: JavaScript
+  last_commit_at: "2026-12-23T23:55:42Z"
+  last_release:
+    tag: v33.0.9
+    published_at: "2026-12-24T08:37:45Z"
+  archived: false
+  status: active

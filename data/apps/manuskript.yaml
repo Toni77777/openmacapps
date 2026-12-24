@@ -7,3 +7,14 @@ repository: https://github.com/olivierkes/manuskript
 install:
   - method: download
     url: https://github.com/olivierkes/manuskript/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 2514
+  language: Python
+  last_commit_at: "2026-12-01T09:07:38Z"
+  last_release:
+    tag: 0.17.0
+    published_at: "2025-06-30T19:13:12Z"
+  archived: false
+  status: active

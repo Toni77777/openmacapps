@@ -8,3 +8,14 @@ install:
     cask: rawtherapee
   - method: download
     url: https://rawtherapee.com/
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: GPL-3.0
+  stars: 4354
+  language: C++
+  last_commit_at: "2026-11-29T19:36:59Z"
+  last_release:
+    tag: "5.13"
+    published_at: "2026-07-26T18:07:26Z"
+  archived: false
+  status: active

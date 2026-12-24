@@ -8,3 +8,14 @@ install:
     cask: grishka/grishka/neardrop
   - method: download
     url: https://github.com/grishka/NearDrop/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: Unlicense
+  stars: 6386
+  language: Swift
+  last_commit_at: "2026-09-19T20:40:44Z"
+  last_release:
+    tag: v2.2.2
+    published_at: "2026-09-19T20:41:49Z"
+  archived: false
+  status: active

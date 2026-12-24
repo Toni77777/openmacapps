@@ -8,3 +8,14 @@ install:
     cask: krtirtho/apps/spotube
   - method: download
     url: https://github.com/team-spotube/spotube/releases/latest
+github:
+  checked_at: "2026-12-24T23:45:39Z"
+  license: AGPL-3.0
+  stars: 51526
+  language: Kotlin
+  last_commit_at: "2026-12-07T11:43:25Z"
+  last_release:
+    tag: v6.2.0
+    published_at: "2026-12-08T03:28:41Z"
+  archived: false
+  status: active
