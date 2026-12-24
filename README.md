@@ -2,7 +2,7 @@
 
 An open catalogue of open source apps for macOS, with facts that are checked instead of claimed: whether an app is native or Electron, how large it is, whether it runs natively on Apple Silicon, and whether the project is still maintained.
 
-The catalogue is in early development and has no website yet. The data is already in this repository, one file per app in [`data/apps`](data/apps).
+The catalogue is in early development. The data is in this repository, one file per app in [`data/apps`](data/apps), and the [website](site) is built from it.
 
 ## What makes it different
 
@@ -30,6 +30,7 @@ npm test           # run the tests
 | [`data/apps`](data/apps) | The catalogue, one YAML file per app |
 | [`schema/app.schema.json`](schema/app.schema.json) | Every field of an app file |
 | [`scripts`](scripts) | Validation and data collection |
+| [`site`](site) | The website, with [its own instructions](site/README.md) |
 | [`test`](test) | Tests |
 | [`roadmap.md`](roadmap.md) | Plans for the project, in Russian |
 
