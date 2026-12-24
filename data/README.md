@@ -26,7 +26,9 @@ The [Update GitHub metadata](../.github/workflows/github-metadata.yml) workflow 
 
 ## Bundle data
 
-`npm run sync:bundles` downloads the Mac build of each app's latest GitHub release, reads it without running it, and writes `bundle`. It needs [7-Zip](https://www.7-zip.org) (`7zz` or `7z`) on the path. Set `GITHUB_TOKEN` to raise the API rate limit.
+The [Update bundle data](../.github/workflows/bundle-data.yml) workflow checks for new releases once a day. It downloads the Mac build of each app's latest GitHub release, reads it without running it, and writes `bundle`.
+
+To run it on your machine, use `npm run sync:bundles`. It needs [7-Zip](https://www.7-zip.org) (`7zz` or `7z`) on the path. Set `GITHUB_TOKEN` to raise the API rate limit.
 
 - Name apps to limit the run: `npm run sync:bundles -- joplin stats`.
 - An app whose latest release was already analysed is skipped. Add `--force` to analyse it again: `npm run sync:bundles -- --force joplin`.

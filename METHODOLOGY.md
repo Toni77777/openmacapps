@@ -41,7 +41,7 @@ The status only measures activity. A small, finished app can be `slow` and still
 
 ## Bundle data
 
-A script downloads the Mac build of the app's latest GitHub release, unpacks it and reads the files inside. It never runs the app. Maintainers start the script by hand for now, so this section can be older than the latest release. `release_tag` shows which version was checked, and `source_url` shows which file.
+A [scheduled workflow](.github/workflows/bundle-data.yml) looks for new releases once a day. It downloads the Mac build of the app's latest GitHub release, unpacks it and reads the files inside. It never runs the app. A release that was already checked is not downloaded again, so `checked_at` can be older than a day. `release_tag` shows which version was checked, and `source_url` shows which file.
 
 ### Which file is checked
 

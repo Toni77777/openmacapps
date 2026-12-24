@@ -4,10 +4,10 @@ on:
   pull_request:
   push:
     branches: [main]
-  # Commits made with GITHUB_TOKEN do not start a push workflow, so follow the job that makes them.
-  # It can fail for some apps and still commit the others, so its result does not matter here.
+  # Commits made with GITHUB_TOKEN do not start a push workflow, so follow the jobs that make them.
+  # They can fail for some apps and still commit the others, so their result does not matter here.
   workflow_run:
-    workflows: [Update GitHub metadata]
+    workflows: [Update GitHub metadata, Update bundle data]
     types: [completed]
     branches: [main]
   workflow_dispatch:

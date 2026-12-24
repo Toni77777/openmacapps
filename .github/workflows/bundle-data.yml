@@ -1,0 +1,53 @@
+name: Update bundle data
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # daily, an hour after the GitHub metadata
+  workflow_dispatch:
+
+permissions:
+  contents: write # commits the refreshed files to main
+
+# Same group as github-metadata.yml: both write to data/apps, so they must not overlap.
+concurrency:
+  group: github-metadata
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Analyse new releases
+        id: sync
+        # Apps that could be read are still committed, also when the time runs out.
+        # The last step reports the failure.
+        continue-on-error: true
+        timeout-minutes: 100
+        run: npm run sync:bundles
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # Commits made with GITHUB_TOKEN do not start other workflows, so check the data here.
+      - run: npm run validate
+      - name: Commit changes
+        run: |
+          git add data/apps
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update bundle data"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Fail if some apps were not updated
+        if: steps.sync.outcome == 'failure'
+        run: exit 1
