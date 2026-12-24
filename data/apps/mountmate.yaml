@@ -7,3 +7,14 @@ install:
     cask: mountmate
   - method: download
     url: https://github.com/homielab/mountmate/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:13:06Z"
+  release_tag: v6.12
+  source_url: https://github.com/homielab/mountmate/releases/download/v6.12/MountMate_6.12.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 18006148
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

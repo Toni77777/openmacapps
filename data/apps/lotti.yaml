@@ -5,3 +5,14 @@ repository: https://github.com/matthiasn/lotti
 install:
   - method: download
     url: https://github.com/matthiasn/lotti/releases
+bundle:
+  checked_at: "2026-12-24T22:12:40Z"
+  release_tag: 1.1.112+4502
+  source_url: https://github.com/matthiasn/lotti/releases/download/1.1.112%2B4502/Lotti.dmg
+  runtime: other
+  framework: Flutter
+  size_bytes: 316360058
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.0"

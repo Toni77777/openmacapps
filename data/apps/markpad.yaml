@@ -7,3 +7,14 @@ install:
     cask: markpad
   - method: download
     url: https://github.com/sftwrdotdev/Markpad/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:46Z"
+  release_tag: v2.9.4
+  source_url: https://github.com/sftwrdotdev/Markpad/releases/download/v2.9.4/Markpad_2.9.4_universal.dmg
+  runtime: other
+  framework: Tauri
+  size_bytes: 29941984
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

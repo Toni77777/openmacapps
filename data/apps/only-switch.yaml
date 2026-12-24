@@ -7,3 +7,14 @@ install:
     cask: only-switch
   - method: download
     url: https://github.com/jacklandrin/OnlySwitch/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:13:16Z"
+  release_tag: release_3.9.2
+  source_url: https://github.com/jacklandrin/OnlySwitch/releases/download/release_3.9.2/OnlySwitch.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 84721158
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.0"

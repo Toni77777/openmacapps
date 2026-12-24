@@ -7,3 +7,14 @@ install:
     cask: markedit
   - method: download
     url: https://github.com/MarkEdit-app/MarkEdit/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:43Z"
+  release_tag: v1.38.0
+  source_url: https://github.com/MarkEdit-app/MarkEdit/releases/download/v1.38.0/MarkEdit-1.38.0-apple-silicon.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 6488403
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "26.0"

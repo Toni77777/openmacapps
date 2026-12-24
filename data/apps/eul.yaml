@@ -7,3 +7,14 @@ install:
     cask: eul
   - method: download
     url: https://github.com/gao-sun/eul/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:18Z"
+  release_tag: v1.6.2
+  source_url: https://github.com/gao-sun/eul/releases/download/v1.6.2/eul.app.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 10726521
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.15"

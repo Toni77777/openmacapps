@@ -5,3 +5,14 @@ repository: https://github.com/purocean/yn
 install:
   - method: download
     url: https://github.com/purocean/yn/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:14:59Z"
+  release_tag: v3.93.1
+  source_url: https://github.com/purocean/yn/releases/download/v3.93.1/Yank-Note-mac-arm64-3.93.1.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 464306313
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

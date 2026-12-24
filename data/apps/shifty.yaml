@@ -7,3 +7,14 @@ install:
     cask: shifty
   - method: download
     url: https://github.com/thompsonate/Shifty/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:13:24Z"
+  release_tag: v1.2
+  source_url: https://github.com/thompsonate/Shifty/releases/download/v1.2/Shifty-1.2.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 44962406
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.12"

@@ -7,3 +7,14 @@ install:
     cask: relikd/tap/barss
   - method: download
     url: https://github.com/relikd/baRSS/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:01Z"
+  release_tag: v1.6.2
+  source_url: https://github.com/relikd/baRSS/releases/download/v1.6.2/baRSS_1.6.2.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 1504395
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

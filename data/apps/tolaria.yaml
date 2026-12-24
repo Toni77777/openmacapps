@@ -7,3 +7,14 @@ install:
     cask: tolaria
   - method: download
     url: https://github.com/refactoringhq/tolaria/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:14:31Z"
+  release_tag: v2026-12-24
+  source_url: https://github.com/refactoringhq/tolaria/releases/download/v2026-12-24/Tolaria_2026.12.24_macOS_Silicon.dmg
+  runtime: other
+  framework: Tauri
+  size_bytes: 42281234
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

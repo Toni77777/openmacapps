@@ -5,3 +5,13 @@ repository: https://github.com/OMARVII/Shotnix
 install:
   - method: download
     url: https://github.com/OMARVII/Shotnix/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:13:25Z"
+  release_tag: v0.37.0-beta
+  source_url: https://github.com/OMARVII/Shotnix/releases/download/v0.37.0-beta/Shotnix-v0.37.0-beta-macOS.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 27751518
+  architectures:
+    - arm64
+  min_macos: "13.0"

@@ -7,3 +7,14 @@ install:
     cask: simplenote
   - method: download
     url: https://github.com/Automattic/simplenote-electron/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:13:29Z"
+  release_tag: v2.27.3
+  source_url: https://github.com/Automattic/simplenote-electron/releases/download/v2.27.3/Simplenote-macOS-2.27.3.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 647274243
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

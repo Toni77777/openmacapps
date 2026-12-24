@@ -7,3 +7,14 @@ install:
     cask: zettlr
   - method: download
     url: https://github.com/Zettlr/Zettlr/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:15:07Z"
+  release_tag: v4.11.1
+  source_url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-arm64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 578676586
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

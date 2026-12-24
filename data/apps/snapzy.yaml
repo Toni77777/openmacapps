@@ -9,3 +9,14 @@ install:
     url: https://github.com/duongductrong/Snapzy/releases/latest
 replaces:
   - CleanShot X
+bundle:
+  checked_at: "2026-12-24T22:13:48Z"
+  release_tag: v2.3.4
+  source_url: https://github.com/duongductrong/Snapzy/releases/download/v2.3.4/Snapzy-v2.3.4.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 109671939
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

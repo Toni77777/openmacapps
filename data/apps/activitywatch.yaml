@@ -7,3 +7,14 @@ install:
     cask: activitywatch
   - method: download
     url: https://github.com/ActivityWatch/activitywatch/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:11:55Z"
+  release_tag: v0.14.5
+  source_url: https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.5/activitywatch-tauri-v0.14.5-macos-arm64.dmg
+  runtime: other
+  framework: Tauri
+  size_bytes: 150468163
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

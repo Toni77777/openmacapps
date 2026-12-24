@@ -7,3 +7,14 @@ install:
     cask: portkiller
   - method: download
     url: https://github.com/productdevbook/port-killer/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:13:19Z"
+  release_tag: v3.4.0
+  source_url: https://github.com/productdevbook/port-killer/releases/download/v3.4.0/PortKiller-v3.4.0-macos.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 24007300
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "15.0"

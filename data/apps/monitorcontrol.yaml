@@ -7,3 +7,14 @@ install:
     cask: monitorcontrol
   - method: download
     url: https://github.com/MonitorControl/MonitorControl/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:13:06Z"
+  release_tag: v4.4.0
+  source_url: https://github.com/MonitorControl/MonitorControl/releases/download/v4.4.0/MonitorControl.4.4.0.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 40077970
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.14"

@@ -7,3 +7,14 @@ install:
     cask: logseq
   - method: download
     url: https://github.com/logseq/logseq/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:35Z"
+  release_tag: 2.0.4
+  source_url: https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-arm64-2.0.4.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 542705026
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

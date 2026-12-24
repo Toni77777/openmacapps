@@ -7,3 +7,13 @@ install:
     cask: vorssaint
   - method: download
     url: https://github.com/vorssaint/vorssaint-utils/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:14:48Z"
+  release_tag: v3.4.7
+  source_url: https://github.com/vorssaint/vorssaint-utils/releases/download/v3.4.7/Vorssaint-3.4.7.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 99247119
+  architectures:
+    - arm64
+  min_macos: "14.0"

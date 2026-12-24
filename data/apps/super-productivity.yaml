@@ -7,3 +7,14 @@ install:
     cask: super-productivity
   - method: download
     url: https://github.com/super-productivity/super-productivity/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:14:16Z"
+  release_tag: v20.4.0
+  source_url: https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-universal.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 615833497
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

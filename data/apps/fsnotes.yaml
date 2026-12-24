@@ -7,3 +7,14 @@ install:
     cask: fsnotes
   - method: download
     url: https://github.com/glushchenko/fsnotes/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:20Z"
+  release_tag: v7.6.4
+  source_url: https://github.com/glushchenko/fsnotes/releases/download/v7.6.4/FSNotes_v7.6.4.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 39442898
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.4"

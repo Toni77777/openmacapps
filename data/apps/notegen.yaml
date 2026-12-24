@@ -5,3 +5,14 @@ repository: https://github.com/codexu/note-gen
 install:
   - method: download
     url: https://notegen.top/en/download
+bundle:
+  checked_at: "2026-12-24T22:13:08Z"
+  release_tag: note-gen-v0.42.0
+  source_url: https://github.com/codexu/note-gen/releases/download/note-gen-v0.42.0/NoteGen_0.42.0_aarch64.dmg
+  runtime: other
+  framework: Tauri
+  size_bytes: 46308850
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

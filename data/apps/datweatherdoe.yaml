@@ -7,3 +7,14 @@ install:
     cask: datweatherdoe
   - method: download
     url: https://github.com/inderdhir/DatWeatherDoe/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:11Z"
+  release_tag: 5.6.2
+  source_url: https://github.com/inderdhir/DatWeatherDoe/releases/download/5.6.2/DatWeatherDoe-5.6.2.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 1241633
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

@@ -7,3 +7,14 @@ install:
     cask: xbar
   - method: download
     url: https://github.com/matryer/xbar/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:14:49Z"
+  release_tag: v2.1.7-beta
+  source_url: https://github.com/matryer/xbar/releases/download/v2.1.7-beta/xbar.v2.1.7-beta.dmg
+  runtime: other
+  framework: Wails
+  size_bytes: 25142255
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: 10.13.0

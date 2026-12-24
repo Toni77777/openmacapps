@@ -9,3 +9,14 @@ install:
     url: https://github.com/lzhgus/Capso/releases/latest
 replaces:
   - CleanShot X
+bundle:
+  checked_at: "2026-12-24T22:12:09Z"
+  release_tag: v1.4.4
+  source_url: https://github.com/lzhgus/Capso/releases/download/v1.4.4/Capso-1.4.4.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 28248049
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "15.0"

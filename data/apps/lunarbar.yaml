@@ -7,3 +7,14 @@ install:
     cask: lunarbar
   - method: download
     url: https://github.com/LunarBar-app/LunarBar/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:40Z"
+  release_tag: v1.10.2
+  source_url: https://github.com/LunarBar-app/LunarBar/releases/download/v1.10.2/LunarBar-1.10.2-apple-silicon.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 906411
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "26.0"

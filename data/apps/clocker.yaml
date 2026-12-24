@@ -7,3 +7,14 @@ install:
     cask: clocker
   - method: download
     url: https://github.com/n0shake/clocker/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:10Z"
+  release_tag: v26.13
+  source_url: https://github.com/n0shake/clocker/releases/download/v26.13/Clocker.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 10367021
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.0"

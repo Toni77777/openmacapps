@@ -7,3 +7,14 @@ install:
     cask: masscode
   - method: download
     url: https://github.com/massCodeIO/massCode/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:13:03Z"
+  release_tag: v6.5.1
+  source_url: https://github.com/massCodeIO/massCode/releases/download/v6.5.1/massCode-6.5.1-arm64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 829486274
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

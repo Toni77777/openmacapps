@@ -7,3 +7,14 @@ install:
     cask: itsypad
   - method: download
     url: https://github.com/nickustinov/itsypad-macos/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:22Z"
+  release_tag: v1.20.0
+  source_url: https://github.com/nickustinov/itsypad-macos/releases/download/v1.20.0/Itsypad-1.20.0.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 9545061
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.0"

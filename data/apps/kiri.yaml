@@ -5,3 +5,14 @@ repository: https://github.com/yuxino/Kiri
 install:
   - method: download
     url: https://github.com/yuxino/Kiri/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:30Z"
+  release_tag: v1.7.5
+  source_url: https://github.com/yuxino/Kiri/releases/download/v1.7.5/kiri_1.7.5_universal.dmg
+  runtime: other
+  framework: Tauri
+  size_bytes: 93110963
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.0"

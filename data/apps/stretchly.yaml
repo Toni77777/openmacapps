@@ -6,3 +6,14 @@ repository: https://github.com/hovancik/stretchly
 install:
   - method: download
     url: https://github.com/hovancik/stretchly/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:14:11Z"
+  release_tag: v1.23.0
+  source_url: https://github.com/hovancik/stretchly/releases/download/v1.23.0/Stretchly-1.23.0-arm64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 370713969
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

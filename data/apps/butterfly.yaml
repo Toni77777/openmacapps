@@ -5,3 +5,14 @@ repository: https://github.com/LinwoodDev/Butterfly
 install:
   - method: download
     url: https://butterfly.linwood.dev/downloads
+bundle:
+  checked_at: "2026-12-24T22:12:07Z"
+  release_tag: v2.6.5
+  source_url: https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.5/linwood-butterfly-macos.dmg
+  runtime: other
+  framework: Flutter
+  size_bytes: 136984763
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

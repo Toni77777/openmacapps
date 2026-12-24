@@ -7,3 +7,14 @@ install:
     cask: finetune
   - method: download
     url: https://github.com/ronitsingh10/FineTune/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:19Z"
+  release_tag: v1.9.0
+  source_url: https://github.com/ronitsingh10/FineTune/releases/download/v1.9.0/FineTune.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 10580359
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "15.4"

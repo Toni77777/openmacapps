@@ -7,3 +7,14 @@ install:
     cask: realskyrin/tap/capcap
   - method: download
     url: https://github.com/realskyrin/capcap/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:08Z"
+  release_tag: release-v1.7.31
+  source_url: https://github.com/realskyrin/capcap/releases/download/release-v1.7.31/capcap-1.7.31-macos.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 19003368
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.0"

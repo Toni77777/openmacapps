@@ -7,3 +7,14 @@ install:
     cask: bettershot
   - method: download
     url: https://github.com/KartikLabhshetwar/better-shot/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:05Z"
+  release_tag: v0.5.9
+  source_url: https://github.com/KartikLabhshetwar/better-shot/releases/download/v0.5.9/BetterShot-0.5.9_arm64.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 55317931
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.0"

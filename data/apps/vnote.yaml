@@ -6,3 +6,14 @@ repository: https://github.com/vnotex/vnote
 install:
   - method: download
     url: https://github.com/vnotex/vnote/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:14:47Z"
+  release_tag: v4.21.0
+  source_url: https://github.com/vnotex/vnote/releases/download/v4.21.0/VNote-4.21.0-mac-universal-macos12.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 789482647
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.1"

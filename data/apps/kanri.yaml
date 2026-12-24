@@ -7,3 +7,14 @@ install:
     cask: kanriapp/cask/kanri
   - method: download
     url: https://github.com/kanriapp/kanri/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:23Z"
+  release_tag: app-v0.8.2
+  source_url: https://github.com/kanriapp/kanri/releases/download/app-v0.8.2/kanri_0.8.2_aarch64.dmg
+  runtime: other
+  framework: Tauri
+  size_bytes: 12901156
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

@@ -7,3 +7,14 @@ install:
     cask: macshot
   - method: download
     url: https://github.com/sw33tLie/macshot/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:42Z"
+  release_tag: v4.4.0
+  source_url: https://github.com/sw33tLie/macshot/releases/download/v4.4.0/MacShot-Offline.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 25629083
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.3"

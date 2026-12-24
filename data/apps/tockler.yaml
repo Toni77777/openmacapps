@@ -5,3 +5,14 @@ repository: https://github.com/MayGo/tockler
 install:
   - method: download
     url: https://github.com/MayGo/tockler/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:14:30Z"
+  release_tag: v4.0.21
+  source_url: https://github.com/MayGo/tockler/releases/download/v4.0.21/Tockler-4.0.21-arm64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 316943631
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

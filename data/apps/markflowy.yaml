@@ -5,3 +5,14 @@ repository: https://github.com/drl990114/MarkFlowy
 install:
   - method: download
     url: https://github.com/drl990114/MarkFlowy/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:45Z"
+  release_tag: v1.5.2
+  source_url: https://github.com/drl990114/MarkFlowy/releases/download/v1.5.2/MarkFlowy_v1.5.2_aarch64.dmg
+  runtime: other
+  framework: Tauri
+  size_bytes: 54590586
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

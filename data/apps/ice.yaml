@@ -7,3 +7,14 @@ install:
     cask: jordanbaird-ice
   - method: download
     url: https://github.com/jordanbaird/Ice/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:12:22Z"
+  release_tag: 0.11.12
+  source_url: https://github.com/jordanbaird/Ice/releases/download/0.11.12/Ice.zip
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 7886424
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.0"

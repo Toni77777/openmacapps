@@ -7,3 +7,14 @@ install:
     cask: meetingbar
   - method: download
     url: https://github.com/leits/MeetingBar/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:13:03Z"
+  release_tag: v5.0.0
+  source_url: https://github.com/leits/MeetingBar/releases/download/v5.0.0/MeetingBar.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 12392816
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

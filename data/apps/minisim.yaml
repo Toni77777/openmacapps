@@ -7,3 +7,14 @@ install:
     cask: minisim
   - method: download
     url: https://github.com/okwasniewski/MiniSim/releases/latest
+bundle:
+  checked_at: "2026-12-24T22:13:05Z"
+  release_tag: v0.10.0
+  source_url: https://github.com/okwasniewski/MiniSim/releases/download/v0.10.0/MiniSim.app.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 8065000
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"
