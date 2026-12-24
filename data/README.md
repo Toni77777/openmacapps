@@ -11,3 +11,15 @@ Put versions and dates in quotes (`"13.0"`), otherwise YAML reads them as number
 Every field is described in [`schema/app.schema.json`](../schema/app.schema.json). [`test/fixtures/complete.yaml`](../test/fixtures/complete.yaml) is a made-up app with every field filled in.
 
 Check your changes with `npm ci` and `npm run validate`.
+
+## GitHub data and project status
+
+The [Update GitHub metadata](../.github/workflows/github-metadata.yml) workflow refreshes `github` in every file once a day. To run it on your machine, use `GITHUB_TOKEN=... npm run sync:github`.
+
+`status` depends on the last commit to the default branch or the last stable release, whichever is newer:
+
+| Status | Last activity |
+|---|---|
+| `active` | up to 180 days ago |
+| `slow` | up to 730 days ago |
+| `abandoned` | more than 730 days ago, or the repository is archived |
