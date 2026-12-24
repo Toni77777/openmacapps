@@ -1,0 +1,22 @@
+name: Bug
+description: Report a problem with the scripts, checks or documentation.
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Commands or links, and the full error text if there is one.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: For problems with the scripts, your operating system and the output of `node --version`.
