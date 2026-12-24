@@ -1,0 +1,7 @@
+name: Butterfly
+description: Takes notes and draws on an endless canvas.
+category: notes
+repository: https://github.com/LinwoodDev/Butterfly
+install:
+  - method: download
+    url: https://butterfly.linwood.dev/downloads

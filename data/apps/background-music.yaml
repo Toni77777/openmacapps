@@ -1,0 +1,9 @@
+name: Background Music
+description: Sets the volume of each app and pauses music when other audio plays.
+category: menu-bar
+repository: https://github.com/kyleneideck/BackgroundMusic
+install:
+  - method: homebrew
+    cask: background-music
+  - method: download
+    url: https://github.com/kyleneideck/BackgroundMusic/releases/latest

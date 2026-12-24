@@ -1,0 +1,9 @@
+name: MountMate
+description: Mounts, unmounts and ejects external drives and network shares.
+category: menu-bar
+repository: https://github.com/homielab/mountmate
+install:
+  - method: homebrew
+    cask: mountmate
+  - method: download
+    url: https://github.com/homielab/mountmate/releases/latest

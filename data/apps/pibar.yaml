@@ -1,0 +1,9 @@
+name: PiBar
+description: Shows statistics of Pi-hole ad blockers and turns them on or off.
+category: menu-bar
+repository: https://github.com/amiantos/pibar
+install:
+  - method: homebrew
+    cask: pibar
+  - method: download
+    url: https://github.com/amiantos/pibar/releases/latest

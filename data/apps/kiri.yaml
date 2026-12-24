@@ -1,0 +1,7 @@
+name: Kiri
+description: Takes scrolling screenshots, recognises text and records the screen.
+category: screenshots
+repository: https://github.com/yuxino/Kiri
+install:
+  - method: download
+    url: https://github.com/yuxino/Kiri/releases/latest

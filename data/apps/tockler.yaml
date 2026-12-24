@@ -1,0 +1,7 @@
+name: Tockler
+description: Records the apps and windows you use and shows them on a timeline.
+category: tasks
+repository: https://github.com/MayGo/tockler
+install:
+  - method: download
+    url: https://github.com/MayGo/tockler/releases/latest

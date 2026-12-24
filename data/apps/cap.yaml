@@ -1,0 +1,11 @@
+name: Cap
+description: Records the screen, edits the recording and shares it with a link.
+category: screenshots
+repository: https://github.com/CapSoftware/Cap
+install:
+  - method: homebrew
+    cask: cap
+  - method: download
+    url: https://cap.so/download
+replaces:
+  - Loom

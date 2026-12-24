@@ -1,0 +1,9 @@
+name: Trilium Notes
+description: Organises notes in a tree to build a personal knowledge base.
+category: notes
+repository: https://github.com/TriliumNext/Trilium
+install:
+  - method: homebrew
+    cask: trilium-notes
+  - method: download
+    url: https://github.com/TriliumNext/Trilium/releases/latest

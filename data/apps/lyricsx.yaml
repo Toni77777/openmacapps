@@ -1,0 +1,9 @@
+name: LyricsX
+description: Finds and shows lyrics of the song that is playing.
+category: menu-bar
+repository: https://github.com/ddddxxx/LyricsX
+install:
+  - method: homebrew
+    cask: lyricsx
+  - method: download
+    url: https://github.com/ddddxxx/LyricsX/releases/latest

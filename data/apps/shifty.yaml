@@ -1,0 +1,9 @@
+name: Shifty
+description: Adjusts Night Shift and turns it off for chosen apps, websites and times.
+category: menu-bar
+repository: https://github.com/thompsonate/Shifty
+install:
+  - method: homebrew
+    cask: shifty
+  - method: download
+    url: https://github.com/thompsonate/Shifty/releases/latest

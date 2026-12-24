@@ -1,0 +1,9 @@
+name: Zettlr
+description: Markdown editor for notes and academic writing, with citations and export.
+category: notes
+repository: https://github.com/Zettlr/Zettlr
+install:
+  - method: homebrew
+    cask: zettlr
+  - method: download
+    url: https://github.com/Zettlr/Zettlr/releases/latest

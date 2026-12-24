@@ -1,0 +1,9 @@
+name: MonitorControl
+description: Controls the brightness, contrast and volume of external displays.
+category: menu-bar
+repository: https://github.com/MonitorControl/MonitorControl
+install:
+  - method: homebrew
+    cask: monitorcontrol
+  - method: download
+    url: https://github.com/MonitorControl/MonitorControl/releases/latest

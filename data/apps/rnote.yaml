@@ -1,0 +1,9 @@
+name: Rnote
+description: Takes handwritten notes, sketches, and annotates documents and pictures.
+category: notes
+repository: https://github.com/flxzt/rnote
+install:
+  - method: homebrew
+    cask: rnote
+  - method: download
+    url: https://gitlab.com/dehesselle/rnote_macos/-/releases/permalink/latest

@@ -1,0 +1,11 @@
+name: AppFlowy
+description: Workspace for documents, wikis, databases and project boards.
+category: notes
+repository: https://github.com/AppFlowy-IO/AppFlowy
+install:
+  - method: homebrew
+    cask: appflowy
+  - method: download
+    url: https://github.com/AppFlowy-IO/AppFlowy/releases/latest
+replaces:
+  - Notion

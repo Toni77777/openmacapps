@@ -1,0 +1,9 @@
+name: MarkEdit
+description: Edits Markdown files in a simple window modelled on TextEdit.
+category: notes
+repository: https://github.com/MarkEdit-app/MarkEdit
+install:
+  - method: homebrew
+    cask: markedit
+  - method: download
+    url: https://github.com/MarkEdit-app/MarkEdit/releases/latest

@@ -1,0 +1,9 @@
+name: MiddleClick
+description: Turns a three-finger click or tap on a trackpad into a middle click.
+category: menu-bar
+repository: https://github.com/artginzburg/MiddleClick
+install:
+  - method: homebrew
+    cask: middleclick
+  - method: download
+    url: https://github.com/artginzburg/MiddleClick/releases/latest

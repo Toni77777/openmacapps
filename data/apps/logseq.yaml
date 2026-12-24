@@ -1,0 +1,9 @@
+name: Logseq
+description: Outliner for linked notes, daily journals and tasks.
+category: notes
+repository: https://github.com/logseq/logseq
+install:
+  - method: homebrew
+    cask: logseq
+  - method: download
+    url: https://github.com/logseq/logseq/releases/latest

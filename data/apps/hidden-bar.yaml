@@ -1,0 +1,9 @@
+name: Hidden Bar
+description: Hides menu bar items behind a small arrow.
+category: menu-bar
+repository: https://github.com/consolelabs/hidden
+install:
+  - method: homebrew
+    cask: hiddenbar
+  - method: download
+    url: https://github.com/consolelabs/hidden/releases/latest

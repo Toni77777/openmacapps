@@ -1,0 +1,7 @@
+name: Pomodoro
+description: Runs Pomodoro work and break timers from the menu bar.
+category: tasks
+repository: https://github.com/G07cha/pomodoro
+install:
+  - method: download
+    url: https://github.com/G07cha/pomodoro/releases/latest

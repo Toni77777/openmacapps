@@ -1,0 +1,9 @@
+name: MiaoYan
+description: Markdown editor that keeps notes as files in a local folder.
+category: notes
+repository: https://github.com/tw93/MiaoYan
+install:
+  - method: homebrew
+    cask: miaoyan
+  - method: download
+    url: https://github.com/tw93/MiaoYan/releases/latest

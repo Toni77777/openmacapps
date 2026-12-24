@@ -1,0 +1,9 @@
+name: Spaceman
+description: Shows all Spaces, with optional names, in the menu bar.
+category: menu-bar
+repository: https://github.com/Jaysce/Spaceman
+install:
+  - method: homebrew
+    cask: spaceman
+  - method: download
+    url: https://github.com/Jaysce/Spaceman/releases/latest

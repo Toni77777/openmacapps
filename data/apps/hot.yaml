@@ -1,0 +1,9 @@
+name: Hot
+description: Shows the CPU speed limit that macOS applies when the Mac is hot.
+category: menu-bar
+repository: https://github.com/macmade/Hot
+install:
+  - method: homebrew
+    cask: hot
+  - method: download
+    url: https://github.com/macmade/Hot/releases/latest

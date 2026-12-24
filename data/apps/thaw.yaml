@@ -1,0 +1,9 @@
+name: Thaw
+description: Hides menu bar items, and searches and arranges them.
+category: menu-bar
+repository: https://github.com/thaw-app/Thaw
+install:
+  - method: homebrew
+    cask: thaw
+  - method: download
+    url: https://github.com/thaw-app/Thaw/releases

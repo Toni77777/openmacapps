@@ -1,0 +1,7 @@
+name: NoteGen
+description: Collects text, images and links and turns them into Markdown notes with AI.
+category: notes
+repository: https://github.com/codexu/note-gen
+install:
+  - method: download
+    url: https://notegen.top/en/download
