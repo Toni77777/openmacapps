@@ -1,0 +1,50 @@
+name: Update GitHub metadata
+
+on:
+  schedule:
+    - cron: "17 4 * * *" # daily, off the hour because GitHub delays jobs at busy times
+  workflow_dispatch:
+
+permissions:
+  contents: write # commits the refreshed files to main
+
+concurrency:
+  group: github-metadata
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Read the GitHub API
+        id: sync
+        # Apps that could be read are still committed; the last step reports the failure.
+        continue-on-error: true
+        run: npm run sync:github
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # Commits made with GITHUB_TOKEN do not start other workflows, so check the data here.
+      - run: npm run validate
+      - name: Commit changes
+        run: |
+          git add data/apps
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update GitHub metadata"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Fail if some apps were not updated
+        if: steps.sync.outcome == 'failure'
+        run: exit 1
