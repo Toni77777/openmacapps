@@ -38,11 +38,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           </main>
           <footer className={styles.footer}>
             <p>
-              Something missing or wrong? <a href={SUGGEST_URL}>Open an issue</a> or edit the data
-              on <a href={`${REPOSITORY_URL}/tree/main/data/apps`}>GitHub</a>. Read{" "}
-              <a href={METHODOLOGY_URL}>how the facts are checked</a>.
+              Something missing or wrong? <a href={SUGGEST_URL}>Open an issue</a> or{" "}
+              <a href={`${REPOSITORY_URL}/tree/main/data/apps`}>edit the data</a>. See{" "}
+              <a href={METHODOLOGY_URL}>how we check</a>.
             </p>
-            <p>The app icons are stand-ins drawn for this catalogue, not the real ones.</p>
+            <p>The app icons are drawn for this catalogue. They are not the real ones.</p>
             <p>
               Product names and trademarks belong to their owners and are used here only to identify
               the products. {SITE_NAME} is an independent project. It is not affiliated with,

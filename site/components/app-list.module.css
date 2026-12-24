@@ -1,17 +1,17 @@
 .list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
-  gap: 0.25rem 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(20.5rem, 100%), 1fr));
+  gap: 0.75rem;
   /* Lines the icons up with the heading above. */
   margin-inline: -0.625rem;
 }
 
 .row {
-  --icon-size: 4.25rem;
+  --icon-size: 3.5rem;
   position: relative;
   display: flex;
   align-items: flex-start;
-  gap: 1rem;
+  gap: 0.875rem;
   padding: 0.75rem 0.625rem;
   border-radius: 1.25rem;
 }
@@ -25,21 +25,13 @@
   min-width: 0;
 }
 
-.title {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.75rem;
-  margin-bottom: 0.125rem;
-}
-
 .about h3 {
-  min-width: 0;
+  margin-bottom: 0.125rem;
   overflow-wrap: anywhere;
-  font-size: 1.125rem;
-  font-weight: 700;
-  letter-spacing: -0.015em;
-  line-height: 1.25;
+  font-size: 1.0625rem;
+  font-weight: var(--weight-name);
+  letter-spacing: -0.01em;
+  line-height: 1.3;
 }
 
 .about a {
@@ -69,34 +61,22 @@
   color: var(--muted);
 }
 
-.facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 0.75rem;
+/* Keeps the rows even. The app page has the whole sentence. */
+.about .description {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.about .facts {
   margin-top: 0.25rem;
-}
-
-.about [data-runtime="native"],
-.about [data-runtime="electron"],
-.about [data-runtime="other"] {
   color: var(--ink);
-  font-weight: 600;
+  font-size: var(--text-small);
 }
 
-.size {
-  flex: none;
-  padding: 0.25rem 0.625rem;
-  border-radius: 1rem;
-  background: var(--tint);
-  color: var(--accent);
-  font-size: 0.875rem;
-  font-weight: 700;
-}
-
-/* On the narrowest phones a long name and its size do not fit on one line. */
-@media (max-width: 22rem) {
-  .title {
-    flex-wrap: wrap;
-    gap: 0.125rem 0.75rem;
-  }
+.facts span + span::before {
+  content: "·";
+  margin-inline: 0.375rem;
+  color: var(--muted);
 }
