@@ -2,6 +2,7 @@
 name: MarkText
 description: Markdown editor that shows formatted text as you type.
 category: notes
+subcategory: markdown-editors
 repository: https://github.com/marktext/marktext
 install:
   - method: download

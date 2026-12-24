@@ -34,15 +34,19 @@ body:
         - notes
         - tasks
         - documents
+        - books
         - photo
         - design
+        - 3d
         - video
         - audio
         - screenshots
         - files
         - internet
+        - chat
         - security
-        - menu-bar
+        - system
+        - windows-input
         - utilities
         - developer
     validations:

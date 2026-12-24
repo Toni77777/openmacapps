@@ -1,6 +1,8 @@
 name: FineTune
 description: Sets the volume, output device and equaliser for each app.
-category: menu-bar
+category: audio
+subcategory: sound-control
+menu_bar: true
 repository: https://github.com/ronitsingh10/FineTune
 install:
   - method: homebrew

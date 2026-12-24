@@ -1,6 +1,7 @@
 name: Notesnook
 description: Takes notes that are end-to-end encrypted and synchronised between devices.
 category: notes
+subcategory: knowledge-bases
 repository: https://github.com/streetwriters/notesnook
 install:
   - method: homebrew

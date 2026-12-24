@@ -1,6 +1,7 @@
 name: capcap
 description: Takes, annotates and pins screenshots after a double press of the Command key.
 category: screenshots
+subcategory: screenshots
 repository: https://github.com/realskyrin/capcap
 install:
   - method: homebrew

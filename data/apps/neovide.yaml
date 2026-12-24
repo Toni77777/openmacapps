@@ -1,6 +1,7 @@
 name: Neovide
 description: Graphical interface for the Neovim editor.
 category: developer
+subcategory: code-editors
 repository: https://github.com/neovide/neovide
 install:
   - method: homebrew

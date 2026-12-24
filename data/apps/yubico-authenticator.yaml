@@ -1,6 +1,7 @@
 name: Yubico Authenticator
 description: Shows one-time codes stored on a YubiKey and manages the key.
 category: security
+subcategory: passwords
 repository: https://github.com/Yubico/yubioath-flutter
 install:
   - method: homebrew

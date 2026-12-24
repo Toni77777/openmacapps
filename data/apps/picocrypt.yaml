@@ -1,6 +1,7 @@
 name: Picocrypt
 description: Encrypts files with a password.
 category: security
+subcategory: encryption
 repository: https://github.com/Picocrypt/Picocrypt
 install:
   - method: download

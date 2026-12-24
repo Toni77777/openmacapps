@@ -1,6 +1,8 @@
 name: Spaceman
 description: Shows all Spaces, with optional names, in the menu bar.
-category: menu-bar
+category: windows-input
+subcategory: window-management
+menu_bar: true
 repository: https://github.com/Jaysce/Spaceman
 install:
   - method: homebrew

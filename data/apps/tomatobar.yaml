@@ -2,6 +2,8 @@
 name: TomatoBar
 description: Pomodoro timer in the menu bar.
 category: tasks
+subcategory: timers
+menu_bar: true
 repository: https://github.com/ivoronin/TomatoBar
 install:
   - method: download

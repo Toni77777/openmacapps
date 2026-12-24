@@ -1,6 +1,7 @@
 name: solidtime
 description: Tracks working time for projects and clients. Desktop client of the solidtime service.
 category: tasks
+subcategory: time-tracking
 repository: https://github.com/solidtime-io/solidtime-desktop
 install:
   - method: homebrew

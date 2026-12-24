@@ -2,6 +2,7 @@
 name: Pixelorama
 description: Draws and animates pixel art.
 category: design
+subcategory: illustration
 repository: https://github.com/Orama-Interactive/Pixelorama
 install:
   - method: download

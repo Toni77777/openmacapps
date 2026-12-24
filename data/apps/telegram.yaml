@@ -1,6 +1,7 @@
 name: Telegram for macOS
 description: Native client for the Telegram messaging service.
-category: internet
+category: chat
+subcategory: messengers
 repository: https://github.com/TelegramMessenger/Telegram-macOS
 install:
   - method: homebrew

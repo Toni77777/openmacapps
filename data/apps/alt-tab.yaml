@@ -1,6 +1,7 @@
 name: AltTab
 description: Switches between windows with previews, as on Windows.
-category: utilities
+category: windows-input
+subcategory: window-management
 repository: https://github.com/lwouis/alt-tab-macos
 install:
   - method: homebrew

@@ -1,6 +1,7 @@
 name: OBS Studio
 description: Records the screen and other video sources and streams them live.
-category: video
+category: screenshots
+subcategory: screen-recording
 repository: https://github.com/obsproject/obs-studio
 install:
   - method: homebrew

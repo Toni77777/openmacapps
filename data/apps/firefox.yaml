@@ -1,6 +1,7 @@
 name: Firefox
 description: Web browser with its own engine, tracking protection and extensions.
 category: internet
+subcategory: browsers
 repository: https://github.com/mozilla-firefox/firefox
 install:
   - method: homebrew

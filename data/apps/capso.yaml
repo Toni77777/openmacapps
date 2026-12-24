@@ -1,6 +1,7 @@
 name: Capso
 description: Takes screenshots, annotates them, recognises text and records the screen.
 category: screenshots
+subcategory: screenshots
 repository: https://github.com/lzhgus/Capso
 install:
   - method: homebrew

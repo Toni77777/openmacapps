@@ -2,6 +2,7 @@
 name: VNote
 description: Manages notebooks of Markdown files and edits them.
 category: notes
+subcategory: knowledge-bases
 repository: https://github.com/vnotex/vnote
 install:
   - method: download

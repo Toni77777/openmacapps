@@ -1,6 +1,7 @@
 name: ImageOptim
 description: Makes image files smaller and removes their metadata.
 category: photo
+subcategory: conversion
 repository: https://github.com/ImageOptim/ImageOptim
 install:
   - method: homebrew

@@ -1,6 +1,7 @@
 name: Tangent
 description: Writes linked Markdown notes and shows a map of how you moved between them.
 category: notes
+subcategory: knowledge-bases
 repository: https://github.com/suchnsuch/Tangent
 install:
   - method: download

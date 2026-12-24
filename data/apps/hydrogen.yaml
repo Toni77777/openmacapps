@@ -2,6 +2,7 @@
 name: Hydrogen
 description: Drum machine that programs beats from patterns.
 category: audio
+subcategory: making-music
 repository: https://github.com/hydrogen-music/hydrogen
 install:
   - method: download

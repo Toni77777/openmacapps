@@ -1,6 +1,7 @@
 name: FlashSpace
 description: Switches between virtual workspaces without the macOS animation.
-category: utilities
+category: windows-input
+subcategory: window-management
 repository: https://github.com/wojciech-kulik/FlashSpace
 install:
   - method: homebrew

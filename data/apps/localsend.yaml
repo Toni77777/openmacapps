@@ -1,6 +1,7 @@
 name: LocalSend
 description: Sends files to nearby devices over the local network.
 category: files
+subcategory: transfer-sync
 repository: https://github.com/localsend/localsend
 install:
   - method: homebrew

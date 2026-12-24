@@ -2,6 +2,7 @@
 name: Nuclear
 description: Streams music from free sources and manages playlists.
 category: audio
+subcategory: players
 repository: https://github.com/nukeop/nuclear
 install:
   - method: download

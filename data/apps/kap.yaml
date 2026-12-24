@@ -1,6 +1,7 @@
 name: Kap
 description: Records the screen and exports the recording as a video or GIF.
-category: video
+category: screenshots
+subcategory: screen-recording
 repository: https://github.com/wulkano/Kap
 install:
   - method: homebrew

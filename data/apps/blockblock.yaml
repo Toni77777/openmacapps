@@ -1,6 +1,7 @@
 name: BlockBlock
 description: Alerts you when software installs itself to run permanently.
 category: security
+subcategory: protection
 repository: https://github.com/objective-see/BlockBlock
 install:
   - method: homebrew

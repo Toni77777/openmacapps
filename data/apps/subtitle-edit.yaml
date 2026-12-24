@@ -1,6 +1,7 @@
 name: Subtitle Edit
 description: Edits, synchronises, converts and translates subtitles.
 category: video
+subcategory: subtitles
 repository: https://github.com/SubtitleEdit/subtitleedit
 install:
   - method: homebrew

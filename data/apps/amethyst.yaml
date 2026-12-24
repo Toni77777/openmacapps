@@ -1,6 +1,7 @@
 name: Amethyst
 description: Tiles windows automatically.
-category: utilities
+category: windows-input
+subcategory: window-management
 repository: https://github.com/ianyh/Amethyst
 install:
   - method: homebrew

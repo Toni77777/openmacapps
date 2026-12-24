@@ -1,6 +1,7 @@
 name: Zotero
 description: Collects, organises and cites research sources.
 category: documents
+subcategory: writing
 repository: https://github.com/zotero/zotero
 install:
   - method: homebrew

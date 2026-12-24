@@ -1,6 +1,7 @@
 name: Bruno
 description: Tests APIs and keeps the requests as plain text files.
 category: developer
+subcategory: apis-containers
 repository: https://github.com/usebruno/bruno
 install:
   - method: homebrew

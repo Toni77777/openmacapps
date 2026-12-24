@@ -1,6 +1,8 @@
 name: KeepingYouAwake
 description: Prevents the Mac from going to sleep for a set time or until turned off.
-category: menu-bar
+category: system
+subcategory: battery-sleep
+menu_bar: true
 repository: https://github.com/newmarcel/KeepingYouAwake
 install:
   - method: homebrew

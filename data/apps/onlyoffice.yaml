@@ -1,6 +1,7 @@
 name: ONLYOFFICE Desktop Editors
 description: Edits text documents, spreadsheets, presentations and PDF files.
 category: documents
+subcategory: office
 repository: https://github.com/ONLYOFFICE/DesktopEditors
 install:
   - method: homebrew

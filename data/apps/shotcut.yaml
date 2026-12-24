@@ -1,6 +1,7 @@
 name: Shotcut
 description: Edits video on a timeline with several tracks, filters and transitions.
 category: video
+subcategory: editing
 repository: https://github.com/mltframework/shotcut
 install:
   - method: homebrew

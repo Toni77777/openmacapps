@@ -1,6 +1,7 @@
 name: GanttProject
 description: Plans projects with Gantt charts, task dependencies and resources.
 category: tasks
+subcategory: planning
 repository: https://github.com/bardsoftware/ganttproject
 install:
   - method: homebrew

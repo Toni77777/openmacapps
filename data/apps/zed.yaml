@@ -1,6 +1,7 @@
 name: Zed
 description: Code editor with live collaboration and AI features.
 category: developer
+subcategory: code-editors
 repository: https://github.com/zed-industries/zed
 install:
   - method: homebrew

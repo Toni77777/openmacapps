@@ -1,6 +1,8 @@
 name: MiddleClick
 description: Turns a three-finger click or tap on a trackpad into a middle click.
-category: menu-bar
+category: windows-input
+subcategory: keyboard-mouse
+menu_bar: true
 repository: https://github.com/artginzburg/MiddleClick
 install:
   - method: homebrew

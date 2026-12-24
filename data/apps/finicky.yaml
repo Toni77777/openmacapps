@@ -1,6 +1,7 @@
 name: Finicky
 description: Opens each link in the browser that your rules choose.
 category: internet
+subcategory: browsers
 repository: https://github.com/johnste/finicky
 install:
   - method: homebrew

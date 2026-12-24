@@ -1,6 +1,8 @@
 name: Maccy
 description: Keeps a searchable history of the clipboard.
-category: menu-bar
+category: utilities
+subcategory: clipboard-text
+menu_bar: true
 repository: https://github.com/p0deje/Maccy
 install:
   - method: homebrew

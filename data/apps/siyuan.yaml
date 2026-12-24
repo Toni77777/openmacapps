@@ -1,6 +1,7 @@
 name: SiYuan
 description: Knowledge base made of linked blocks that is stored on the device.
 category: notes
+subcategory: knowledge-bases
 repository: https://github.com/siyuan-note/siyuan
 install:
   - method: homebrew

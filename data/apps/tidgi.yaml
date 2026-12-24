@@ -2,6 +2,7 @@
 name: TidGi
 description: Runs TiddlyWiki notebooks as a desktop app and backs them up with Git.
 category: notes
+subcategory: knowledge-bases
 repository: https://github.com/tiddly-gittly/TidGi-Desktop
 install:
   - method: download

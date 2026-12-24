@@ -1,6 +1,7 @@
 name: Buzz
 description: Transcribes and translates audio on the Mac with Whisper models.
 category: audio
+subcategory: speech-to-text
 repository: https://github.com/chidiwilliams/buzz
 install:
   - method: homebrew

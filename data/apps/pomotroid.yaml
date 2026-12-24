@@ -2,6 +2,7 @@
 name: Pomotroid
 description: Pomodoro timer with themes and adjustable rounds.
 category: tasks
+subcategory: timers
 repository: https://github.com/Splode/pomotroid
 install:
   - method: download

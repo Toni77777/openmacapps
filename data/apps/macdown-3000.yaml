@@ -1,6 +1,7 @@
 name: MacDown 3000
 description: Edits Markdown with a live preview. Continues the MacDown editor.
 category: notes
+subcategory: markdown-editors
 repository: https://github.com/schuyler/macdown3000
 install:
   - method: homebrew

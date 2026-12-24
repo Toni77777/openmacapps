@@ -1,6 +1,7 @@
 name: Signal
 description: Sends end-to-end encrypted messages and makes calls.
-category: internet
+category: chat
+subcategory: messengers
 repository: https://github.com/signalapp/Signal-Desktop
 install:
   - method: homebrew

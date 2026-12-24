@@ -1,6 +1,7 @@
 name: Shotnix
 description: Takes screenshots, records the screen and edits the recordings.
 category: screenshots
+subcategory: screenshots
 repository: https://github.com/OMARVII/Shotnix
 install:
   - method: download

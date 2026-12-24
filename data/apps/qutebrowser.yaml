@@ -2,6 +2,7 @@
 name: qutebrowser
 description: Web browser controlled with the keyboard, in the style of Vim.
 category: internet
+subcategory: browsers
 repository: https://github.com/qutebrowser/qutebrowser
 install:
   - method: download

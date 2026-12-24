@@ -1,6 +1,7 @@
 name: Easydict
 description: Looks up words and translates text from any app or screenshot.
 category: utilities
+subcategory: clipboard-text
 repository: https://github.com/tisfeng/Easydict
 install:
   - method: homebrew

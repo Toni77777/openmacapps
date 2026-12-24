@@ -1,6 +1,7 @@
 name: Wireshark
 description: Captures and analyses network traffic.
 category: developer
+subcategory: apis-containers
 repository: https://github.com/wireshark/wireshark
 install:
   - method: homebrew

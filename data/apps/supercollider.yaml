@@ -1,6 +1,7 @@
 name: SuperCollider
 description: Synthesises sound and composes music with its own programming language.
 category: audio
+subcategory: making-music
 repository: https://github.com/supercollider/supercollider
 install:
   - method: homebrew

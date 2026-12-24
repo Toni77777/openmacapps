@@ -1,6 +1,7 @@
 name: Tabula
 description: Extracts tables from PDF files into spreadsheets.
 category: documents
+subcategory: pdf
 repository: https://github.com/tabulapdf/tabula
 install:
   - method: homebrew

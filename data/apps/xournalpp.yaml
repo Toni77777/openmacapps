@@ -2,6 +2,7 @@
 name: Xournal++
 description: Takes handwritten notes with a pen or mouse and annotates PDF files.
 category: notes
+subcategory: handwriting
 repository: https://github.com/xournalpp/xournalpp
 install:
   - method: download

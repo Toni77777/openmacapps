@@ -2,6 +2,7 @@
 name: Flameshot
 description: Takes screenshots and annotates them with arrows, text, shapes and blur.
 category: screenshots
+subcategory: screenshots
 repository: https://github.com/flameshot-org/flameshot
 install:
   - method: download

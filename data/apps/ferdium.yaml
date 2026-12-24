@@ -1,6 +1,7 @@
 name: Ferdium
 description: Puts messaging and other web services into one window.
-category: internet
+category: chat
+subcategory: messengers
 repository: https://github.com/ferdium/ferdium-app
 install:
   - method: homebrew

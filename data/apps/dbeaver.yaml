@@ -1,6 +1,7 @@
 name: DBeaver Community
 description: Browses and edits many types of databases.
 category: developer
+subcategory: databases
 repository: https://github.com/dbeaver/dbeaver
 install:
   - method: homebrew

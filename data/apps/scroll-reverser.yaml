@@ -1,6 +1,7 @@
 name: Scroll Reverser
 description: Sets the scroll direction separately for the trackpad and the mouse.
-category: utilities
+category: windows-input
+subcategory: keyboard-mouse
 repository: https://github.com/pilotmoon/Scroll-Reverser
 install:
   - method: homebrew

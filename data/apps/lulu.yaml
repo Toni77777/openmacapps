@@ -1,6 +1,7 @@
 name: LuLu
 description: Firewall that blocks unknown outgoing connections.
 category: security
+subcategory: vpn-firewall
 repository: https://github.com/objective-see/LuLu
 install:
   - method: homebrew

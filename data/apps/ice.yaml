@@ -1,6 +1,8 @@
 name: Ice
 description: Hides, shows and arranges menu bar items.
-category: menu-bar
+category: windows-input
+subcategory: menu-bar-tools
+menu_bar: true
 repository: https://github.com/jordanbaird/Ice
 install:
   - method: homebrew

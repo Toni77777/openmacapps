@@ -2,6 +2,7 @@
 name: Manuskript
 description: Plans and writes novels, with outlines, characters and plots.
 category: documents
+subcategory: writing
 repository: https://github.com/olivierkes/manuskript
 install:
   - method: download

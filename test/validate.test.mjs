@@ -9,6 +9,7 @@ const complete = readFileSync(new URL("fixtures/complete.yaml", import.meta.url)
 const minimal = `name: Example App
 description: Made-up app used only in tests.
 category: notes
+subcategory: markdown-editors
 repository: https://github.com/example/example-app
 install:
   - method: source
@@ -39,9 +40,12 @@ test("accepts null where a value is known to be absent", () => {
 });
 
 const rejected = [
-  ["a missing field", edit("category: tasks\n", ""), /required property 'category'/],
+  ["a missing field", edit("\ncategory: tasks\n", "\n"), /required property 'category'/],
   ["an unknown field", `${complete}rating: 5\n`, /unknown field "rating"/],
-  ["an unknown category", edit("category: tasks", "category: games"), /category: must be one of notes/],
+  ["an unknown category", edit("category: tasks", "category: games"), /^category: must be one of notes/],
+  ["a missing subcategory", edit("subcategory: planning\n", ""), /required property 'subcategory'/],
+  ["a subcategory of another category", edit("subcategory: planning", "subcategory: terminals"), /^subcategory: must be one of planning, .* in tasks/],
+  ["menu_bar other than true", edit("menu_bar: true", "menu_bar: false"), /^menu_bar:/],
   ["a repository outside GitHub", edit("https://github.com/example/", "https://gitlab.com/example/"), /^repository:/],
   ["a repository URL that ends in .git", edit("example/example-app\n", "example/example-app.git\n"), /^repository:/],
   ["Homebrew without a cask", edit("    cask: example-app\n", ""), /install\.0: .*'cask'/],

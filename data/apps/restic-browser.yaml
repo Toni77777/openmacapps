@@ -1,6 +1,7 @@
 name: Restic Browser
 description: Browses restic backups and restores files from them.
 category: files
+subcategory: backup
 repository: https://github.com/emuell/restic-browser
 install:
   - method: homebrew

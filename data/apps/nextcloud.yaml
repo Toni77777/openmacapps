@@ -1,6 +1,7 @@
 name: Nextcloud Desktop
 description: Synchronises files with a Nextcloud server.
 category: files
+subcategory: transfer-sync
 repository: https://github.com/nextcloud/desktop
 install:
   - method: homebrew

@@ -2,6 +2,7 @@
 name: LMMS
 description: Makes music with a beat editor, synthesisers and samples.
 category: audio
+subcategory: making-music
 repository: https://github.com/LMMS/lmms
 install:
   - method: download

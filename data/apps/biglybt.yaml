@@ -1,6 +1,7 @@
 name: BiglyBT
 description: Downloads and shares files over BitTorrent, with many settings and plugins.
 category: files
+subcategory: downloads
 repository: https://github.com/BiglySoftware/BiglyBT
 install:
   - method: homebrew

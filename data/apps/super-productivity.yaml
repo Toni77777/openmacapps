@@ -1,6 +1,7 @@
 name: Super Productivity
 description: To-do list, time tracker and daily planner that works offline.
 category: tasks
+subcategory: planning
 repository: https://github.com/super-productivity/super-productivity
 install:
   - method: homebrew

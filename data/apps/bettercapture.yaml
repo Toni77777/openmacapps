@@ -1,6 +1,8 @@
 name: BetterCapture
 description: Records the screen from the menu bar.
-category: video
+category: screenshots
+subcategory: screen-recording
+menu_bar: true
 repository: https://github.com/jsattler/BetterCapture
 install:
   - method: homebrew

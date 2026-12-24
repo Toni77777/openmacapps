@@ -1,6 +1,8 @@
 name: Reminders MenuBar
 description: Shows and edits Apple Reminders from the menu bar.
 category: tasks
+subcategory: planning
+menu_bar: true
 repository: https://github.com/DamascenoRafael/reminders-menubar
 install:
   - method: homebrew

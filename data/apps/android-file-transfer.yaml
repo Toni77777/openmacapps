@@ -2,6 +2,7 @@
 name: Android File Transfer for Linux
 description: Transfers files to and from Android devices over USB. Runs on Linux and macOS.
 category: files
+subcategory: transfer-sync
 repository: https://github.com/whoozle/android-file-transfer-linux
 install:
   - method: download

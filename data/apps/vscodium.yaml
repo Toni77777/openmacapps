@@ -1,6 +1,7 @@
 name: VSCodium
 description: Builds of the VS Code editor without Microsoft branding and telemetry.
 category: developer
+subcategory: code-editors
 repository: https://github.com/VSCodium/vscodium
 install:
   - method: homebrew

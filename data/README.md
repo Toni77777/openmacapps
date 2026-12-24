@@ -2,11 +2,13 @@
 
 Each app is one file: `data/apps/<id>.yaml`. The file name is the app id, in lowercase words joined by hyphens.
 
-- People write `name`, `description`, `category`, `repository`, `install` and, optionally, `replaces`.
+- People write `name`, `description`, `category`, `subcategory`, `repository`, `install` and, optionally, `menu_bar` and `replaces`.
 - Scripts write `github` and `bundle`. Leave them out of a new file. A missing section means "not checked yet".
 - `bundle: null` means the project publishes no ready-made build.
 
 Put versions and dates in quotes (`"13.0"`), otherwise YAML reads them as numbers and dates.
+
+[`categories.yaml`](categories.yaml) lists the categories and their subcategories, with the names that people see.
 
 Every field is described in [`schema/app.schema.json`](../schema/app.schema.json). [`test/fixtures/complete.yaml`](../test/fixtures/complete.yaml) is a made-up app with every field filled in.
 

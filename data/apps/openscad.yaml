@@ -1,7 +1,8 @@
 # The Homebrew cask is disabled, so it is not listed as an install method.
 name: OpenSCAD
 description: Creates solid 3D models from scripts.
-category: design
+category: 3d
+subcategory: cad
 repository: https://github.com/openscad/openscad
 install:
   - method: download

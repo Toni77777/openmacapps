@@ -1,6 +1,7 @@
 name: ksnip
 description: Takes screenshots and annotates them.
 category: screenshots
+subcategory: screenshots
 repository: https://github.com/ksnip/ksnip
 install:
   - method: homebrew

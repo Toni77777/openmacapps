@@ -1,6 +1,7 @@
 name: Krita
 description: Paints digital illustrations, comics and animations.
 category: design
+subcategory: illustration
 repository: https://github.com/KDE/krita
 install:
   - method: homebrew

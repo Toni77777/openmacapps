@@ -1,6 +1,7 @@
 name: Syncthing for macOS
 description: Synchronises folders directly between devices, without a cloud service.
 category: files
+subcategory: transfer-sync
 repository: https://github.com/syncthing/syncthing-macos
 install:
   - method: homebrew

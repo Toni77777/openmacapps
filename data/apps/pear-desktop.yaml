@@ -1,6 +1,7 @@
 name: Pear Desktop
 description: Unofficial desktop app for YouTube Music, with plugins.
 category: audio
+subcategory: players
 repository: https://github.com/pear-devs/pear-desktop
 install:
   - method: homebrew

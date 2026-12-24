@@ -1,6 +1,7 @@
 name: Lotti
 description: Combines tasks, time tracking and a journal, with optional AI assistants.
 category: tasks
+subcategory: planning
 repository: https://github.com/matthiasn/lotti
 install:
   - method: download

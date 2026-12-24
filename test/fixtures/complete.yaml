@@ -2,6 +2,8 @@
 name: Example App
 description: Made-up app that shows every field of the schema.
 category: tasks
+subcategory: planning
+menu_bar: true
 repository: https://github.com/example/example-app
 install:
   - method: homebrew

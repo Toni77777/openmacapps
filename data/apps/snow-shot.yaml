@@ -1,6 +1,7 @@
 name: Snow Shot
 description: Takes scrolling screenshots, annotates them, recognises text and records the screen.
 category: screenshots
+subcategory: screenshots
 repository: https://github.com/mg-chao/snow-shot
 install:
   - method: homebrew

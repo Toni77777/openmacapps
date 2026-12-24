@@ -1,7 +1,8 @@
 # The Homebrew cask is disabled, so it is not listed as an install method.
 name: Koodo Reader
 description: Reads e-books and documents in many formats and keeps notes and highlights.
-category: documents
+category: books
+subcategory: e-books
 repository: https://github.com/koodo-reader/koodo-reader
 install:
   - method: download

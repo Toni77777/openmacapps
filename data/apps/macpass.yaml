@@ -1,6 +1,7 @@
 name: MacPass
 description: Native password manager for KeePass files.
 category: security
+subcategory: passwords
 repository: https://github.com/MacPass/MacPass
 install:
   - method: homebrew

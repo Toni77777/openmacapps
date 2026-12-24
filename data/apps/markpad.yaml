@@ -1,6 +1,7 @@
 name: Markpad
 description: Views and edits Markdown files in a small window.
 category: notes
+subcategory: markdown-editors
 repository: https://github.com/sftwrdotdev/Markpad
 install:
   - method: homebrew

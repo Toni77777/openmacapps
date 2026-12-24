@@ -1,6 +1,7 @@
 name: Kodi
 description: Media centre for films, TV shows, music and photos.
 category: video
+subcategory: players
 repository: https://github.com/xbmc/xbmc
 install:
   - method: homebrew

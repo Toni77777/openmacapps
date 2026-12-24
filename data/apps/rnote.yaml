@@ -1,6 +1,7 @@
 name: Rnote
 description: Takes handwritten notes, sketches, and annotates documents and pictures.
 category: notes
+subcategory: handwriting
 repository: https://github.com/flxzt/rnote
 install:
   - method: homebrew

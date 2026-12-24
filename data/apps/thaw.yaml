@@ -1,6 +1,8 @@
 name: Thaw
 description: Hides menu bar items, and searches and arranges them.
-category: menu-bar
+category: windows-input
+subcategory: menu-bar-tools
+menu_bar: true
 repository: https://github.com/thaw-app/Thaw
 install:
   - method: homebrew

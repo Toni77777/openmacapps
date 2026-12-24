@@ -2,6 +2,7 @@
 name: Alacritty
 description: Terminal with GPU rendering, configured through a text file.
 category: developer
+subcategory: terminals
 repository: https://github.com/alacritty/alacritty
 install:
   - method: download

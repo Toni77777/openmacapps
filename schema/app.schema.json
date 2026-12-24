@@ -4,7 +4,7 @@
   "description": "One open source macOS app. The file lives at data/apps/<id>.yaml and the file name is the app id.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["name", "description", "category", "repository", "install"],
+  "required": ["name", "description", "category", "subcategory", "repository", "install"],
   "properties": {
     "name": {
       "description": "App name as its authors write it.",
@@ -24,18 +24,31 @@
         "notes",
         "tasks",
         "documents",
+        "books",
         "photo",
         "design",
+        "3d",
         "video",
         "audio",
         "screenshots",
         "files",
         "internet",
+        "chat",
         "security",
-        "menu-bar",
+        "system",
+        "windows-input",
         "utilities",
         "developer"
       ]
+    },
+    "subcategory": {
+      "description": "The one subcategory that fits best. data/categories.yaml lists the subcategories of each category.",
+      "type": "string",
+      "minLength": 1
+    },
+    "menu_bar": {
+      "description": "People mainly use the app from its menu bar icon. Leave it out otherwise.",
+      "const": true
     },
     "repository": {
       "description": "Public GitHub repository, without a trailing slash or .git.",

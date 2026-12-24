@@ -1,6 +1,7 @@
 name: OhMyShot
 description: Takes and annotates screenshots, records the screen and recognises text.
 category: screenshots
+subcategory: screenshots
 repository: https://github.com/MMFoundation/OhMyShot
 install:
   - method: homebrew

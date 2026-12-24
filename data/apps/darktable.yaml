@@ -2,6 +2,7 @@
 name: darktable
 description: Develops raw photos and manages them in a library.
 category: photo
+subcategory: raw
 repository: https://github.com/darktable-org/darktable
 install:
   - method: download

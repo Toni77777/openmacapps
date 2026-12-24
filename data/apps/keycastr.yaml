@@ -1,6 +1,7 @@
 name: KeyCastr
 description: Shows pressed keys on the screen, for presentations and recordings.
-category: utilities
+category: windows-input
+subcategory: keyboard-mouse
 repository: https://github.com/keycastr/keycastr
 install:
   - method: homebrew

@@ -1,6 +1,7 @@
 name: Supersonic
 description: Plays music from self-hosted Subsonic and Jellyfin servers.
 category: audio
+subcategory: players
 repository: https://github.com/supersonic-app/supersonic
 install:
   - method: homebrew

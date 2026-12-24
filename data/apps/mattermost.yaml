@@ -1,6 +1,7 @@
 name: Mattermost
 description: Desktop client for Mattermost team chat servers.
-category: internet
+category: chat
+subcategory: team-chat
 repository: https://github.com/mattermost/desktop
 install:
   - method: homebrew
