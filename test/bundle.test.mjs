@@ -232,3 +232,16 @@ test("unpacks only the outermost app of an archive", { skip: !sevenZip && "7-Zip
     assert.throws(() => unpackApp(join(directory, "broken.dmg"), directory), /cannot read/);
   });
 });
+
+test("unpacks frameworks, whose links pass through another link", { skip: !sevenZip && "7-Zip is not installed" }, () => {
+  inTemporaryDirectory((directory) => {
+    const app = makeApp(directory, { files: { "Frameworks/QtCore.framework/Versions/A/QtCore": "code" } });
+    const framework = join(app, "Contents/Frameworks/QtCore.framework");
+    symlinkSync("A", join(framework, "Versions/Current"));
+    // 7-Zip only objects when the first link is unpacked first, hence a name after "Versions".
+    symlinkSync("Versions/Current/QtCore", join(framework, "Z"));
+    const archive = join(directory, "app.zip");
+    assert.equal(spawnSync(sevenZip, ["a", "-snl", archive, "Example.app"], { cwd: directory }).status, 0);
+    assert.deepEqual(analyseApp(unpackApp(archive, join(directory, "out"))), analyseApp(app));
+  });
+});

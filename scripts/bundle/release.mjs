@@ -85,6 +85,12 @@ export function unpackApp(archive, directory) {
   // Only the .app is unpacked: disk images also hold a link to /Applications, which 7-Zip rejects.
   // -spd takes the name literally, -sns- leaves out extended attributes.
   const result = sevenZip(["x", "-y", "-spd", "-sns-", `-o${directory}`, `-i!${apps[0]}`, "--", archive]);
-  if (result.status !== 0) throw new Error(`7-Zip cannot unpack the file: ${result.stderr.trim()}`);
+  // Recent versions refuse links that pass through another link, which every framework has, and
+  // leave an empty file instead. The analysis does not follow links, so this changes nothing.
+  const errors = result.stderr.split("\n").filter((line) => line.startsWith("ERROR"));
+  const onlyLinks = errors.length > 0 && errors.every((line) => /^ERROR: Dangerous (symbolic )?link/.test(line));
+  if (result.status !== 0 && !onlyLinks) {
+    throw new Error(`7-Zip cannot unpack the file: ${result.stderr.trim()}`);
+  }
   return join(directory, apps[0]);
 }
