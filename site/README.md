@@ -18,6 +18,8 @@ npm test
 | `components` | Interface parts |
 | `lib` | Reading app files, search, filters and formatting |
 
+App icons are drawn from [Lucide](https://lucide.dev) glyphs, not taken from the apps. `lib/glyphs.ts` picks the glyph for each app; an app without an entry gets the glyph of its category. Categories, with their labels and glyphs, are listed in `lib/categories.ts`, and the panels on the home page in `lib/picks.ts`.
+
 Set `BASE_PATH` when the site is not served from the root of a domain, for example `BASE_PATH=/openmacapps`.
 
 ## Deployment

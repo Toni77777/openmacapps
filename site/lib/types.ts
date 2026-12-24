@@ -1,20 +1,7 @@
 // Mirrors schema/app.schema.json. `npm run validate` in the repository root checks the files.
 
-export type Category =
-  | "notes"
-  | "tasks"
-  | "documents"
-  | "photo"
-  | "design"
-  | "video"
-  | "audio"
-  | "screenshots"
-  | "files"
-  | "internet"
-  | "security"
-  | "menu-bar"
-  | "utilities"
-  | "developer";
+import type { Category } from "./categories.ts";
+
 export type Runtime = "native" | "electron" | "other";
 export type Status = "active" | "slow" | "abandoned";
 

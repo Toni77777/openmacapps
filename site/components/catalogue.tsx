@@ -1,36 +1,48 @@
 "use client";
 
-import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useEffect, useId, useRef, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import {
   countValues,
   type Entry,
   type Facet,
   FACET_LABELS,
-  FACETS,
+  facetOptions,
   filterEntries,
   type Filters,
   NO_FILTERS,
   type Option,
   parseFilters,
   serializeFilters,
-  UNCHECKED,
-  valueLabel,
 } from "@/lib/catalogue";
-import { formatCompact, formatInteger, formatSize } from "@/lib/format";
+import { AppList } from "./app-list";
 import styles from "./catalogue.module.css";
-import { StatusMark } from "./status-mark";
+import { Glyph } from "./glyph";
 
 interface CatalogueProps {
   entries: Entry[];
-  options: Record<Facet, Option[]>;
+  /** The facets that make sense on this page. */
+  facets: readonly Facet[];
+}
+
+/**
+ * A list of apps with filters. They live in the URL, which a static page only knows in the
+ * browser, so the fallback puts the whole list into the HTML.
+ */
+export function Catalogue(props: CatalogueProps) {
+  return (
+    <Suspense fallback={<CatalogueView {...props} filters={NO_FILTERS} />}>
+      <FilteredCatalogue {...props} />
+    </Suspense>
+  );
 }
 
 /** Keeps the filters in the URL, so that a filtered list can be shared and survives "Back". */
-export function Catalogue({ entries, options }: CatalogueProps) {
+function FilteredCatalogue({ entries, facets }: CatalogueProps) {
   const searchParams = useSearchParams();
-  const [filters, setFilters] = useState(() => parseFilters(searchParams.toString(), options));
+  const [filters, setFilters] = useState(() =>
+    parseFilters(searchParams.toString(), facetOptions(entries)),
+  );
   const ownSearch = useRef<string | null>(null);
 
   function update(next: Filters) {
@@ -39,19 +51,17 @@ export function Catalogue({ entries, options }: CatalogueProps) {
     ownSearch.current = window.location.search;
   }
 
-  // Follow navigation that did not start here: "Back", or the link to the home page.
-  // searchParams can lag behind fast typing, so compare with the address bar.
+  // Follow changes that did not start here: "Back", a link, or the search field.
+  // searchParams can lag behind quick changes, so compare with the address bar.
   useEffect(() => {
     const { search } = window.location;
     if (ownSearch.current !== null && ownSearch.current !== search) {
-      setFilters(parseFilters(search, options));
+      setFilters(parseFilters(search, facetOptions(entries)));
     }
     ownSearch.current = search;
-  }, [searchParams, options]);
+  }, [searchParams, entries]);
 
-  return (
-    <CatalogueView entries={entries} options={options} filters={filters} onChange={update} />
-  );
+  return <CatalogueView entries={entries} facets={facets} filters={filters} onChange={update} />;
 }
 
 interface CatalogueViewProps extends CatalogueProps {
@@ -60,155 +70,104 @@ interface CatalogueViewProps extends CatalogueProps {
   onChange?: (filters: Filters) => void;
 }
 
-export function CatalogueView({ entries, options, filters, onChange }: CatalogueViewProps) {
-  const [panelOpen, setPanelOpen] = useState(false);
-  const panelId = useId();
-  const searchId = useId();
+function CatalogueView({ entries, facets, filters, onChange }: CatalogueViewProps) {
+  const options = facetOptions(entries);
   const visible = filterEntries(entries, filters);
-  const selectedCount = FACETS.reduce((sum, facet) => sum + filters[facet].length, 0);
-  const isFiltered = selectedCount > 0 || filters.query.trim() !== "";
-  const clear = () => onChange?.(NO_FILTERS);
-
-  function toggle(facet: Facet, value: string) {
-    const selected = filters[facet];
-    onChange?.({
-      ...filters,
-      [facet]: selected.includes(value)
-        ? selected.filter((other) => other !== value)
-        : [...selected, value],
-    });
-  }
+  const isFiltered = filters.query.trim() !== "" || facets.some((facet) => filters[facet].length > 0);
 
   return (
-    <div className={styles.layout}>
-      <div className={styles.search}>
-        <label htmlFor={searchId}>Search apps</label>
-        <input
-          id={searchId}
-          type="search"
-          value={filters.query}
-          onChange={(event) => onChange?.({ ...filters, query: event.target.value })}
-          placeholder="Name, purpose or paid app"
-          autoComplete="off"
-          spellCheck={false}
-        />
-      </div>
-
-      <button
-        type="button"
-        className={styles.panelToggle}
-        aria-expanded={panelOpen}
-        aria-controls={panelId}
-        onClick={() => setPanelOpen(!panelOpen)}
-      >
-        {panelOpen ? "Hide filters" : "Show filters"}
-        {selectedCount > 0 && ` (${selectedCount} selected)`}
-      </button>
-
-      <div id={panelId} className={styles.panel} data-open={panelOpen}>
-        {FACETS.map((facet) => {
-          const counts = countValues(entries, filters, facet);
-          return (
-            <fieldset key={facet} className={styles.facet}>
-              <legend>{FACET_LABELS[facet]}</legend>
-              {options[facet].map(({ value, label }) => {
-                const count = counts.get(value) ?? 0;
-                const checked = filters[facet].includes(value);
-                return (
-                  <label key={value} className={styles.option}>
-                    <input
-                      type="checkbox"
-                      checked={checked}
-                      disabled={count === 0 && !checked}
-                      onChange={() => toggle(facet, value)}
-                    />
-                    <span>{label}</span>
-                    <span className={styles.count}>{count}</span>
-                  </label>
-                );
-              })}
-            </fieldset>
-          );
-        })}
-      </div>
-
-      <section className={styles.results} aria-label="Apps">
-        <div className={styles.summary}>
-          <p role="status">
-            {isFiltered
-              ? `${visible.length} of ${entries.length} apps`
-              : `${entries.length} apps, most starred first`}
-          </p>
-          {isFiltered && (
-            <button type="button" className={styles.clear} onClick={clear}>
-              Clear search and filters
-            </button>
-          )}
-        </div>
-
-        {visible.length > 0 ? (
-          <ul className={styles.list}>
-            {visible.map((entry) => (
-              <EntryRow key={entry.id} entry={entry} />
-            ))}
-          </ul>
-        ) : (
-          <p className={styles.empty}>
-            No app matches. Try fewer filters or a shorter search.
-          </p>
+    <>
+      <div className={styles.bar}>
+        {facets.map((facet) => (
+          <FacetMenu
+            key={facet}
+            facet={facet}
+            options={options[facet]}
+            counts={countValues(entries, filters, facet)}
+            selected={filters[facet]}
+            onChange={(selected) => onChange?.({ ...filters, [facet]: selected })}
+          />
+        ))}
+        {isFiltered && (
+          <button type="button" className={styles.clear} onClick={() => onChange?.(NO_FILTERS)}>
+            Clear all
+          </button>
         )}
-      </section>
-    </div>
+      </div>
+      <p role="status" className={styles.status}>
+        {isFiltered
+          ? `${visible.length} of ${entries.length} apps`
+          : `${entries.length} apps, most starred first`}
+      </p>
+      {visible.length > 0 ? (
+        <AppList entries={visible} />
+      ) : (
+        <p className={styles.empty}>No app matches. Try fewer filters or a shorter search.</p>
+      )}
+    </>
   );
 }
 
-function EntryRow({ entry }: { entry: Entry }) {
-  const runtime = valueLabel("runtime", entry.runtime);
-  // "Electron" is both the runtime and the framework.
-  const framework = entry.framework === runtime ? null : entry.framework;
+interface FacetMenuProps {
+  facet: Facet;
+  options: Option[];
+  counts: Map<string, number>;
+  selected: string[];
+  onChange: (selected: string[]) => void;
+}
+
+function FacetMenu({ facet, options, counts, selected, onChange }: FacetMenuProps) {
+  const menu = useRef<HTMLDetailsElement>(null);
+
+  useEffect(() => {
+    function closeFromOutside(event: PointerEvent) {
+      if (event.target instanceof Node && !menu.current?.contains(event.target)) {
+        menu.current?.removeAttribute("open");
+      }
+    }
+    document.addEventListener("pointerdown", closeFromOutside);
+    return () => document.removeEventListener("pointerdown", closeFromOutside);
+  }, []);
+
+  function closeOnEscape(event: React.KeyboardEvent) {
+    if (event.key !== "Escape" || !menu.current?.open) return;
+    menu.current.removeAttribute("open");
+    menu.current.querySelector("summary")?.focus();
+  }
+
+  const only = selected.length === 1 && options.find(({ value }) => value === selected[0]);
+  const choice = only ? only.label : selected.length > 0 ? `${selected.length} selected` : null;
 
   return (
-    <li className={styles.row}>
-      <div className={styles.about}>
-        <h2>
-          <Link href={`/apps/${entry.id}/`}>{entry.name}</Link>
-        </h2>
-        <p>{entry.description}</p>
-      </div>
-      <dl className={styles.facts}>
-        <div data-missing={entry.runtime === UNCHECKED}>
-          <dt>Nativeness</dt>
-          <dd>
-            {runtime}
-            {framework && <small>{framework}</small>}
-          </dd>
-        </div>
-        <div data-missing={entry.sizeBytes === null}>
-          <dt>Size</dt>
-          <dd>{entry.sizeBytes === null ? "No data" : formatSize(entry.sizeBytes)}</dd>
-        </div>
-        <div data-missing={entry.license === UNCHECKED}>
-          <dt>License</dt>
-          <dd>{valueLabel("license", entry.license)}</dd>
-        </div>
-        <div data-missing={entry.status === UNCHECKED}>
-          <dt>Activity</dt>
-          <dd>
-            <StatusMark status={entry.status} />
-            {valueLabel("status", entry.status)}
-          </dd>
-        </div>
-        <div data-missing={entry.stars === null}>
-          <dt>Stars</dt>
-          <dd>
-            {entry.stars === null ? (
-              "No data"
-            ) : (
-              <span title={formatInteger(entry.stars)}>{formatCompact(entry.stars)}</span>
-            )}
-          </dd>
-        </div>
-      </dl>
-    </li>
+    <details ref={menu} name="filters" className={styles.menu} onKeyDown={closeOnEscape}>
+      <summary data-active={selected.length > 0}>
+        {FACET_LABELS[facet]}
+        {choice && `: ${choice}`}
+        <Glyph name="chevron-down" />
+      </summary>
+      <fieldset className={styles.options}>
+        <legend className="visually-hidden">{FACET_LABELS[facet]}</legend>
+        {options.map(({ value, label }) => {
+          const count = counts.get(value) ?? 0;
+          const checked = selected.includes(value);
+          return (
+            <label key={value} className={styles.option}>
+              <input
+                type="checkbox"
+                checked={checked}
+                disabled={count === 0 && !checked}
+                onChange={() =>
+                  onChange(
+                    checked ? selected.filter((other) => other !== value) : [...selected, value],
+                  )
+                }
+              />
+              <span>{label}</span>
+              <span className={styles.count}>{count}</span>
+            </label>
+          );
+        })}
+      </fieldset>
+    </details>
   );
 }
