@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: Flameshot
+description: Takes screenshots and annotates them with arrows, text, shapes and blur.
+category: screenshots
+repository: https://github.com/flameshot-org/flameshot
+install:
+  - method: download
+    url: https://github.com/flameshot-org/flameshot/releases/latest

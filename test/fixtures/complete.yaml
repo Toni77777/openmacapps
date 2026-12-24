@@ -1,0 +1,33 @@
+# Made-up app that fills every field. Not part of the catalogue.
+name: Example App
+description: Made-up app that shows every field of the schema.
+category: tasks
+repository: https://github.com/example/example-app
+install:
+  - method: homebrew
+    cask: example-app
+  - method: download
+    url: https://example.com/download
+  - method: source
+replaces:
+  - Example Paid App
+github:
+  checked_at: "2026-01-31T12:00:00Z"
+  license: MIT
+  stars: 1234
+  language: Swift
+  last_commit_at: "2026-01-30T08:15:00Z"
+  last_release:
+    tag: v1.2.0
+    published_at: "2026-01-15T10:00:00Z"
+  archived: false
+  status: active
+bundle:
+  checked_at: "2026-01-31T12:00:00Z"
+  release_tag: v1.2.0
+  source_url: https://example.com/example-app-1.2.0.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 12345678
+  architectures: [arm64, x86_64]
+  min_macos: "13.0"

@@ -1,0 +1,9 @@
+name: Stats
+description: Shows CPU, memory, disk, network and battery usage in the menu bar.
+category: menu-bar
+repository: https://github.com/exelban/stats
+install:
+  - method: homebrew
+    cask: stats
+  - method: download
+    url: https://github.com/exelban/stats/releases/latest
