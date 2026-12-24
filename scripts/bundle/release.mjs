@@ -40,6 +40,7 @@ export function rankAssets(assets) {
 export async function fetchLatestRelease(repository, token) {
   const { owner, name } = parseRepoUrl(repository);
   const response = await fetch(`https://api.github.com/repos/${owner}/${name}/releases/latest`, {
+    signal: AbortSignal.timeout(30_000),
     headers: {
       accept: "application/vnd.github+json",
       "user-agent": "openmacapps-bundle-sync",
@@ -53,7 +54,8 @@ export async function fetchLatestRelease(repository, token) {
 }
 
 export async function download(url, file) {
-  const response = await fetch(url);
+  // A stalled download must not use up the time of the whole run.
+  const response = await fetch(url, { signal: AbortSignal.timeout(10 * 60_000) });
   if (!response.ok) throw new Error(`download answered ${response.status}: ${url}`);
   await pipeline(Readable.fromWeb(response.body), createWriteStream(file));
 }
