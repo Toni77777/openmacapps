@@ -1,6 +1,7 @@
 name: IINA
 description: Plays video and audio files. Based on mpv.
 category: video
+subcategory: players
 repository: https://github.com/iina/iina
 install:
   - method: homebrew

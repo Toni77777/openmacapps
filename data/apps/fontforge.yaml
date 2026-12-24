@@ -2,6 +2,7 @@
 name: FontForge
 description: Creates and edits fonts.
 category: design
+subcategory: diagrams-fonts
 repository: https://github.com/fontforge/fontforge
 install:
   - method: download

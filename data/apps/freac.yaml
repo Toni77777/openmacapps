@@ -1,6 +1,7 @@
 name: fre:ac
 description: Rips audio CDs and converts music files between formats.
 category: audio
+subcategory: tags-conversion
 repository: https://github.com/enzo1982/freac
 install:
   - method: homebrew

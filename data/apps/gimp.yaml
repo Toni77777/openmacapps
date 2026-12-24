@@ -1,6 +1,7 @@
 name: GIMP
 description: Edits and retouches images with layers, masks and filters.
 category: photo
+subcategory: editing
 repository: https://github.com/GNOME/gimp
 install:
   - method: homebrew

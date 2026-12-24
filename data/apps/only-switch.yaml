@@ -1,6 +1,8 @@
 name: OnlySwitch
 description: Collects switches for system settings and Shortcuts in one menu.
-category: menu-bar
+category: system
+subcategory: settings-updates
+menu_bar: true
 repository: https://github.com/jacklandrin/OnlySwitch
 install:
   - method: homebrew

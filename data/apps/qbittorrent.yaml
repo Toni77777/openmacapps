@@ -2,6 +2,7 @@
 name: qBittorrent
 description: Downloads and shares files over BitTorrent, with built-in search.
 category: files
+subcategory: downloads
 repository: https://github.com/qbittorrent/qBittorrent
 install:
   - method: download

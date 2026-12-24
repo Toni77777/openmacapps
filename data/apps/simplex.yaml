@@ -1,6 +1,7 @@
 name: SimpleX Chat
 description: Sends encrypted messages without any user identifiers.
-category: internet
+category: chat
+subcategory: messengers
 repository: https://github.com/simplex-chat/simplex-chat
 install:
   - method: homebrew

@@ -1,6 +1,7 @@
 name: UTM
 description: Runs Windows, Linux and other systems in virtual machines.
 category: utilities
+subcategory: virtual-machines
 repository: https://github.com/utmapp/UTM
 install:
   - method: homebrew

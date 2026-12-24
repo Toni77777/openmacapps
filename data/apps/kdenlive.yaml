@@ -1,6 +1,7 @@
 name: Kdenlive
 description: Edits video on a timeline with many tracks, effects and proxy clips.
 category: video
+subcategory: editing
 repository: https://github.com/KDE/kdenlive
 install:
   - method: homebrew

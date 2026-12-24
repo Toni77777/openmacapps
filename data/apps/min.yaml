@@ -2,6 +2,7 @@
 name: Min
 description: Web browser with a small interface, task groups and ad blocking.
 category: internet
+subcategory: browsers
 repository: https://github.com/minbrowser/min
 install:
   - method: download

@@ -2,6 +2,7 @@
 name: Natron
 description: Composites video and visual effects by connecting nodes.
 category: video
+subcategory: editing
 repository: https://github.com/NatronGitHub/Natron
 install:
   - method: download

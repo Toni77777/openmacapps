@@ -1,6 +1,7 @@
 name: Delta Chat
 description: Chat client that sends encrypted messages over email servers.
-category: internet
+category: chat
+subcategory: messengers
 repository: https://github.com/deltachat/deltachat-desktop
 install:
   - method: homebrew

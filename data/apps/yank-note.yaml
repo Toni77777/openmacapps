@@ -1,6 +1,7 @@
 name: Yank Note
 description: Markdown editor with plugins, diagrams and code blocks that can be run.
 category: notes
+subcategory: markdown-editors
 repository: https://github.com/purocean/yn
 install:
   - method: download

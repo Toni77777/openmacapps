@@ -1,6 +1,7 @@
 name: Applite
 description: Installs, updates and removes Homebrew apps in a graphical interface.
-category: utilities
+category: system
+subcategory: settings-updates
 repository: https://github.com/milanvarady/Applite
 install:
   - method: homebrew

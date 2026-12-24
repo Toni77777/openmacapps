@@ -1,6 +1,7 @@
 name: ownCloud Desktop
 description: Synchronises files with an ownCloud server.
 category: files
+subcategory: transfer-sync
 repository: https://github.com/owncloud/client
 install:
   - method: homebrew

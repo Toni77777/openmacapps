@@ -1,6 +1,8 @@
 name: Pareto Security
 description: Checks the security settings of the Mac from the menu bar.
 category: security
+subcategory: protection
+menu_bar: true
 repository: https://github.com/ParetoSecurity/pareto-mac
 install:
   - method: homebrew

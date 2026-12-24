@@ -1,6 +1,7 @@
 name: Rectangle
 description: Moves and resizes windows with keyboard shortcuts and by dragging to screen edges.
-category: utilities
+category: windows-input
+subcategory: window-management
 repository: https://github.com/rxhanson/Rectangle
 install:
   - method: homebrew

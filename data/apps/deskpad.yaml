@@ -1,6 +1,7 @@
 name: DeskPad
 description: Creates a virtual display inside a window for screen sharing.
-category: utilities
+category: system
+subcategory: displays
 repository: https://github.com/Stengo/DeskPad
 install:
   - method: homebrew

@@ -1,6 +1,7 @@
 name: Session
 description: Sends encrypted messages without a phone number or email address.
-category: internet
+category: chat
+subcategory: messengers
 repository: https://github.com/session-foundation/session-desktop
 install:
   - method: homebrew

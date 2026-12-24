@@ -1,6 +1,7 @@
 name: Tolaria
 description: Manages knowledge bases made of Markdown files.
 category: notes
+subcategory: knowledge-bases
 repository: https://github.com/refactoringhq/tolaria
 install:
   - method: homebrew

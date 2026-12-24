@@ -1,6 +1,7 @@
 name: Pika
 description: Picks colours from the screen and checks their contrast.
 category: design
+subcategory: diagrams-fonts
 repository: https://github.com/superhighfives/pika
 install:
   - method: homebrew

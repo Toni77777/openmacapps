@@ -1,6 +1,7 @@
 name: PDFsam Basic
 description: Splits, merges, rotates and extracts pages of PDF files.
 category: documents
+subcategory: pdf
 repository: https://github.com/torakiki/pdfsam
 install:
   - method: homebrew

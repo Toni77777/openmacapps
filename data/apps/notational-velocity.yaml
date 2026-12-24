@@ -1,6 +1,7 @@
 name: Notational Velocity
 description: Finds and creates plain text notes from a single search field.
 category: notes
+subcategory: knowledge-bases
 repository: https://github.com/scrod/nv
 install:
   - method: homebrew

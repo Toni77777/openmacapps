@@ -1,6 +1,7 @@
 name: TRex
 description: Copies text from any part of the screen to the clipboard.
 category: screenshots
+subcategory: screenshots
 repository: https://github.com/amebalabs/TRex
 install:
   - method: homebrew

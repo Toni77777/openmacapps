@@ -1,6 +1,8 @@
 name: Snapzy
 description: Takes and annotates screenshots and records the screen from the menu bar.
 category: screenshots
+subcategory: screenshots
+menu_bar: true
 repository: https://github.com/duongductrong/Snapzy
 install:
   - method: homebrew

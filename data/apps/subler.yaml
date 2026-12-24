@@ -1,6 +1,7 @@
 name: Subler
 description: Adds subtitles, chapters and metadata to MP4 files.
 category: video
+subcategory: subtitles
 repository: https://github.com/SublerApp/Subler
 install:
   - method: homebrew

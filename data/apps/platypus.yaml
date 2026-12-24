@@ -2,6 +2,7 @@
 name: Platypus
 description: Turns scripts into Mac apps.
 category: utilities
+subcategory: automation
 repository: https://github.com/sveinbjornt/Platypus
 install:
   - method: download

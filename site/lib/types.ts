@@ -37,6 +37,10 @@ export interface App {
   name: string;
   description: string;
   category: Category;
+  /** An id from data/categories.yaml. */
+  subcategory: string;
+  /** People mainly use the app from its menu bar icon. */
+  menu_bar?: true;
   repository: string;
   install: InstallMethod[];
   replaces?: string[];

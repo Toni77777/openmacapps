@@ -1,6 +1,7 @@
 name: Itsypad
 description: Scratchpad for quick text, combined with a clipboard manager.
 category: notes
+subcategory: knowledge-bases
 repository: https://github.com/nickustinov/itsypad-macos
 install:
   - method: homebrew

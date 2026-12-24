@@ -1,6 +1,7 @@
 name: TaskExplorer
 description: Shows running processes with their signatures, files and connections.
 category: security
+subcategory: protection
 repository: https://github.com/objective-see/TaskExplorer
 install:
   - method: homebrew

@@ -1,6 +1,8 @@
 name: baRSS
 description: Reads RSS and Atom feeds from the menu bar.
-category: menu-bar
+category: internet
+subcategory: news-feeds
+menu_bar: true
 repository: https://github.com/relikd/baRSS
 install:
   - method: homebrew

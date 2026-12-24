@@ -2,6 +2,7 @@
 name: Double Commander
 description: File manager with two panels side by side.
 category: files
+subcategory: file-managers
 repository: https://github.com/doublecmd/doublecmd
 install:
   - method: download

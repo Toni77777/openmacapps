@@ -1,6 +1,7 @@
 name: Latest
 description: Shows which installed apps have updates.
-category: utilities
+category: system
+subcategory: settings-updates
 repository: https://github.com/mangerlahn/Latest
 install:
   - method: homebrew

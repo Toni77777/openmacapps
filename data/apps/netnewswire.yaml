@@ -1,6 +1,7 @@
 name: NetNewsWire
 description: Reads RSS and Atom feeds.
 category: internet
+subcategory: news-feeds
 repository: https://github.com/Ranchero-Software/NetNewsWire
 install:
   - method: homebrew

@@ -1,6 +1,8 @@
 name: SwiftBar
 description: Adds custom menu bar items that are written as scripts.
-category: menu-bar
+category: windows-input
+subcategory: menu-bar-tools
+menu_bar: true
 repository: https://github.com/swiftbar/SwiftBar
 install:
   - method: homebrew

@@ -1,6 +1,8 @@
 name: Calendr
 description: Shows a calendar with events and reminders in the menu bar.
-category: menu-bar
+category: tasks
+subcategory: calendar-clock
+menu_bar: true
 repository: https://github.com/pakerwreah/Calendr
 install:
   - method: homebrew

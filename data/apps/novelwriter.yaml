@@ -1,6 +1,7 @@
 name: novelWriter
 description: Writes novels as many small plain text documents.
 category: documents
+subcategory: writing
 repository: https://github.com/saga-soft/novelWriter
 install:
   - method: download

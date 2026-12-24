@@ -23,6 +23,7 @@ const app = (name) => `# Written by hand.
 name: ${name}
 description: Made-up app whose description is long enough that a YAML writer would like to fold it, which must not happen.
 category: notes
+subcategory: markdown-editors
 repository: https://github.com/example/${name}
 install:
   - method: source # no builds

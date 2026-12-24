@@ -1,0 +1,221 @@
+# The categories of the catalogue and their subcategories, in the order in which they are shown.
+# Keep the category ids in step with "category" in schema/app.schema.json and with
+# .github/ISSUE_TEMPLATE/add-app.yml. "npm test" compares them.
+
+- id: notes
+  name: Notes
+  description: Notes, knowledge bases, Markdown and handwriting
+  subcategories:
+    - id: knowledge-bases
+      name: Notes and knowledge bases
+    - id: markdown-editors
+      name: Markdown editors
+    - id: handwriting
+      name: Handwriting
+
+- id: tasks
+  name: Tasks and time
+  description: To-do lists, planning, timers, time tracking and calendars
+  subcategories:
+    - id: planning
+      name: To-do lists and planning
+    - id: timers
+      name: Timers and breaks
+    - id: time-tracking
+      name: Time tracking
+    - id: calendar-clock
+      name: Calendar, clock and weather
+
+- id: documents
+  name: PDF and documents
+  description: PDF, scanning, office documents, references and long texts
+  subcategories:
+    - id: pdf
+      name: PDF and scanning
+    - id: office
+      name: Office and layout
+    - id: writing
+      name: Research and writing
+
+- id: books
+  name: Books and comics
+  description: E-books and comics
+  subcategories:
+    - id: e-books
+      name: E-books
+    - id: comics
+      name: Comics
+
+- id: photo
+  name: Photo
+  description: Photo editing, viewing and conversion
+  subcategories:
+    - id: editing
+      name: Editing
+    - id: raw
+      name: Raw photos
+    - id: viewing
+      name: Viewing and libraries
+    - id: conversion
+      name: Conversion, compression and metadata
+
+- id: design
+  name: Drawing and design
+  description: Drawing, animation, diagrams and fonts
+  subcategories:
+    - id: illustration
+      name: Illustration and pixel art
+    - id: animation
+      name: Animation
+    - id: diagrams-fonts
+      name: Diagrams, fonts and colour
+
+- id: 3d
+  name: 3D and CAD
+  description: 3D modelling, technical drawings and 3D printing
+  subcategories:
+    - id: modelling
+      name: Modelling
+    - id: cad
+      name: CAD
+    - id: 3d-printing
+      name: 3D printing
+
+- id: video
+  name: Video
+  description: Video playback, editing, conversion and subtitles
+  subcategories:
+    - id: players
+      name: Players and media centres
+    - id: editing
+      name: Editing
+    - id: conversion
+      name: Conversion and downloads
+    - id: subtitles
+      name: Subtitles and metadata
+
+- id: audio
+  name: Audio and music
+  description: Music, sound recording, sound control and transcription
+  subcategories:
+    - id: players
+      name: Players and lyrics
+    - id: making-music
+      name: Making music
+    - id: tags-conversion
+      name: Tags and conversion
+    - id: sound-control
+      name: Sound control
+    - id: speech-to-text
+      name: Speech to text
+
+- id: screenshots
+  name: Screenshots and recording
+  description: Screenshots and screen recording
+  subcategories:
+    - id: screenshots
+      name: Screenshots
+    - id: screen-recording
+      name: Screen recording
+
+- id: files
+  name: Files and backup
+  description: File transfer, synchronisation, downloads, archives and backup
+  subcategories:
+    - id: transfer-sync
+      name: Transfer and sync
+    - id: downloads
+      name: Downloads and torrents
+    - id: backup
+      name: Backup
+    - id: file-managers
+      name: File managers, disks and archives
+
+- id: internet
+  name: Browsers and web
+  description: Browsers, news feeds and remote access
+  subcategories:
+    - id: browsers
+      name: Browsers
+    - id: news-feeds
+      name: News feeds
+    - id: network
+      name: Network and remote access
+
+- id: chat
+  name: Mail and chat
+  description: Email, messengers, team chat and calls
+  subcategories:
+    - id: email
+      name: Email
+    - id: messengers
+      name: Messengers
+    - id: team-chat
+      name: Team chat and calls
+
+- id: security
+  name: Security and passwords
+  description: Passwords, encryption, VPN and protection from malware
+  subcategories:
+    - id: passwords
+      name: Passwords and keys
+    - id: encryption
+      name: Encryption
+    - id: vpn-firewall
+      name: VPN and firewall
+    - id: protection
+      name: Malware protection and checks
+
+- id: system
+  name: System and displays
+  description: System monitors, battery, displays, settings and app updates
+  subcategories:
+    - id: system-monitors
+      name: System monitors
+    - id: battery-sleep
+      name: Battery and sleep
+    - id: displays
+      name: Displays
+    - id: settings-updates
+      name: Settings and app updates
+
+- id: windows-input
+  name: Windows and input
+  description: Window management, keyboard, mouse, trackpad and tools that change the menu bar
+  subcategories:
+    - id: window-management
+      name: Window management
+    - id: keyboard-mouse
+      name: Keyboard, mouse and trackpad
+    - id: menu-bar-tools
+      name: Menu bar and notch
+
+- id: utilities
+  name: Utilities
+  description: Clipboard, text, launchers, automation, virtual machines and Quick Look
+  subcategories:
+    - id: clipboard-text
+      name: Clipboard and text
+    - id: automation
+      name: Launchers and automation
+    - id: virtual-machines
+      name: Virtual machines and disk images
+    - id: quick-look
+      name: Quick Look
+
+- id: developer
+  name: Developer tools
+  description: Editors, terminals, databases, Git, APIs and containers
+  subcategories:
+    - id: code-editors
+      name: Code editors
+    - id: terminals
+      name: Terminals
+    - id: git
+      name: Git
+    - id: databases
+      name: Databases
+    - id: apis-containers
+      name: APIs, network and containers
+    - id: other-tools
+      name: Other tools

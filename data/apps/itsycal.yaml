@@ -1,6 +1,8 @@
 name: Itsycal
 description: Shows a small calendar with events in the menu bar.
-category: menu-bar
+category: tasks
+subcategory: calendar-clock
+menu_bar: true
 repository: https://github.com/sfsam/Itsycal
 install:
   - method: homebrew

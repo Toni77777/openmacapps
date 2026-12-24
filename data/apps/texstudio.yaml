@@ -2,6 +2,7 @@
 name: TeXstudio
 description: Edits LaTeX documents with a built-in PDF viewer.
 category: documents
+subcategory: writing
 repository: https://github.com/texstudio-org/texstudio
 install:
   - method: download

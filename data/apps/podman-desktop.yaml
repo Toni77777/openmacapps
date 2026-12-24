@@ -1,6 +1,7 @@
 name: Podman Desktop
 description: Manages containers and Kubernetes in a graphical interface.
 category: developer
+subcategory: apis-containers
 repository: https://github.com/podman-desktop/podman-desktop
 install:
   - method: homebrew

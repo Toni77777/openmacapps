@@ -6,7 +6,7 @@ This page explains where each fact in the catalogue comes from and what it does 
 
 | Section of an app file | Written by | Contents |
 |---|---|---|
-| Top-level fields | People, through pull requests | Name, description, category, repository, install methods, paid apps it replaces |
+| Top-level fields | People, through pull requests | Name, description, category, subcategory, whether it is a menu bar app, repository, install methods, paid apps it replaces |
 | `github` | A script that reads the GitHub API | License, stars, language, last commit, last release, project status |
 | `bundle` | A script that reads the app's latest release | Native or Electron, framework, size, Apple Silicon support, minimum macOS |
 

@@ -1,6 +1,8 @@
 name: Clocker
 description: Shows the time in several time zones.
-category: menu-bar
+category: tasks
+subcategory: calendar-clock
+menu_bar: true
 repository: https://github.com/n0shake/clocker
 install:
   - method: homebrew

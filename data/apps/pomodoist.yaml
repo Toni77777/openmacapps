@@ -1,6 +1,7 @@
 name: Pomodoist
 description: Combines a task list with a Pomodoro timer.
 category: tasks
+subcategory: timers
 repository: https://github.com/Kabanya/Pomodoist
 install:
   - method: download

@@ -23,6 +23,8 @@ function entry(id: string, values: Partial<Entry> = {}): Entry {
     sizeBytes: null,
     framework: null,
     category: "notes",
+    subcategory: "knowledge-bases",
+    isMenuBarApp: false,
     runtime: "native",
     license: "MIT",
     status: "active",
@@ -44,6 +46,7 @@ const app: App = {
   name: "App",
   description: "An app for tests.",
   category: "notes",
+  subcategory: "knowledge-bases",
   repository: "https://github.com/example/app",
   install: [{ method: "source" }],
 };

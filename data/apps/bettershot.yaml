@@ -1,6 +1,7 @@
 name: BetterShot
 description: Takes screenshots, records the screen and edits both.
 category: screenshots
+subcategory: screenshots
 repository: https://github.com/KartikLabhshetwar/better-shot
 install:
   - method: homebrew

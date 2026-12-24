@@ -1,6 +1,7 @@
 name: Kanri
 description: Organises tasks on Kanban boards that are kept offline.
 category: tasks
+subcategory: planning
 repository: https://github.com/kanriapp/kanri
 install:
   - method: homebrew

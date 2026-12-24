@@ -2,6 +2,7 @@
 name: FreeTube
 description: Plays YouTube videos and keeps subscriptions and history on the device.
 category: video
+subcategory: players
 repository: https://github.com/FreeTubeApp/FreeTube
 install:
   - method: download

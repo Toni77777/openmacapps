@@ -1,6 +1,7 @@
 name: noTunes
 description: Stops Apple Music from opening on its own.
 category: audio
+subcategory: sound-control
 repository: https://github.com/tombonez/noTunes
 install:
   - method: homebrew

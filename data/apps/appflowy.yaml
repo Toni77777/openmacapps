@@ -1,6 +1,7 @@
 name: AppFlowy
 description: Workspace for documents, wikis, databases and project boards.
 category: notes
+subcategory: knowledge-bases
 repository: https://github.com/AppFlowy-IO/AppFlowy
 install:
   - method: homebrew

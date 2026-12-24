@@ -2,6 +2,7 @@
 name: dupeGuru
 description: Finds duplicate files, including similar pictures and music.
 category: files
+subcategory: file-managers
 repository: https://github.com/arsenetar/dupeguru
 install:
   - method: download

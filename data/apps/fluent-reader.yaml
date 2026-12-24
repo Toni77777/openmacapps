@@ -1,6 +1,7 @@
 name: Fluent Reader
 description: Reads RSS feeds and synchronises with feed services.
 category: internet
+subcategory: news-feeds
 repository: https://github.com/yang991178/fluent-reader
 install:
   - method: homebrew

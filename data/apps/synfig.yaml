@@ -2,6 +2,7 @@
 name: Synfig Studio
 description: Animates 2D vector graphics without drawing every frame.
 category: design
+subcategory: animation
 repository: https://github.com/synfig/synfig
 install:
   - method: download

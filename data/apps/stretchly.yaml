@@ -2,6 +2,7 @@
 name: Stretchly
 description: Reminds you to take short and long breaks from the computer.
 category: tasks
+subcategory: timers
 repository: https://github.com/hovancik/stretchly
 install:
   - method: download

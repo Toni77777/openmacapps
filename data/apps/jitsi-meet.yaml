@@ -1,6 +1,7 @@
 name: Jitsi Meet
 description: Desktop client for Jitsi Meet video calls.
-category: internet
+category: chat
+subcategory: team-chat
 repository: https://github.com/jitsi/jitsi-meet-electron
 install:
   - method: homebrew

@@ -1,6 +1,7 @@
 name: Blender
 description: Models, animates and renders 3D scenes and edits video.
-category: design
+category: 3d
+subcategory: modelling
 repository: https://github.com/blender/blender
 install:
   - method: homebrew

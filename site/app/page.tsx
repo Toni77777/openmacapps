@@ -14,7 +14,9 @@ export default function HomePage() {
   const entries = getEntries();
   const featured = SMALL_MENU_BAR_APPS;
   const featuredEntries = entries.filter(featured.includes);
-  const screenshots = entries.filter((entry) => entry.category === "screenshots");
+  const screenshots = entries.filter(
+    (entry) => entry.category === "screenshots" && entry.subcategory === "screenshots",
+  );
 
   return (
     <>
@@ -35,7 +37,7 @@ export default function HomePage() {
           </div>
           <Icons entries={featuredEntries.slice(0, 5)} />
         </Link>
-        <Link href="/categories/screenshots/" className={`${styles.panel} ${styles.coral}`}>
+        <Link href="/categories/screenshots/#screenshots" className={`${styles.panel} ${styles.coral}`}>
           <div className={styles.text}>
             <h2>Better screenshots</h2>
             <p>{screenshots.length} apps to pick from</p>

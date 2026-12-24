@@ -2,6 +2,7 @@
 name: OpenToonz
 description: Produces 2D animation from scanned or digital drawings.
 category: design
+subcategory: animation
 repository: https://github.com/opentoonz/opentoonz
 install:
   - method: download

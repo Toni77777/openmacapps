@@ -1,6 +1,7 @@
 name: Gifski
 description: Converts videos to high-quality animated GIFs.
 category: video
+subcategory: conversion
 repository: https://github.com/sindresorhus/Gifski
 install:
   - method: download

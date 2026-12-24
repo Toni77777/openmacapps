@@ -1,6 +1,7 @@
 name: NearDrop
 description: Receives files from Android phones through Quick Share.
 category: files
+subcategory: transfer-sync
 repository: https://github.com/grishka/NearDrop
 install:
   - method: homebrew

@@ -1,6 +1,7 @@
 name: Zen Browser
 description: Web browser based on Firefox, with vertical tabs and workspaces.
 category: internet
+subcategory: browsers
 repository: https://github.com/zen-browser/desktop
 install:
   - method: homebrew

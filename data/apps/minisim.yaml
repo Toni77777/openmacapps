@@ -1,6 +1,8 @@
 name: MiniSim
 description: Launches iOS simulators and Android emulators.
-category: menu-bar
+category: developer
+subcategory: other-tools
+menu_bar: true
 repository: https://github.com/okwasniewski/MiniSim
 install:
   - method: homebrew

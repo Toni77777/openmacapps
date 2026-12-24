@@ -1,6 +1,7 @@
 name: Proton VPN
 description: Client for the Proton VPN service.
 category: security
+subcategory: vpn-firewall
 repository: https://github.com/ProtonVPN/ios-mac-app
 install:
   - method: homebrew

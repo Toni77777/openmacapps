@@ -1,6 +1,7 @@
 name: Rocket.Chat
 description: Desktop client for Rocket.Chat team chat servers.
-category: internet
+category: chat
+subcategory: team-chat
 repository: https://github.com/RocketChat/Rocket.Chat.Electron
 install:
   - method: homebrew

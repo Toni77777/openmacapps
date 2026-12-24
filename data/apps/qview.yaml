@@ -2,6 +2,7 @@
 name: qView
 description: Views images in a window without toolbars.
 category: photo
+subcategory: viewing
 repository: https://github.com/jurplel/qView
 install:
   - method: download

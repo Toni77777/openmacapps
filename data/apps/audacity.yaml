@@ -1,6 +1,7 @@
 name: Audacity
 description: Records and edits audio on several tracks.
 category: audio
+subcategory: making-music
 repository: https://github.com/audacity/audacity
 install:
   - method: homebrew

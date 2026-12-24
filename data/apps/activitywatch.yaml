@@ -1,6 +1,7 @@
 name: ActivityWatch
 description: Records which apps and websites you use to show where time goes.
 category: tasks
+subcategory: time-tracking
 repository: https://github.com/ActivityWatch/activitywatch
 install:
   - method: homebrew

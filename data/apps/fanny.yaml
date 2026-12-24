@@ -1,6 +1,8 @@
 name: Fanny
 description: Shows fan speed and CPU and GPU temperature in the menu bar and a widget.
-category: menu-bar
+category: system
+subcategory: system-monitors
+menu_bar: true
 repository: https://github.com/DanielStormApps/Fanny
 install:
   - method: homebrew

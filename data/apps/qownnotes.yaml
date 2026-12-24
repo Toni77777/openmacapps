@@ -2,6 +2,7 @@
 name: QOwnNotes
 description: Keeps notes as Markdown files and can work with Nextcloud and ownCloud.
 category: notes
+subcategory: knowledge-bases
 repository: https://github.com/pbek/QOwnNotes
 install:
   - method: download

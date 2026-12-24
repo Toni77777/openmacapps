@@ -1,6 +1,7 @@
 name: Motrix
 description: Downloads files over HTTP, FTP, BitTorrent and magnet links.
 category: files
+subcategory: downloads
 repository: https://github.com/agalwood/Motrix
 install:
   - method: homebrew

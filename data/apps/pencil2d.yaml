@@ -2,6 +2,7 @@
 name: Pencil2D
 description: Makes hand-drawn 2D animations.
 category: design
+subcategory: animation
 repository: https://github.com/pencil2d/pencil
 install:
   - method: download

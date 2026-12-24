@@ -1,6 +1,7 @@
 name: OpenShot
 description: Edits video on a timeline with titles, transitions and animations.
 category: video
+subcategory: editing
 repository: https://github.com/OpenShot/openshot-qt
 install:
   - method: homebrew

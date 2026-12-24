@@ -2,6 +2,7 @@
 name: Sioyek
 description: Views PDF files, with features for research papers and textbooks.
 category: documents
+subcategory: pdf
 repository: https://github.com/ahrm/sioyek
 install:
   - method: download

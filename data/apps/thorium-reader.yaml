@@ -1,6 +1,7 @@
 name: Thorium Reader
 description: Reads EPUB, audiobook and PDF files, with accessibility features.
-category: documents
+category: books
+subcategory: e-books
 repository: https://github.com/edrlab/thorium-reader
 install:
   - method: homebrew

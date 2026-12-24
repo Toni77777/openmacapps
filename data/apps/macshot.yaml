@@ -1,6 +1,7 @@
 name: macshot
 description: Takes and annotates screenshots and records the screen.
 category: screenshots
+subcategory: screenshots
 repository: https://github.com/sw33tLie/macshot
 install:
   - method: homebrew

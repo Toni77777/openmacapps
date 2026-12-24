@@ -1,6 +1,7 @@
 name: LibreOffice
 description: Office suite for text documents, spreadsheets, presentations and drawings.
 category: documents
+subcategory: office
 repository: https://github.com/LibreOffice/core
 install:
   - method: homebrew

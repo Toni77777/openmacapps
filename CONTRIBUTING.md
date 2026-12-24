@@ -28,6 +28,7 @@ Open an [Add an app](https://github.com/Toni77777/openmacapps/issues/new?templat
    name: My Notes
    description: Keeps Markdown notes in a folder of plain text files.
    category: notes
+   subcategory: markdown-editors
    repository: https://github.com/example/my-notes
    install:
      - method: homebrew
@@ -54,29 +55,37 @@ Open an [Add an app](https://github.com/Toni77777/openmacapps/issues/new?templat
 | `name` | yes | The name as the app's authors write it |
 | `description` | yes | One neutral sentence that says what the app does, 10 to 160 characters |
 | `category` | yes | The one category that fits best |
+| `subcategory` | yes | The one subcategory of that category that fits best |
 | `repository` | yes | The GitHub address, without a trailing slash or `.git` |
 | `install` | yes | Every supported way to install the app, best one first |
+| `menu_bar` | no | `true` if people mainly use the app from its menu bar icon. Leave it out otherwise |
 | `replaces` | no | Paid Mac apps that this app can replace |
 
 ### Categories
 
-Pick the category that describes what people mainly use the app for.
+Pick the category that describes what people mainly use the app for, not where the app appears. A calendar in the menu bar belongs in `tasks` and has `menu_bar: true`.
+
+Each category has subcategories. [`data/categories.yaml`](data/categories.yaml) lists their ids.
 
 | `category` | Apps |
 |---|---|
-| `notes` | Notes and Markdown editors |
-| `tasks` | To-do lists, planning and time tracking |
-| `documents` | PDF, office documents, e-books and references |
+| `notes` | Notes, knowledge bases, Markdown and handwriting |
+| `tasks` | To-do lists, planning, timers, time tracking and calendars |
+| `documents` | PDF, scanning, office documents, references and long texts |
+| `books` | E-books and comics |
 | `photo` | Photo editing, viewing and conversion |
-| `design` | Drawing, animation, 3D and CAD |
-| `video` | Video playback, editing, conversion and screen recording |
-| `audio` | Music, sound recording and transcription |
-| `screenshots` | Screenshots, with or without screen recording |
+| `design` | Drawing, animation, diagrams and fonts |
+| `3d` | 3D modelling, technical drawings and 3D printing |
+| `video` | Video playback, editing, conversion and subtitles |
+| `audio` | Music, sound recording, sound control and transcription |
+| `screenshots` | Screenshots and screen recording |
 | `files` | File transfer, synchronisation, downloads, archives and backup |
-| `internet` | Browsers, email, chat, news feeds and remote access |
+| `internet` | Browsers, news feeds and remote access |
+| `chat` | Email, messengers, team chat and calls |
 | `security` | Passwords, encryption, VPN and protection from malware |
-| `menu-bar` | Small tools that live in the menu bar |
-| `utilities` | Window management, input, automation and other system tools |
+| `system` | System monitors, battery, displays, settings and app updates |
+| `windows-input` | Window management, keyboard, mouse, trackpad and tools that change the menu bar |
+| `utilities` | Clipboard, text, launchers, automation, virtual machines and Quick Look |
 | `developer` | Editors, terminals, databases, Git, APIs and containers |
 
 ### Install methods

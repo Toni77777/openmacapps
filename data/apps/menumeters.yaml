@@ -1,6 +1,8 @@
 name: MenuMeters
 description: Shows CPU, memory, disk and network activity in the menu bar.
-category: menu-bar
+category: system
+subcategory: system-monitors
+menu_bar: true
 repository: https://github.com/yujitach/MenuMeters
 install:
   - method: homebrew

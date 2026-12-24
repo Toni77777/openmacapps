@@ -1,6 +1,8 @@
 name: Hot
 description: Shows the CPU speed limit that macOS applies when the Mac is hot.
-category: menu-bar
+category: system
+subcategory: system-monitors
+menu_bar: true
 repository: https://github.com/macmade/Hot
 install:
   - method: homebrew

@@ -1,6 +1,7 @@
 name: Simplenote
 description: Takes plain text and Markdown notes and synchronises them between devices.
 category: notes
+subcategory: knowledge-bases
 repository: https://github.com/Automattic/simplenote-electron
 install:
   - method: homebrew

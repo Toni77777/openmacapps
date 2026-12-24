@@ -1,6 +1,7 @@
 name: kitty
 description: Terminal with GPU rendering, tabs, tiling and images.
 category: developer
+subcategory: terminals
 repository: https://github.com/kovidgoyal/kitty
 install:
   - method: homebrew

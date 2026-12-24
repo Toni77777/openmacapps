@@ -1,14 +1,18 @@
-// Checks every file in data/apps against schema/app.schema.json.
+// Checks every file in data/apps against schema/app.schema.json and data/categories.yaml.
 // Usage: node scripts/validate.mjs [directory]
 import { readFileSync, readdirSync } from "node:fs";
 import { join, parse as parsePath, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { parseDocument } from "yaml";
+import { parse, parseDocument } from "yaml";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const schema = JSON.parse(readFileSync(join(root, "schema/app.schema.json"), "utf8"));
+const categories = parse(readFileSync(join(root, "data/categories.yaml"), "utf8"));
+const subcategories = new Map(
+  categories.map(({ id, subcategories }) => [id, subcategories.map((subcategory) => subcategory.id)]),
+);
 
 // strictTypes and strictRequired reject the split between shared and per-branch keywords.
 const ajv = new Ajv2020({
@@ -52,6 +56,10 @@ export function checkApp(fileName, text) {
     // "if" and "oneOf" only repeat the more specific error next to them.
     const specific = matchesSchema.errors.filter((e) => !["if", "oneOf"].includes(e.keyword));
     errors.push(...(specific.length > 0 ? specific : matchesSchema.errors).map(describe));
+  }
+  const allowed = subcategories.get(app?.category);
+  if (allowed && typeof app.subcategory === "string" && !allowed.includes(app.subcategory)) {
+    errors.push(`subcategory: must be one of ${allowed.join(", ")} in ${app.category}`);
   }
   return { app, errors };
 }

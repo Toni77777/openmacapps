@@ -1,6 +1,7 @@
 name: Espanso
 description: Replaces short keywords with longer text in any app.
 category: utilities
+subcategory: clipboard-text
 repository: https://github.com/espanso/espanso
 install:
   - method: homebrew

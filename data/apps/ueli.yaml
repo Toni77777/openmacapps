@@ -2,6 +2,7 @@
 name: ueli
 description: Launches apps, finds files and calculates from one search field.
 category: utilities
+subcategory: automation
 repository: https://github.com/oliverschwendener/ueli
 install:
   - method: download

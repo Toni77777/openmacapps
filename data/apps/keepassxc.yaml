@@ -1,6 +1,7 @@
 name: KeePassXC
 description: Stores passwords in an encrypted file on the device.
 category: security
+subcategory: passwords
 repository: https://github.com/keepassxreboot/keepassxc
 install:
   - method: homebrew

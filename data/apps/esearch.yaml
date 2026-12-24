@@ -1,6 +1,7 @@
 name: eSearch
 description: Takes screenshots, recognises text in them, and searches or translates it.
 category: screenshots
+subcategory: screenshots
 repository: https://github.com/xushengfeng/eSearch
 install:
   - method: download

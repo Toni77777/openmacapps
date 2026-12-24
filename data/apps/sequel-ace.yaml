@@ -1,6 +1,7 @@
 name: Sequel Ace
 description: Browses and edits MySQL and MariaDB databases.
 category: developer
+subcategory: databases
 repository: https://github.com/Sequel-Ace/Sequel-Ace
 install:
   - method: homebrew

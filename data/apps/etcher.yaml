@@ -1,6 +1,7 @@
 name: balenaEtcher
 description: Writes system images to USB drives and SD cards.
 category: utilities
+subcategory: virtual-machines
 repository: https://github.com/balena-io/etcher
 install:
   - method: homebrew

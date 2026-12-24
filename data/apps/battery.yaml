@@ -1,6 +1,8 @@
 name: Battery
 description: Limits battery charging to 80% on Macs with Apple Silicon.
-category: menu-bar
+category: system
+subcategory: battery-sleep
+menu_bar: true
 repository: https://github.com/actuallymentor/battery
 install:
   - method: homebrew

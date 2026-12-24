@@ -1,6 +1,7 @@
 name: Upscayl
 description: Enlarges images and sharpens them with AI models that run on the Mac.
 category: photo
+subcategory: editing
 repository: https://github.com/upscayl/upscayl
 install:
   - method: homebrew

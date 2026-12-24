@@ -13,6 +13,8 @@ export interface Entry {
   sizeBytes: number | null;
   framework: string | null;
   category: Category;
+  subcategory: string;
+  isMenuBarApp: boolean;
   runtime: string;
   license: string;
   status: string;
@@ -66,6 +68,8 @@ export function toEntry(app: App): Entry {
     sizeBytes: bundle?.size_bytes ?? null,
     framework: bundle?.framework ?? null,
     category: app.category,
+    subcategory: app.subcategory,
+    isMenuBarApp: app.menu_bar ?? false,
     runtime: bundle === null ? NO_BUILD : (bundle?.runtime ?? UNCHECKED),
     license: github ? (github.license ?? UNKNOWN) : UNCHECKED,
     status: github?.status ?? UNCHECKED,

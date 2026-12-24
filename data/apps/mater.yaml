@@ -1,6 +1,8 @@
 name: Mater
 description: Pomodoro timer in the menu bar with a ruler to set the time.
 category: tasks
+subcategory: timers
+menu_bar: true
 repository: https://github.com/jasonlong/mater
 install:
   - method: homebrew

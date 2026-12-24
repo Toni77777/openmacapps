@@ -1,6 +1,7 @@
 name: Notes
 description: Takes notes in Markdown and sorts them into folders and tags.
 category: notes
+subcategory: knowledge-bases
 repository: https://github.com/nuttyartist/notes
 install:
   - method: homebrew

@@ -1,6 +1,7 @@
 name: Butterfly
 description: Takes notes and draws on an endless canvas.
 category: notes
+subcategory: handwriting
 repository: https://github.com/LinwoodDev/Butterfly
 install:
   - method: download

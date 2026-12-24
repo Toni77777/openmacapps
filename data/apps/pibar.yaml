@@ -1,6 +1,8 @@
 name: PiBar
 description: Shows statistics of Pi-hole ad blockers and turns them on or off.
-category: menu-bar
+category: internet
+subcategory: network
+menu_bar: true
 repository: https://github.com/amiantos/pibar
 install:
   - method: homebrew

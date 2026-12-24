@@ -1,6 +1,7 @@
 name: Karabiner-Elements
 description: Remaps keys and creates complex keyboard shortcuts.
-category: utilities
+category: windows-input
+subcategory: keyboard-mouse
 repository: https://github.com/pqrs-org/Karabiner-Elements
 install:
   - method: homebrew

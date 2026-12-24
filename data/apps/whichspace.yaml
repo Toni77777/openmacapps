@@ -1,6 +1,8 @@
 name: WhichSpace
 description: Shows the number of the current Space and switches between Spaces.
-category: menu-bar
+category: windows-input
+subcategory: window-management
+menu_bar: true
 repository: https://github.com/gechr/WhichSpace
 install:
   - method: homebrew

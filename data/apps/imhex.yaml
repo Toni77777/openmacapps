@@ -2,6 +2,7 @@
 name: ImHex
 description: Views, analyses and edits binary files as hexadecimal data.
 category: developer
+subcategory: code-editors
 repository: https://github.com/WerWolv/ImHex
 install:
   - method: download

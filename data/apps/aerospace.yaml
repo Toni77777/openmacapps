@@ -1,6 +1,7 @@
 name: AeroSpace
 description: Tiles windows in a tree and adds its own workspaces, in the style of i3.
-category: utilities
+category: windows-input
+subcategory: window-management
 repository: https://github.com/nikitabobko/AeroSpace
 install:
   - method: homebrew
