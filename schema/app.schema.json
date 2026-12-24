@@ -170,7 +170,7 @@
         "checked_at": { "$ref": "#/$defs/timestamp" },
         "release_tag": { "type": "string", "minLength": 1 },
         "source_url": {
-          "description": "The exact file that was analysed.",
+          "description": "The file that was analysed. When a release has one file per architecture, the arm64 one.",
           "type": "string",
           "format": "uri",
           "pattern": "^https://"
@@ -180,7 +180,7 @@
           "enum": ["native", "electron", "other"]
         },
         "framework": {
-          "description": "UI framework, for example SwiftUI, AppKit, Electron, Qt. null: could not be determined.",
+          "description": "UI framework, for example SwiftUI, AppKit, AppKit + SwiftUI, Electron, Qt. null: could not be determined.",
           "type": ["string", "null"],
           "minLength": 1
         },
@@ -190,14 +190,14 @@
           "minimum": 1
         },
         "architectures": {
-          "description": "arm64 means the app runs natively on Apple Silicon.",
+          "description": "Across all Mac builds of the release. arm64 means the app runs natively on Apple Silicon.",
           "type": "array",
           "minItems": 1,
           "uniqueItems": true,
           "items": { "enum": ["arm64", "x86_64"] }
         },
         "min_macos": {
-          "description": "LSMinimumSystemVersion, in quotes. null: the bundle does not declare it.",
+          "description": "LSMinimumSystemVersion or, if the bundle does not declare it, the minimum version its main executable was built for. In quotes. null: neither is set.",
           "type": ["string", "null"],
           "pattern": "^[0-9]+(\\.[0-9]+){0,2}$"
         }

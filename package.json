@@ -8,11 +8,13 @@
   "scripts": {
     "validate": "node scripts/validate.mjs",
     "test": "node --test",
-    "sync:github": "node scripts/github/sync.mjs"
+    "sync:github": "node scripts/github/sync.mjs",
+    "sync:bundles": "node scripts/bundle/sync.mjs"
   },
   "devDependencies": {
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
+    "plist": "^6.0.2",
     "yaml": "^2.9.1"
   }
 }

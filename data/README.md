@@ -23,3 +23,11 @@ The [Update GitHub metadata](../.github/workflows/github-metadata.yml) workflow 
 | `active` | up to 180 days ago |
 | `slow` | up to 730 days ago |
 | `abandoned` | more than 730 days ago, or the repository is archived |
+
+## Bundle data
+
+`npm run sync:bundles` downloads the Mac build of each app's latest GitHub release, reads it without running it, and writes `bundle`. It needs [7-Zip](https://www.7-zip.org) (`7zz` or `7z`) on the path. Set `GITHUB_TOKEN` to raise the API rate limit.
+
+- Name apps to limit the run: `npm run sync:bundles -- joplin stats`.
+- An app whose latest release was already analysed is skipped. Add `--force` to analyse it again: `npm run sync:bundles -- --force joplin`.
+- If the release has no `.dmg` or `.zip` with an app in it, the file is left as it was.
