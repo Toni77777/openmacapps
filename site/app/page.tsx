@@ -7,7 +7,7 @@ import { getEntries } from "@/lib/entries";
 import { type Alternative, findAlternatives, SMALL_MENU_BAR_APPS } from "@/lib/picks";
 import styles from "./page.module.css";
 
-const LISTED_APPS = 12;
+const LISTED_APPS = 6;
 const LISTED_ALTERNATIVES = 8;
 
 export default function HomePage() {
@@ -23,8 +23,7 @@ export default function HomePage() {
       <div className={styles.intro}>
         <h1>Open source Mac apps, with the facts checked</h1>
         <p>
-          Native or Electron, how large it is, and whether anyone still maintains it: the facts
-          come from the latest release and from GitHub.
+          See what an app is built with, how big it is and whether it is still maintained.
         </p>
       </div>
 

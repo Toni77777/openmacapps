@@ -3,15 +3,14 @@
 }
 
 .heading h1 {
-  font-size: clamp(2.25rem, 1.6rem + 2.6vw, 3.5rem);
-  font-weight: 800;
-  letter-spacing: -0.045em;
-  line-height: 1.02;
+  font-size: var(--text-title);
+  letter-spacing: -0.03em;
+  line-height: 1.12;
 }
 
 .heading p {
   max-width: 38em;
-  margin-top: 0.75rem;
-  font-size: 1.125rem;
+  margin-top: 0.5rem;
+  font-size: var(--text-lead);
   color: var(--muted);
 }

@@ -10,9 +10,9 @@
 .wordmark {
   justify-self: start;
   margin-inline: var(--gutter);
-  font-size: 1.3125rem;
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-size: 1.25rem;
+  font-weight: var(--weight-heading);
+  letter-spacing: -0.02em;
   color: var(--ink);
   text-decoration: none;
 }
@@ -62,7 +62,7 @@
   padding-inline: 0.75rem;
   border-radius: 0.75rem;
   color: var(--ink);
-  font-weight: 500;
+  font-size: 0.9375rem;
   line-height: 1.2;
   text-decoration: none;
   white-space: nowrap;
@@ -72,7 +72,7 @@
   flex: none;
   width: 1.1875rem;
   height: 1.1875rem;
-  color: var(--accent);
+  color: var(--muted);
 }
 
 .item:hover {
@@ -84,13 +84,13 @@
   color: var(--on-accent);
 }
 
-.item[aria-current="page"] svg {
+.item[aria-current="page"] :is(svg, .count) {
   color: inherit;
 }
 
 .count {
-  font-size: 0.875rem;
-  font-weight: 400;
+  color: var(--muted);
+  font-size: 0.8125rem;
 }
 
 .links {
@@ -126,6 +126,11 @@
     padding-inline: 0.625rem;
   }
 
+  /* Sets the categories apart from Home and All apps. */
+  .items li:nth-child(3) {
+    margin-top: 0.875rem;
+  }
+
   .label {
     flex: 1;
   }
@@ -134,6 +139,15 @@
     display: grid;
     gap: 0.5rem;
     margin-inline: var(--gutter);
-    font-weight: 500;
+    font-size: var(--text-small);
+  }
+
+  .links a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+
+  .links a:hover {
+    text-decoration: underline;
   }
 }

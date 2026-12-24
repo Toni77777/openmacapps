@@ -5,12 +5,21 @@
   --tint: light-dark(#eceefb, #1d1f3f);
   --hover: light-dark(#f3f4fd, #20224a);
   --ink: light-dark(#1b1c38, #f0f1fb);
-  --muted: light-dark(#4b4f70, #b1b5d6);
+  --muted: light-dark(#5a5e7e, #a9add0);
   --line: light-dark(#d6d9ef, #363a66);
   --accent: light-dark(#3b34b8, #aeb0ff);
   --on-accent: light-dark(#ffffff, #14153a);
   --slow: light-dark(#a86400, #f0b14d);
   --abandoned: light-dark(#b3261e, #ff8a80);
+
+  /* Text is regular. Only headings and names are heavier, so that they are what the eye finds. */
+  --weight-name: 500;
+  --weight-heading: 600;
+
+  --text-small: 0.875rem;
+  --text-lead: 1.0625rem;
+  --text-section: 1.375rem;
+  --text-title: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
 
   --content-width: 80rem;
   --gutter: clamp(1rem, 3vw, 2.75rem);
@@ -56,7 +65,9 @@ ul {
 h1,
 h2,
 h3 {
-  line-height: 1.1;
+  font-weight: var(--weight-heading);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
   text-wrap: balance;
 }
 
