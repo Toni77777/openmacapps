@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: Hydrogen
+description: Drum machine that programs beats from patterns.
+category: audio
+repository: https://github.com/hydrogen-music/hydrogen
+install:
+  - method: download
+    url: https://github.com/hydrogen-music/hydrogen/releases/latest

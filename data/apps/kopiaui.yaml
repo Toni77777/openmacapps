@@ -1,0 +1,9 @@
+name: KopiaUI
+description: Makes encrypted backups to local disks, servers and cloud storage.
+category: files
+repository: https://github.com/kopia/kopia
+install:
+  - method: homebrew
+    cask: kopiaui
+  - method: download
+    url: https://github.com/kopia/kopia/releases/latest

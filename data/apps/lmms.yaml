@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: LMMS
+description: Makes music with a beat editor, synthesisers and samples.
+category: audio
+repository: https://github.com/LMMS/lmms
+install:
+  - method: download
+    url: https://github.com/LMMS/lmms/releases/latest

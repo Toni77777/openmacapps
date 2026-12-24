@@ -1,0 +1,9 @@
+name: LuLu
+description: Firewall that blocks unknown outgoing connections.
+category: security
+repository: https://github.com/objective-see/LuLu
+install:
+  - method: homebrew
+    cask: lulu
+  - method: download
+    url: https://github.com/objective-see/LuLu/releases/latest

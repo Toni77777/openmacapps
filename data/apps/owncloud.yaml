@@ -1,0 +1,9 @@
+name: ownCloud Desktop
+description: Synchronises files with an ownCloud server.
+category: files
+repository: https://github.com/owncloud/client
+install:
+  - method: homebrew
+    cask: owncloud
+  - method: download
+    url: https://owncloud.com/

@@ -1,0 +1,9 @@
+name: Spotube
+description: Streams and downloads music, with metadata and playlists from plugins.
+category: audio
+repository: https://github.com/team-spotube/spotube
+install:
+  - method: homebrew
+    cask: krtirtho/apps/spotube
+  - method: download
+    url: https://github.com/team-spotube/spotube/releases/latest

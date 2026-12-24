@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: Manuskript
+description: Plans and writes novels, with outlines, characters and plots.
+category: documents
+repository: https://github.com/olivierkes/manuskript
+install:
+  - method: download
+    url: https://github.com/olivierkes/manuskript/releases/latest

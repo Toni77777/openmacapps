@@ -1,0 +1,9 @@
+name: PeaZip
+description: Opens and creates archives in formats such as ZIP, 7Z and TAR.
+category: files
+repository: https://github.com/peazip/PeaZip
+install:
+  - method: download
+    url: https://github.com/peazip/PeaZip/releases/latest
+replaces:
+  - WinZip

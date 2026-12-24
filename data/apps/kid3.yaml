@@ -1,0 +1,9 @@
+name: Kid3
+description: Edits the tags of many music files at once.
+category: audio
+repository: https://github.com/KDE/kid3
+install:
+  - method: homebrew
+    cask: kid3
+  - method: download
+    url: https://kid3.kde.org/

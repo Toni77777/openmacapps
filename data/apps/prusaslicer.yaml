@@ -1,0 +1,9 @@
+name: PrusaSlicer
+description: Prepares 3D models for 3D printing.
+category: design
+repository: https://github.com/prusa3d/PrusaSlicer
+install:
+  - method: homebrew
+    cask: prusaslicer
+  - method: download
+    url: https://github.com/prusa3d/PrusaSlicer/releases/latest

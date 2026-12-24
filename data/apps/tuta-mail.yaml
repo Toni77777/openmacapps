@@ -1,0 +1,9 @@
+name: Tuta Mail
+description: Client for the end-to-end encrypted Tuta email and calendar service.
+category: internet
+repository: https://github.com/tutao/tutanota
+install:
+  - method: homebrew
+    cask: tuta-mail
+  - method: download
+    url: https://tuta.com/

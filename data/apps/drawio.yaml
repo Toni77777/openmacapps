@@ -1,0 +1,9 @@
+name: draw.io
+description: Draws flowcharts and other diagrams offline.
+category: design
+repository: https://github.com/jgraph/drawio-desktop
+install:
+  - method: homebrew
+    cask: drawio
+  - method: download
+    url: https://github.com/jgraph/drawio-desktop/releases/latest

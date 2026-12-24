@@ -1,0 +1,9 @@
+name: GitUp
+description: Shows and edits the history of a Git repository as a live graph.
+category: developer
+repository: https://github.com/git-up/GitUp
+install:
+  - method: homebrew
+    cask: gitup-app
+  - method: download
+    url: https://github.com/git-up/GitUp/releases/latest

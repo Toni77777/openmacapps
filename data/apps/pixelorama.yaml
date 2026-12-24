@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: Pixelorama
+description: Draws and animates pixel art.
+category: design
+repository: https://github.com/Orama-Interactive/Pixelorama
+install:
+  - method: download
+    url: https://github.com/Orama-Interactive/Pixelorama/releases/latest

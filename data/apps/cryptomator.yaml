@@ -1,0 +1,9 @@
+name: Cryptomator
+description: Encrypts files before they are stored in the cloud.
+category: security
+repository: https://github.com/cryptomator/cryptomator
+install:
+  - method: homebrew
+    cask: cryptomator
+  - method: download
+    url: https://github.com/cryptomator/cryptomator/releases/latest

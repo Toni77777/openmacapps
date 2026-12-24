@@ -1,0 +1,9 @@
+name: NearDrop
+description: Receives files from Android phones through Quick Share.
+category: files
+repository: https://github.com/grishka/NearDrop
+install:
+  - method: homebrew
+    cask: grishka/grishka/neardrop
+  - method: download
+    url: https://github.com/grishka/NearDrop/releases/latest

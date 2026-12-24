@@ -8,7 +8,7 @@ An app belongs in the catalogue if:
 
 - it runs on macOS;
 - its source code is in a public GitHub repository, under a license [approved by the OSI](https://opensource.org/licenses);
-- it fits one of the current categories: notes (`notes`), tasks (`tasks`), screenshots (`screenshots`) or menu bar utilities (`menu-bar`).
+- it fits one of the [categories](#categories).
 
 An app without a ready-made build also qualifies. Use `source` as its install method.
 
@@ -57,6 +57,29 @@ Open an [Add an app](https://github.com/Toni77777/openmacapps/issues/new?templat
 | `repository` | yes | The GitHub address, without a trailing slash or `.git` |
 | `install` | yes | Every supported way to install the app, best one first |
 | `replaces` | no | Paid Mac apps that this app can replace |
+
+### Categories
+
+Pick the category that describes what people mainly use the app for.
+
+| `category` | Apps |
+|---|---|
+| `notes` | Notes and Markdown editors |
+| `tasks` | To-do lists, planning and time tracking |
+| `documents` | PDF, office documents, e-books and references |
+| `photo` | Photo editing, viewing and conversion |
+| `design` | Drawing, animation, 3D and CAD |
+| `video` | Video playback, editing, conversion and screen recording |
+| `audio` | Music, sound recording and transcription |
+| `screenshots` | Screenshots, with or without screen recording |
+| `files` | File transfer, synchronisation, downloads, archives and backup |
+| `internet` | Browsers, email, chat, news feeds and remote access |
+| `security` | Passwords, encryption, VPN and protection from malware |
+| `menu-bar` | Small tools that live in the menu bar |
+| `utilities` | Window management, input, automation and other system tools |
+| `developer` | Editors, terminals, databases, Git, APIs and containers |
+
+### Install methods
 
 `install` accepts three methods:
 

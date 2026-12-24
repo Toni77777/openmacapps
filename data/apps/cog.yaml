@@ -1,0 +1,9 @@
+name: Cog
+description: Plays music files, including FLAC and video game formats.
+category: audio
+repository: https://github.com/losnoco/Cog
+install:
+  - method: homebrew
+    cask: cog-app
+  - method: download
+    url: https://cog.losno.co/

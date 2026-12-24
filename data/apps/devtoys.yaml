@@ -1,0 +1,9 @@
+name: DevToys
+description: Set of small tools for developers, such as converters and formatters.
+category: developer
+repository: https://github.com/DevToys-app/DevToys
+install:
+  - method: homebrew
+    cask: devtoys
+  - method: download
+    url: https://github.com/DevToys-app/DevToys/releases/latest

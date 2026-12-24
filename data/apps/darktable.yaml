@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: darktable
+description: Develops raw photos and manages them in a library.
+category: photo
+repository: https://github.com/darktable-org/darktable
+install:
+  - method: download
+    url: https://github.com/darktable-org/darktable/releases/latest

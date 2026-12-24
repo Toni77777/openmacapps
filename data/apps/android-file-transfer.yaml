@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: Android File Transfer for Linux
+description: Transfers files to and from Android devices over USB. Runs on Linux and macOS.
+category: files
+repository: https://github.com/whoozle/android-file-transfer-linux
+install:
+  - method: download
+    url: https://github.com/whoozle/android-file-transfer-linux/releases/latest

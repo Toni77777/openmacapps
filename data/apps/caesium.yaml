@@ -1,0 +1,7 @@
+name: Caesium Image Compressor
+description: Compresses many images at once and shows a preview of the result.
+category: photo
+repository: https://github.com/Lymphatus/caesium-image-compressor
+install:
+  - method: download
+    url: https://github.com/Lymphatus/caesium-image-compressor/releases/latest

@@ -1,0 +1,9 @@
+name: Espanso
+description: Replaces short keywords with longer text in any app.
+category: utilities
+repository: https://github.com/espanso/espanso
+install:
+  - method: homebrew
+    cask: espanso
+  - method: download
+    url: https://github.com/espanso/espanso/releases/latest

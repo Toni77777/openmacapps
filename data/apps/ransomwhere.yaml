@@ -1,0 +1,9 @@
+name: "RansomWhere?"
+description: Stops unknown processes that quickly encrypt many files.
+category: security
+repository: https://github.com/objective-see/RansomWhere
+install:
+  - method: homebrew
+    cask: ransomwhere
+  - method: download
+    url: https://github.com/objective-see/RansomWhere/releases/latest

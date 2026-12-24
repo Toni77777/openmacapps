@@ -1,0 +1,9 @@
+name: Cyberduck
+description: Transfers files to FTP, SFTP and WebDAV servers and cloud storage.
+category: files
+repository: https://github.com/iterate-ch/cyberduck
+install:
+  - method: homebrew
+    cask: cyberduck
+  - method: download
+    url: https://cyberduck.io/

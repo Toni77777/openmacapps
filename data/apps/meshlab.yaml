@@ -1,0 +1,9 @@
+name: MeshLab
+description: Cleans, repairs and converts 3D meshes, for example from scans.
+category: design
+repository: https://github.com/cnr-isti-vclab/meshlab
+install:
+  - method: homebrew
+    cask: meshlab
+  - method: download
+    url: https://github.com/cnr-isti-vclab/meshlab/releases/latest

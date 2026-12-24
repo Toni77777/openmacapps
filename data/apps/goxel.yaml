@@ -1,0 +1,9 @@
+name: Goxel
+description: Creates 3D models from small cubes called voxels.
+category: design
+repository: https://github.com/guillaumechereau/goxel
+install:
+  - method: homebrew
+    cask: goxel
+  - method: download
+    url: https://github.com/guillaumechereau/goxel/releases/latest

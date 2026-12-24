@@ -1,0 +1,9 @@
+name: Readest
+description: Reads e-books and synchronises progress, notes and highlights.
+category: documents
+repository: https://github.com/readest/readest
+install:
+  - method: homebrew
+    cask: readest
+  - method: download
+    url: https://github.com/readest/readest/releases/latest

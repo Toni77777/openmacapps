@@ -1,0 +1,9 @@
+name: Sloth
+description: Shows which files and network connections each process has open.
+category: utilities
+repository: https://github.com/sveinbjornt/Sloth
+install:
+  - method: homebrew
+    cask: sloth
+  - method: download
+    url: https://sveinbjorn.org/sloth

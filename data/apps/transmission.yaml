@@ -1,0 +1,9 @@
+name: Transmission
+description: Downloads and shares files over BitTorrent.
+category: files
+repository: https://github.com/transmission/transmission
+install:
+  - method: homebrew
+    cask: transmission
+  - method: download
+    url: https://github.com/transmission/transmission/releases/latest

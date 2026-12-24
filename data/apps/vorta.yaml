@@ -1,0 +1,9 @@
+name: Vorta
+description: Makes encrypted backups with BorgBackup.
+category: files
+repository: https://github.com/borgbase/vorta
+install:
+  - method: homebrew
+    cask: vorta
+  - method: download
+    url: https://github.com/borgbase/vorta/releases/latest

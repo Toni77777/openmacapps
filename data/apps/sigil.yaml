@@ -1,0 +1,9 @@
+name: Sigil
+description: Edits e-books in the EPUB format.
+category: documents
+repository: https://github.com/Sigil-Ebook/Sigil
+install:
+  - method: homebrew
+    cask: sigil
+  - method: download
+    url: https://github.com/Sigil-Ebook/Sigil/releases/latest

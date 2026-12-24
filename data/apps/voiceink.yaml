@@ -1,0 +1,9 @@
+name: VoiceInk
+description: Turns speech into text in any app.
+category: audio
+repository: https://github.com/Beingpax/VoiceInk
+install:
+  - method: homebrew
+    cask: voiceink
+  - method: download
+    url: https://github.com/Beingpax/VoiceInk/releases/latest

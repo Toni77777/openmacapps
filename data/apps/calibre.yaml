@@ -1,0 +1,9 @@
+name: calibre
+description: Manages, converts and reads e-books and copies them to e-readers.
+category: documents
+repository: https://github.com/kovidgoyal/calibre
+install:
+  - method: homebrew
+    cask: calibre
+  - method: download
+    url: https://calibre-ebook.com/

@@ -1,0 +1,9 @@
+name: Blockbench
+description: Models, textures and animates low-poly 3D objects.
+category: design
+repository: https://github.com/JannisX11/blockbench
+install:
+  - method: homebrew
+    cask: blockbench
+  - method: download
+    url: https://github.com/JannisX11/blockbench/releases/latest

@@ -1,0 +1,9 @@
+name: Rancher Desktop
+description: Runs containers and a local Kubernetes cluster.
+category: developer
+repository: https://github.com/rancher-sandbox/rancher-desktop
+install:
+  - method: homebrew
+    cask: rancher
+  - method: download
+    url: https://github.com/rancher-sandbox/rancher-desktop/releases/latest

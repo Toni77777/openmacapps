@@ -1,0 +1,9 @@
+name: UnnaturalScrollWheels
+description: Reverses the scroll direction of the mouse and leaves the trackpad alone.
+category: utilities
+repository: https://github.com/ther0n/UnnaturalScrollWheels
+install:
+  - method: homebrew
+    cask: unnaturalscrollwheels
+  - method: download
+    url: https://github.com/ther0n/UnnaturalScrollWheels/releases/latest

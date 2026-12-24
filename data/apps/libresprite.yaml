@@ -1,0 +1,7 @@
+name: LibreSprite
+description: Draws and animates pixel art sprites.
+category: design
+repository: https://github.com/LibreSprite/LibreSprite
+install:
+  - method: download
+    url: https://github.com/LibreSprite/LibreSprite/releases/latest

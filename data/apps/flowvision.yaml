@@ -1,0 +1,9 @@
+name: FlowVision
+description: Browses folders of images and videos as a waterfall of thumbnails.
+category: photo
+repository: https://github.com/netdcy/FlowVision
+install:
+  - method: homebrew
+    cask: flowvision
+  - method: download
+    url: https://github.com/netdcy/FlowVision/releases/latest

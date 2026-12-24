@@ -1,0 +1,9 @@
+name: Insomnia
+description: Designs and tests REST, GraphQL and gRPC APIs.
+category: developer
+repository: https://github.com/Kong/insomnia
+install:
+  - method: homebrew
+    cask: insomnia
+  - method: download
+    url: https://github.com/Kong/insomnia/releases/latest

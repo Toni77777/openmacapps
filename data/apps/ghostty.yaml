@@ -1,0 +1,9 @@
+name: Ghostty
+description: Terminal with a native interface and GPU rendering.
+category: developer
+repository: https://github.com/ghostty-org/ghostty
+install:
+  - method: homebrew
+    cask: ghostty
+  - method: download
+    url: https://ghostty.org/

@@ -1,0 +1,9 @@
+name: Bruno
+description: Tests APIs and keeps the requests as plain text files.
+category: developer
+repository: https://github.com/usebruno/bruno
+install:
+  - method: homebrew
+    cask: bruno
+  - method: download
+    url: https://github.com/usebruno/bruno/releases/latest

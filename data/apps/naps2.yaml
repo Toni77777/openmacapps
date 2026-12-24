@@ -1,0 +1,9 @@
+name: NAPS2
+description: Scans paper documents to PDF and image files, with text recognition.
+category: documents
+repository: https://github.com/cyanfish/naps2
+install:
+  - method: homebrew
+    cask: naps2
+  - method: download
+    url: https://github.com/cyanfish/naps2/releases/latest

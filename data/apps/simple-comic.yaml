@@ -1,0 +1,9 @@
+name: Simple Comic
+description: Views comic archives and folders of images.
+category: documents
+repository: https://github.com/MaddTheSane/Simple-Comic
+install:
+  - method: homebrew
+    cask: simple-comic
+  - method: download
+    url: https://github.com/MaddTheSane/Simple-Comic/releases/latest

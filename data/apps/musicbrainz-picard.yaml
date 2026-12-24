@@ -1,0 +1,9 @@
+name: MusicBrainz Picard
+description: Tags and renames music files with data from the MusicBrainz database.
+category: audio
+repository: https://github.com/metabrainz/picard
+install:
+  - method: homebrew
+    cask: musicbrainz-picard
+  - method: download
+    url: https://picard.musicbrainz.org/

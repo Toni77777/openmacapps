@@ -1,0 +1,9 @@
+name: ImageOptim
+description: Makes image files smaller and removes their metadata.
+category: photo
+repository: https://github.com/ImageOptim/ImageOptim
+install:
+  - method: homebrew
+    cask: imageoptim
+  - method: download
+    url: https://imageoptim.com/mac

@@ -1,0 +1,9 @@
+name: Raspberry Pi Imager
+description: Writes Raspberry Pi systems to SD cards and USB drives.
+category: utilities
+repository: https://github.com/raspberrypi/rpi-imager
+install:
+  - method: homebrew
+    cask: raspberry-pi-imager
+  - method: download
+    url: https://github.com/raspberrypi/rpi-imager/releases/latest

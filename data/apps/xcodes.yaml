@@ -1,0 +1,9 @@
+name: Xcodes
+description: Installs several versions of Xcode and switches between them.
+category: developer
+repository: https://github.com/XcodesOrg/XcodesApp
+install:
+  - method: homebrew
+    cask: xcodes-app
+  - method: download
+    url: https://github.com/XcodesOrg/XcodesApp/releases/latest

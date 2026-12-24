@@ -1,0 +1,9 @@
+name: Open Video Downloader
+description: Downloads videos and audio from many websites with yt-dlp.
+category: video
+repository: https://github.com/jely2002/youtube-dl-gui
+install:
+  - method: homebrew
+    cask: open-video-downloader
+  - method: download
+    url: https://github.com/jely2002/youtube-dl-gui/releases/latest

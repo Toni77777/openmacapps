@@ -1,0 +1,9 @@
+name: Boring Notch
+description: Turns the MacBook notch into music controls and a shelf for files.
+category: utilities
+repository: https://github.com/TheBoredTeam/boring.notch
+install:
+  - method: homebrew
+    cask: theboredteam/boring-notch/boring-notch
+  - method: download
+    url: https://github.com/TheBoredTeam/boring.notch/releases/latest

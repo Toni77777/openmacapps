@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: Alacritty
+description: Terminal with GPU rendering, configured through a text file.
+category: developer
+repository: https://github.com/alacritty/alacritty
+install:
+  - method: download
+    url: https://github.com/alacritty/alacritty/releases/latest

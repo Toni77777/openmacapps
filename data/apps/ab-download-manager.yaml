@@ -1,0 +1,9 @@
+name: AB Download Manager
+description: Manages downloads in queues and on a schedule.
+category: files
+repository: https://github.com/amir1376/ab-download-manager
+install:
+  - method: homebrew
+    cask: amir1376/tap/ab-download-manager
+  - method: download
+    url: https://github.com/amir1376/ab-download-manager/releases/latest

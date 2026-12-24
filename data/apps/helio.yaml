@@ -1,0 +1,9 @@
+name: Helio
+description: Composes music in a sequencer with a piano roll and version history.
+category: audio
+repository: https://github.com/helio-fm/helio-sequencer
+install:
+  - method: homebrew
+    cask: helio
+  - method: download
+    url: https://helio.fm/

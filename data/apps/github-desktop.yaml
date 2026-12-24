@@ -1,0 +1,9 @@
+name: GitHub Desktop
+description: Commits, branches and synchronises Git repositories without the command line.
+category: developer
+repository: https://github.com/desktop/desktop
+install:
+  - method: homebrew
+    cask: github
+  - method: download
+    url: https://desktop.github.com/

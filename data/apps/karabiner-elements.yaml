@@ -1,0 +1,9 @@
+name: Karabiner-Elements
+description: Remaps keys and creates complex keyboard shortcuts.
+category: utilities
+repository: https://github.com/pqrs-org/Karabiner-Elements
+install:
+  - method: homebrew
+    cask: karabiner-elements
+  - method: download
+    url: https://github.com/pqrs-org/Karabiner-Elements/releases/latest

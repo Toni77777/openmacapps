@@ -1,0 +1,9 @@
+name: Sonic Pi
+description: Makes music with code, live or in lessons.
+category: audio
+repository: https://github.com/sonic-pi-net/sonic-pi
+install:
+  - method: homebrew
+    cask: sonic-pi
+  - method: download
+    url: https://sonic-pi.net/

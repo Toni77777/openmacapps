@@ -1,0 +1,9 @@
+name: RustDesk
+description: Controls other computers remotely, also through a self-hosted server.
+category: internet
+repository: https://github.com/rustdesk/rustdesk
+install:
+  - method: homebrew
+    cask: rustdesk
+  - method: download
+    url: https://github.com/rustdesk/rustdesk/releases/latest

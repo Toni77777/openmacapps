@@ -1,0 +1,9 @@
+name: Syntax Highlight
+description: Shows source code with highlighted syntax in Quick Look.
+category: utilities
+repository: https://github.com/sbarex/SourceCodeSyntaxHighlight
+install:
+  - method: homebrew
+    cask: syntax-highlight
+  - method: download
+    url: https://github.com/sbarex/SourceCodeSyntaxHighlight/releases/latest

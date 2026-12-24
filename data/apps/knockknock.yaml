@@ -1,0 +1,9 @@
+name: KnockKnock
+description: Lists software that starts automatically, to help find malware.
+category: security
+repository: https://github.com/objective-see/KnockKnock
+install:
+  - method: homebrew
+    cask: knockknock
+  - method: download
+    url: https://github.com/objective-see/KnockKnock/releases/latest

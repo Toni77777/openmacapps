@@ -1,0 +1,9 @@
+name: OpenMTP
+description: Transfers files between a Mac and an Android device over USB.
+category: files
+repository: https://github.com/ganeshrvel/openmtp
+install:
+  - method: homebrew
+    cask: openmtp
+  - method: download
+    url: https://github.com/ganeshrvel/openmtp/releases/latest

@@ -1,0 +1,9 @@
+name: Mattermost
+description: Desktop client for Mattermost team chat servers.
+category: internet
+repository: https://github.com/mattermost/desktop
+install:
+  - method: homebrew
+    cask: mattermost
+  - method: download
+    url: https://mattermost.com/

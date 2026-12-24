@@ -1,0 +1,9 @@
+name: Wireshark
+description: Captures and analyses network traffic.
+category: developer
+repository: https://github.com/wireshark/wireshark
+install:
+  - method: homebrew
+    cask: wireshark-app
+  - method: download
+    url: https://www.wireshark.org/

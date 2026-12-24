@@ -1,0 +1,9 @@
+name: RawTherapee
+description: Develops raw photos with detailed control over colour, noise and sharpness.
+category: photo
+repository: https://github.com/RawTherapee/RawTherapee
+install:
+  - method: homebrew
+    cask: rawtherapee
+  - method: download
+    url: https://rawtherapee.com/

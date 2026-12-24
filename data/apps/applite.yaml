@@ -1,0 +1,9 @@
+name: Applite
+description: Installs, updates and removes Homebrew apps in a graphical interface.
+category: utilities
+repository: https://github.com/milanvarady/Applite
+install:
+  - method: homebrew
+    cask: applite
+  - method: download
+    url: https://github.com/milanvarady/Applite/releases/latest
