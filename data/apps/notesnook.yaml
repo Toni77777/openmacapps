@@ -8,7 +8,7 @@ install:
     cask: notesnook
   - method: download
     url: https://notesnook.com/downloads
-replaces:
+alternative_to:
   - Evernote
 bundle:
   checked_at: "2026-12-24T22:13:14Z"

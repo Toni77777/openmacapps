@@ -12,7 +12,7 @@ An app belongs in the catalogue if:
 
 An app without a ready-made build also qualifies. Use `source` as its install method.
 
-Closed source apps, and apps whose license restricts who can use them or for what, are not listed. Paid apps only appear in `replaces`, as what an open app can replace.
+Closed source apps, and apps whose license restricts who can use them or for what, are not listed. Closed source products are only named in `alternative_to`.
 
 ## Suggest an app without writing a file
 
@@ -35,8 +35,8 @@ Open an [Add an app](https://github.com/Toni77777/openmacapps/issues/new?templat
        cask: my-notes
      - method: download
        url: https://github.com/example/my-notes/releases/latest
-   replaces:
-     - Example Paid Notes
+   alternative_to:
+     - Example Notes Pro
    ```
 
 4. Check the file:
@@ -59,7 +59,15 @@ Open an [Add an app](https://github.com/Toni77777/openmacapps/issues/new?templat
 | `repository` | yes | The GitHub address, without a trailing slash or `.git` |
 | `install` | yes | Every supported way to install the app, best one first |
 | `menu_bar` | no | `true` if people mainly use the app from its menu bar icon. Leave it out otherwise |
-| `replaces` | no | Paid Mac apps that this app can replace |
+| `alternative_to` | no | Closed source products that do a similar job. See [the rules](#naming-other-products) |
+
+### Naming other products
+
+`alternative_to` names products of other companies, so keep it factual:
+
+- Name a product only if its main purpose is also the main purpose of the app. A shared feature is not enough.
+- Write the name as its owner writes it. Don't add logos, icons or slogans.
+- Don't say what the product costs, and don't say that an app is better than it, replaces it or copies it.
 
 ### Categories
 

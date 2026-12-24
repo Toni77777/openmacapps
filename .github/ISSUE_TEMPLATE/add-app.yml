@@ -62,10 +62,10 @@ body:
     validations:
       required: true
   - type: input
-    id: replaces
+    id: alternative_to
     attributes:
-      label: Which paid Mac apps can it replace?
-      description: Optional. Separate several apps with commas.
+      label: Which closed source products is it an alternative to?
+      description: Optional. Only products with the same main purpose. Separate several with commas.
   - type: checkboxes
     id: checks
     attributes:

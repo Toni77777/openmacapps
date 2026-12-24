@@ -18,7 +18,7 @@ function entry(id: string, values: Partial<Entry> = {}): Entry {
     id,
     name: id,
     description: "",
-    replaces: [],
+    alternativeTo: [],
     stars: 0,
     sizeBytes: null,
     framework: null,
@@ -33,7 +33,7 @@ function entry(id: string, values: Partial<Entry> = {}): Entry {
 }
 
 const entries = [
-  entry("Alpha", { description: "Takes notes", replaces: ["Paid Notes"] }),
+  entry("Alpha", { description: "Takes notes", alternativeTo: ["Notes Pro"] }),
   entry("Beta", { runtime: "electron", license: "unknown" }),
   entry("Gamma", { category: "tasks", license: "GPL-3.0", status: "slow", runtime: "unchecked" }),
 ];
@@ -68,9 +68,9 @@ test("tells apart facts that are missing, unknown and not applicable", () => {
   assert.equal(toEntry({ ...app, github }).license, "unknown");
 });
 
-test("search needs every word and covers replaced apps and categories", () => {
+test("search needs every word and covers alternatives and categories", () => {
   assert.deepEqual(ids({ query: "" }), ["Alpha", "Beta", "Gamma"]);
-  assert.deepEqual(ids({ query: " paid NOTES " }), ["Alpha"]);
+  assert.deepEqual(ids({ query: " pro NOTES " }), ["Alpha"]);
   assert.deepEqual(ids({ query: "task" }), ["Gamma"]);
   assert.deepEqual(ids({ query: "alpha beta" }), []);
 });

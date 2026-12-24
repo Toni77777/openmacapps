@@ -8,7 +8,7 @@ install:
     cask: appflowy
   - method: download
     url: https://github.com/AppFlowy-IO/AppFlowy/releases/latest
-replaces:
+alternative_to:
   - Notion
 bundle:
   checked_at: "2026-12-24T22:12:00Z"

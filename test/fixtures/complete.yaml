@@ -11,8 +11,8 @@ install:
   - method: download
     url: https://example.com/download
   - method: source
-replaces:
-  - Example Paid App
+alternative_to:
+  - Example Product
 github:
   checked_at: "2026-01-31T12:00:00Z"
   license: MIT

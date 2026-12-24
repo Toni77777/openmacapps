@@ -62,8 +62,8 @@
       "uniqueItems": true,
       "items": { "$ref": "#/$defs/installMethod" }
     },
-    "replaces": {
-      "description": "Paid Mac apps that this app can replace.",
+    "alternative_to": {
+      "description": "Closed source products that do a similar job, named only to identify them.",
       "type": "array",
       "minItems": 1,
       "uniqueItems": true,

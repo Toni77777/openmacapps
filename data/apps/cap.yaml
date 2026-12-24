@@ -8,5 +8,5 @@ install:
     cask: cap
   - method: download
     url: https://cap.so/download
-replaces:
+alternative_to:
   - Loom

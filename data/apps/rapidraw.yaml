@@ -6,5 +6,5 @@ repository: https://github.com/CyberTimon/RapidRAW
 install:
   - method: download
     url: https://github.com/CyberTimon/RapidRAW/releases/latest
-replaces:
+alternative_to:
   - Adobe Lightroom

@@ -9,7 +9,7 @@ install:
     cask: crisp
   - method: download
     url: https://github.com/didriksg/Crisp/releases/latest
-replaces:
+alternative_to:
   - BetterDisplay
   - Lunar
 bundle:

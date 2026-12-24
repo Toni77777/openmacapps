@@ -39,6 +39,10 @@
   font-size: 0.875rem;
 }
 
+.footer p {
+  max-width: 46rem;
+}
+
 @media (min-width: 60rem) {
   .shell {
     grid-template-columns: 19.5rem minmax(0, 1fr);

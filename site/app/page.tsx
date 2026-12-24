@@ -47,12 +47,13 @@ export default function HomePage() {
       </div>
 
       <section className={styles.section}>
-        <h2>Instead of a paid app</h2>
+        <h2>Open source alternatives</h2>
+        <p>These apps do a similar job. Their features can differ.</p>
         <ul className={styles.alternatives}>
           {findAlternatives(entries)
             .slice(0, LISTED_ALTERNATIVES)
             .map((alternative) => (
-              <AlternativeCard key={alternative.paid} alternative={alternative} />
+              <AlternativeCard key={alternative.product} alternative={alternative} />
             ))}
         </ul>
       </section>
@@ -78,15 +79,15 @@ function Icons({ entries }: { entries: Entry[] }) {
   );
 }
 
-function AlternativeCard({ alternative: { paid, first, others } }: { alternative: Alternative }) {
+function AlternativeCard({ alternative: { product, first, others } }: { alternative: Alternative }) {
   const href =
-    others.length === 0 ? `/apps/${first.id}/` : `/apps/?${new URLSearchParams({ q: paid })}`;
+    others.length === 0 ? `/apps/${first.id}/` : `/apps/?${new URLSearchParams({ q: product })}`;
 
   return (
     <li>
       <Link href={href} className={styles.alternative}>
         <h3>
-          <span>Instead of</span> {paid}
+          <span>Alternative to</span> {product}
         </h3>
         <p>
           <AppIcon id={first.id} category={first.category} />

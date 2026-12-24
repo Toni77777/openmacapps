@@ -43,7 +43,7 @@ export interface App {
   menu_bar?: true;
   repository: string;
   install: InstallMethod[];
-  replaces?: string[];
+  alternative_to?: string[];
   /** Missing: not fetched yet. */
   github?: GitHubFacts;
   /** Missing: not analysed yet. null: the project publishes no ready-made build. */

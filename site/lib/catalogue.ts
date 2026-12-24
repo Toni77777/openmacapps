@@ -6,7 +6,8 @@ export interface Entry {
   id: string;
   name: string;
   description: string;
-  replaces: string[];
+  /** Closed source products that do a similar job. */
+  alternativeTo: string[];
   /** null: not checked yet. */
   stars: number | null;
   /** null: not checked yet, or there is no build. */
@@ -63,7 +64,7 @@ export function toEntry(app: App): Entry {
     id: app.id,
     name: app.name,
     description: app.description,
-    replaces: app.replaces ?? [],
+    alternativeTo: app.alternative_to ?? [],
     stars: github?.stars ?? null,
     sizeBytes: bundle?.size_bytes ?? null,
     framework: bundle?.framework ?? null,
@@ -118,7 +119,7 @@ function matchesQuery(entry: Entry, query: string): boolean {
     entry.description,
     entry.framework ?? "",
     valueLabel("category", entry.category),
-    ...entry.replaces,
+    ...entry.alternativeTo,
   ]
     .join("\n")
     .toLowerCase();

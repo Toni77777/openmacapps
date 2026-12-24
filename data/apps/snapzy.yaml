@@ -9,7 +9,7 @@ install:
     cask: snapzy
   - method: download
     url: https://github.com/duongductrong/Snapzy/releases/latest
-replaces:
+alternative_to:
   - CleanShot X
 bundle:
   checked_at: "2026-12-24T22:13:48Z"
