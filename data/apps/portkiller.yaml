@@ -1,0 +1,9 @@
+name: PortKiller
+description: Lists the network ports in use and stops the processes behind them.
+category: menu-bar
+repository: https://github.com/productdevbook/port-killer
+install:
+  - method: homebrew
+    cask: portkiller
+  - method: download
+    url: https://github.com/productdevbook/port-killer/releases/latest

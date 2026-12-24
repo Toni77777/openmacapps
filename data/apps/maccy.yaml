@@ -1,0 +1,9 @@
+name: Maccy
+description: Keeps a searchable history of the clipboard.
+category: menu-bar
+repository: https://github.com/p0deje/Maccy
+install:
+  - method: homebrew
+    cask: maccy
+  - method: download
+    url: https://github.com/p0deje/Maccy/releases/latest

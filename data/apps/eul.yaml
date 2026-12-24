@@ -1,0 +1,9 @@
+name: eul
+description: Shows CPU, memory, network, fan and battery status in the menu bar.
+category: menu-bar
+repository: https://github.com/gao-sun/eul
+install:
+  - method: homebrew
+    cask: eul
+  - method: download
+    url: https://github.com/gao-sun/eul/releases/latest

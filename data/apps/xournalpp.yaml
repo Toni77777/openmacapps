@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: Xournal++
+description: Takes handwritten notes with a pen or mouse and annotates PDF files.
+category: notes
+repository: https://github.com/xournalpp/xournalpp
+install:
+  - method: download
+    url: https://github.com/xournalpp/xournalpp/releases/latest

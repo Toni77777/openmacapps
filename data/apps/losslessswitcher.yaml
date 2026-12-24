@@ -1,0 +1,9 @@
+name: LosslessSwitcher
+description: Matches the sample rate of the audio device to the song playing in Apple Music.
+category: menu-bar
+repository: https://github.com/vincentneo/LosslessSwitcher
+install:
+  - method: homebrew
+    cask: losslessswitcher
+  - method: download
+    url: https://github.com/vincentneo/LosslessSwitcher/releases/latest

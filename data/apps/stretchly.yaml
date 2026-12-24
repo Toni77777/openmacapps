@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: Stretchly
+description: Reminds you to take short and long breaks from the computer.
+category: tasks
+repository: https://github.com/hovancik/stretchly
+install:
+  - method: download
+    url: https://github.com/hovancik/stretchly/releases/latest

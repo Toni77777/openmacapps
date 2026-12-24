@@ -1,0 +1,11 @@
+name: Snapzy
+description: Takes and annotates screenshots and records the screen from the menu bar.
+category: screenshots
+repository: https://github.com/duongductrong/Snapzy
+install:
+  - method: homebrew
+    cask: snapzy
+  - method: download
+    url: https://github.com/duongductrong/Snapzy/releases/latest
+replaces:
+  - CleanShot X

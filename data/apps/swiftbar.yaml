@@ -1,0 +1,9 @@
+name: SwiftBar
+description: Adds custom menu bar items that are written as scripts.
+category: menu-bar
+repository: https://github.com/swiftbar/SwiftBar
+install:
+  - method: homebrew
+    cask: swiftbar
+  - method: download
+    url: https://github.com/swiftbar/SwiftBar/releases/latest

@@ -1,0 +1,9 @@
+name: OverSight
+description: Alerts you when an app turns on the microphone or webcam.
+category: menu-bar
+repository: https://github.com/objective-see/OverSight
+install:
+  - method: homebrew
+    cask: oversight
+  - method: download
+    url: https://github.com/objective-see/OverSight/releases/latest

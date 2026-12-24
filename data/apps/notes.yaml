@@ -1,0 +1,9 @@
+name: Notes
+description: Takes notes in Markdown and sorts them into folders and tags.
+category: notes
+repository: https://github.com/nuttyartist/notes
+install:
+  - method: homebrew
+    cask: notes-better
+  - method: download
+    url: https://github.com/nuttyartist/notes/releases/latest

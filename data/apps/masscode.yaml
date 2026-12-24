@@ -1,0 +1,9 @@
+name: massCode
+description: Stores code snippets and notes for developers as Markdown files.
+category: notes
+repository: https://github.com/massCodeIO/massCode
+install:
+  - method: homebrew
+    cask: masscode
+  - method: download
+    url: https://github.com/massCodeIO/massCode/releases/latest

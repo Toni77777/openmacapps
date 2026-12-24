@@ -1,0 +1,9 @@
+name: FSNotes
+description: Keeps notes as Markdown or plain text files, with folders, tags and quick search.
+category: notes
+repository: https://github.com/glushchenko/fsnotes
+install:
+  - method: homebrew
+    cask: fsnotes
+  - method: download
+    url: https://github.com/glushchenko/fsnotes/releases/latest

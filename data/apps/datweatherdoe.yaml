@@ -1,0 +1,9 @@
+name: DatWeatherDoe
+description: Shows the current weather in the menu bar.
+category: menu-bar
+repository: https://github.com/inderdhir/DatWeatherDoe
+install:
+  - method: homebrew
+    cask: datweatherdoe
+  - method: download
+    url: https://github.com/inderdhir/DatWeatherDoe/releases/latest

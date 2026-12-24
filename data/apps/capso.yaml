@@ -1,0 +1,11 @@
+name: Capso
+description: Takes screenshots, annotates them, recognises text and records the screen.
+category: screenshots
+repository: https://github.com/lzhgus/Capso
+install:
+  - method: homebrew
+    cask: capso
+  - method: download
+    url: https://github.com/lzhgus/Capso/releases/latest
+replaces:
+  - CleanShot X

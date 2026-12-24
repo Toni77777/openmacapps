@@ -1,0 +1,9 @@
+name: LunarBar
+description: Shows a calendar with Chinese lunar dates, public holidays and events.
+category: menu-bar
+repository: https://github.com/LunarBar-app/LunarBar
+install:
+  - method: homebrew
+    cask: lunarbar
+  - method: download
+    url: https://github.com/LunarBar-app/LunarBar/releases/latest

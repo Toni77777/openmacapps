@@ -1,0 +1,9 @@
+name: TRex
+description: Copies text from any part of the screen to the clipboard.
+category: screenshots
+repository: https://github.com/amebalabs/TRex
+install:
+  - method: homebrew
+    cask: trex
+  - method: download
+    url: https://github.com/amebalabs/TRex/releases/latest

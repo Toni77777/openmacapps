@@ -1,0 +1,9 @@
+name: xbar
+description: Shows the output of any script or program in the menu bar.
+category: menu-bar
+repository: https://github.com/matryer/xbar
+install:
+  - method: homebrew
+    cask: xbar
+  - method: download
+    url: https://github.com/matryer/xbar/releases/latest

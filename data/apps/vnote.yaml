@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: VNote
+description: Manages notebooks of Markdown files and edits them.
+category: notes
+repository: https://github.com/vnotex/vnote
+install:
+  - method: download
+    url: https://github.com/vnotex/vnote/releases/latest

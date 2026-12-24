@@ -1,0 +1,9 @@
+name: MeetingBar
+description: Shows the next calendar meeting in the menu bar and joins it with one click.
+category: menu-bar
+repository: https://github.com/leits/MeetingBar
+install:
+  - method: homebrew
+    cask: meetingbar
+  - method: download
+    url: https://github.com/leits/MeetingBar/releases/latest

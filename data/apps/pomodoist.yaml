@@ -1,0 +1,7 @@
+name: Pomodoist
+description: Combines a task list with a Pomodoro timer.
+category: tasks
+repository: https://github.com/Kabanya/Pomodoist
+install:
+  - method: download
+    url: https://apps.apple.com/app/pomodoist/id6794391064

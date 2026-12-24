@@ -1,0 +1,12 @@
+name: Crisp
+description: Controls the scaling, brightness and presets of external displays.
+category: menu-bar
+repository: https://github.com/didriksg/Crisp
+install:
+  - method: homebrew
+    cask: crisp
+  - method: download
+    url: https://github.com/didriksg/Crisp/releases/latest
+replaces:
+  - BetterDisplay
+  - Lunar

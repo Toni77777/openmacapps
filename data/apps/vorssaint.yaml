@@ -1,0 +1,9 @@
+name: Vorssaint
+description: Set of utilities that includes app volume, a system monitor and clipboard history.
+category: menu-bar
+repository: https://github.com/vorssaint/vorssaint-utils
+install:
+  - method: homebrew
+    cask: vorssaint
+  - method: download
+    url: https://github.com/vorssaint/vorssaint-utils/releases/latest

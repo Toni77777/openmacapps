@@ -1,0 +1,9 @@
+name: Itsycal
+description: Shows a small calendar with events in the menu bar.
+category: menu-bar
+repository: https://github.com/sfsam/Itsycal
+install:
+  - method: homebrew
+    cask: itsycal
+  - method: download
+    url: https://www.mowglii.com/itsycal/

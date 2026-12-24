@@ -1,0 +1,9 @@
+name: Standard Notes
+description: Stores notes and files with end-to-end encryption and synchronises them between devices.
+category: notes
+repository: https://github.com/standardnotes/app
+install:
+  - method: homebrew
+    cask: standard-notes
+  - method: download
+    url: https://standardnotes.com/download

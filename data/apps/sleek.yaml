@@ -1,0 +1,9 @@
+name: sleek
+description: Manages to-do lists stored in the todo.txt format.
+category: tasks
+repository: https://github.com/ransome1/sleek
+install:
+  - method: homebrew
+    cask: sleek-app
+  - method: download
+    url: https://github.com/ransome1/sleek/releases/latest

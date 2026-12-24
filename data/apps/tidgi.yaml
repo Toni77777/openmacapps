@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: TidGi
+description: Runs TiddlyWiki notebooks as a desktop app and backs them up with Git.
+category: notes
+repository: https://github.com/tiddly-gittly/TidGi-Desktop
+install:
+  - method: download
+    url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/latest

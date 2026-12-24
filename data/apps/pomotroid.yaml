@@ -1,0 +1,8 @@
+# The Homebrew cask is disabled, so it is not listed as an install method.
+name: Pomotroid
+description: Pomodoro timer with themes and adjustable rounds.
+category: tasks
+repository: https://github.com/Splode/pomotroid
+install:
+  - method: download
+    url: https://github.com/Splode/pomotroid/releases/latest

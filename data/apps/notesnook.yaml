@@ -1,0 +1,11 @@
+name: Notesnook
+description: Takes notes that are end-to-end encrypted and synchronised between devices.
+category: notes
+repository: https://github.com/streetwriters/notesnook
+install:
+  - method: homebrew
+    cask: notesnook
+  - method: download
+    url: https://notesnook.com/downloads
+replaces:
+  - Evernote

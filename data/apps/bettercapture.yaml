@@ -1,0 +1,9 @@
+name: BetterCapture
+description: Records the screen from the menu bar.
+category: screenshots
+repository: https://github.com/jsattler/BetterCapture
+install:
+  - method: homebrew
+    cask: bettercapture
+  - method: download
+    url: https://github.com/jsattler/BetterCapture/releases/latest

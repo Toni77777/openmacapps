@@ -1,0 +1,7 @@
+name: MarkFlowy
+description: Edits Markdown files in local folders, as formatted text or as source.
+category: notes
+repository: https://github.com/drl990114/MarkFlowy
+install:
+  - method: download
+    url: https://github.com/drl990114/MarkFlowy/releases/latest

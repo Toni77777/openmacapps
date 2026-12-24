@@ -1,0 +1,9 @@
+name: Clipy
+description: Keeps clipboard history and text snippets in a menu.
+category: menu-bar
+repository: https://github.com/Clipy/Clipy
+install:
+  - method: homebrew
+    cask: clipy
+  - method: download
+    url: https://github.com/Clipy/Clipy/releases/latest

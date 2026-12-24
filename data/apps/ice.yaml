@@ -1,0 +1,9 @@
+name: Ice
+description: Hides, shows and arranges menu bar items.
+category: menu-bar
+repository: https://github.com/jordanbaird/Ice
+install:
+  - method: homebrew
+    cask: jordanbaird-ice
+  - method: download
+    url: https://github.com/jordanbaird/Ice/releases/latest
