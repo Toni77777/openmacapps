@@ -1,0 +1,92 @@
+:root {
+  color-scheme: light dark;
+
+  --page: light-dark(#eceff0, #111514);
+  --surface: light-dark(#ffffff, #1a1f1d);
+  --ink: light-dark(#121715, #edf1ef);
+  --muted: light-dark(#53605b, #9daba5);
+  --line: light-dark(#d3d9d7, #303835);
+  --accent: light-dark(#0b6b3f, #6bd49b);
+  --on-accent: light-dark(#ffffff, #0d1f16);
+  --slow: light-dark(#a86400, #f0b14d);
+  --abandoned: light-dark(#b3261e, #ff8a80);
+
+  --content-width: 72rem;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-archivo), system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+dl,
+dd,
+fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
