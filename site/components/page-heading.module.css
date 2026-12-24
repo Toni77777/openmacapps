@@ -1,0 +1,17 @@
+.heading {
+  padding-block: clamp(0rem, 1.5vw, 1rem) 1.5rem;
+}
+
+.heading h1 {
+  font-size: clamp(2.25rem, 1.6rem + 2.6vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.02;
+}
+
+.heading p {
+  max-width: 38em;
+  margin-top: 0.75rem;
+  font-size: 1.125rem;
+  color: var(--muted);
+}

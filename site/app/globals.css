@@ -1,18 +1,19 @@
 :root {
   color-scheme: light dark;
 
-  --page: light-dark(#eceff0, #111514);
-  --surface: light-dark(#ffffff, #1a1f1d);
-  --ink: light-dark(#121715, #edf1ef);
-  --muted: light-dark(#53605b, #9daba5);
-  --line: light-dark(#d3d9d7, #303835);
-  --accent: light-dark(#0b6b3f, #6bd49b);
-  --on-accent: light-dark(#ffffff, #0d1f16);
+  --page: light-dark(#ffffff, #12132a);
+  --tint: light-dark(#eceefb, #1d1f3f);
+  --hover: light-dark(#f3f4fd, #20224a);
+  --ink: light-dark(#1b1c38, #f0f1fb);
+  --muted: light-dark(#4b4f70, #b1b5d6);
+  --line: light-dark(#d6d9ef, #363a66);
+  --accent: light-dark(#3b34b8, #aeb0ff);
+  --on-accent: light-dark(#ffffff, #14153a);
   --slow: light-dark(#a86400, #f0b14d);
   --abandoned: light-dark(#b3261e, #ff8a80);
 
-  --content-width: 72rem;
-  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --content-width: 80rem;
+  --gutter: clamp(1rem, 3vw, 2.75rem);
 }
 
 *,
@@ -28,11 +29,9 @@ html {
 body {
   margin: 0;
   min-height: 100dvh;
-  display: flex;
-  flex-direction: column;
   background: var(--page);
   color: var(--ink);
-  font-family: var(--font-archivo), system-ui, sans-serif;
+  font-family: var(--font-onest), system-ui, sans-serif;
   font-size: 1rem;
   line-height: 1.5;
 }

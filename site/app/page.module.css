@@ -1,18 +1,233 @@
 .intro {
-  padding-block: clamp(1.5rem, 5vw, 3.5rem) clamp(1.5rem, 4vw, 2.5rem);
+  padding-block: clamp(0rem, 1.5vw, 1rem) 1.75rem;
 }
 
 .intro h1 {
   max-width: 17em;
-  font-size: clamp(2rem, 1.3rem + 3vw, 3.5rem);
-  font-weight: 750;
-  font-stretch: 88%;
-  letter-spacing: -0.015em;
+  font-size: clamp(2rem, 1.4rem + 2.2vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
 }
 
 .intro p {
-  max-width: 38em;
-  margin-top: 1rem;
+  max-width: 40em;
+  margin-top: 0.75rem;
   font-size: 1.125rem;
   color: var(--muted);
+}
+
+.panels {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2.5rem;
+  min-height: 21rem;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border-radius: 2rem;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.panel h2 {
+  max-width: 10em;
+  font-size: clamp(2.125rem, 1.4rem + 2.4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.02;
+}
+
+.panel p {
+  margin-top: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+/* The panels keep their colours in the dark theme, so their text does too. */
+.dusk {
+  background: linear-gradient(180deg, #5aa6ea, #a9d6f5 34%, #ffe0c2 62%, #ffb998);
+  color: #101a44;
+}
+
+.coral {
+  background: #ff7d5c;
+  color: #2b0b02;
+}
+
+.panel.coral h2 {
+  font-size: clamp(2rem, 1.6rem + 1vw, 2.375rem);
+}
+
+.hills {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.text,
+.icons {
+  position: relative;
+}
+
+.icons {
+  --icon-size: clamp(3.25rem, 1.75rem + 4.4vw, 6.5rem);
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(0.5rem, 1.4vw, 1.25rem);
+}
+
+.coral .icons {
+  --icon-size: 5.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 1.125rem;
+}
+
+.section {
+  margin-top: 3.25rem;
+}
+
+.section > h2 {
+  margin-bottom: 1.125rem;
+  font-size: 1.875rem;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+.alternatives {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10.25rem, 1fr));
+  gap: 0.75rem;
+}
+
+.alternative {
+  --icon-size: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  height: 100%;
+  padding: 1.125rem;
+  border-radius: 1.625rem;
+  color: #1b1c38;
+  text-decoration: none;
+}
+
+.alternatives li:nth-child(5n + 1) .alternative {
+  background: #ffe0c2;
+}
+
+.alternatives li:nth-child(5n + 2) .alternative {
+  background: #c9e8dc;
+}
+
+.alternatives li:nth-child(5n + 3) .alternative {
+  background: #d9d2f7;
+}
+
+.alternatives li:nth-child(5n + 4) .alternative {
+  background: #cfe6fa;
+}
+
+.alternatives li:nth-child(5n + 5) .alternative {
+  background: #ffd3c6;
+}
+
+.alternative h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.alternative h3 span {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+
+.alternative p {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.alternative small {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.all {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3.25rem;
+  margin-top: 1.5rem;
+  padding-inline: 1.625rem;
+  border-radius: 1.625rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.panel,
+.alternative {
+  transition: transform 0.18s ease;
+}
+
+.panel:hover,
+.alternative:hover {
+  transform: translateY(-3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel,
+  .alternative {
+    transition: none;
+  }
+}
+
+@media (min-width: 48rem) {
+  .alternatives {
+    grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr));
+    gap: 1rem;
+  }
+
+  .alternative {
+    --icon-size: 3.375rem;
+    padding: 1.375rem;
+  }
+
+  .alternative h3 {
+    font-size: 1.5625rem;
+  }
+
+  .alternative p {
+    gap: 0.75rem;
+    font-size: 1.125rem;
+  }
+}
+
+@media (min-width: 72rem) {
+  .panels {
+    grid-template-columns: 2.1fr 1fr;
+  }
+
+  .panel {
+    min-height: 27rem;
+  }
 }
