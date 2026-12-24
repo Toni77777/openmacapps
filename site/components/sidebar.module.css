@@ -1,0 +1,139 @@
+.sidebar {
+  display: grid;
+  gap: 0.75rem;
+  /* Not 1fr, or the row of categories would widen the page. */
+  grid-template-columns: minmax(0, 1fr);
+  padding: 1rem 0 0.75rem;
+  background: var(--tint);
+}
+
+.wordmark {
+  justify-self: start;
+  margin-inline: var(--gutter);
+  font-size: 1.3125rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.search {
+  position: relative;
+  margin-inline: var(--gutter);
+}
+
+.search svg {
+  position: absolute;
+  left: 0.875rem;
+  top: 0.8125rem;
+  width: 1.125rem;
+  height: 1.125rem;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.search input {
+  width: 100%;
+  height: 2.75rem;
+  padding-inline: 2.5rem 0.75rem;
+  border: 0;
+  border-radius: 0.8125rem;
+  background: var(--page);
+}
+
+.search input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.items {
+  display: flex;
+  gap: 0.25rem;
+  overflow-x: auto;
+  padding: 0.25rem var(--gutter);
+  scrollbar-width: none;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 2.75rem;
+  padding-inline: 0.75rem;
+  border-radius: 0.75rem;
+  color: var(--ink);
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.item svg {
+  flex: none;
+  width: 1.1875rem;
+  height: 1.1875rem;
+  color: var(--accent);
+}
+
+.item:hover {
+  background: var(--hover);
+}
+
+.item[aria-current="page"] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.item[aria-current="page"] svg {
+  color: inherit;
+}
+
+.count {
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.links {
+  display: none;
+}
+
+@media (min-width: 60rem) {
+  .sidebar {
+    --gutter: 0.625rem;
+    position: sticky;
+    top: 0;
+    align-content: start;
+    gap: 1.125rem;
+    height: 100dvh;
+    padding: 1.5rem 0.875rem;
+    overflow-y: auto;
+  }
+
+  .search {
+    margin-inline: 0;
+  }
+
+  .items {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.125rem;
+    overflow: visible;
+    padding: 0;
+  }
+
+  .item {
+    min-height: 2.375rem;
+    padding-inline: 0.625rem;
+  }
+
+  .label {
+    flex: 1;
+  }
+
+  .links {
+    display: grid;
+    gap: 0.5rem;
+    margin-inline: var(--gutter);
+    font-weight: 500;
+  }
+}

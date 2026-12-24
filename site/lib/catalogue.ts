@@ -1,4 +1,5 @@
-import type { App, Category } from "./types.ts";
+import { CATEGORIES, CATEGORY_IDS, type Category } from "./categories.ts";
+import type { App } from "./types.ts";
 
 /** The part of an app that the catalogue page needs in the browser. */
 export interface Entry {
@@ -37,28 +38,13 @@ export const NO_BUILD = "no-build";
 
 export const FACET_LABELS: Record<Facet, string> = {
   category: "Category",
-  runtime: "Nativeness",
+  runtime: "Built with",
   license: "License",
   status: "Activity",
 };
 
 const VALUE_LABELS: Record<Exclude<Facet, "license">, Record<string, string>> = {
-  category: {
-    notes: "Notes",
-    tasks: "Tasks",
-    documents: "PDF and documents",
-    photo: "Photo",
-    design: "Design and 3D",
-    video: "Video",
-    audio: "Audio and music",
-    screenshots: "Screenshots",
-    files: "Files and backup",
-    internet: "Internet and chat",
-    security: "Security and passwords",
-    "menu-bar": "Menu bar",
-    utilities: "Utilities",
-    developer: "Developer tools",
-  },
+  category: Object.fromEntries(CATEGORY_IDS.map((id) => [id, CATEGORIES[id].label])),
   runtime: { native: "Native", electron: "Electron", other: "Other", [NO_BUILD]: "No ready-made build" },
   status: { active: "Active", slow: "Slow", abandoned: "Abandoned" },
 };
@@ -107,7 +93,7 @@ export function facetOptions(entries: Entry[]): Record<Facet, Option[]> {
     .sort((a, b) => a.localeCompare(b, "en"));
 
   return {
-    category: options("category", Object.keys(VALUE_LABELS.category)),
+    category: options("category", CATEGORY_IDS),
     runtime: options("runtime", [
       "native",
       "electron",

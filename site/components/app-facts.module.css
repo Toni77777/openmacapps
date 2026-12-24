@@ -1,0 +1,66 @@
+.facts {
+  display: grid;
+  gap: 0.125rem;
+}
+
+.facts > :first-child {
+  border-radius: 1.625rem 1.625rem 0 0;
+}
+
+.facts > :nth-child(2) {
+  border-radius: 0 0 1.625rem 1.625rem;
+}
+
+.main,
+.more {
+  display: grid;
+  gap: 1.25rem 1rem;
+  padding: 1.375rem 1.5rem;
+  background: var(--tint);
+}
+
+.main {
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+}
+
+.more {
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.facts dd {
+  font-weight: 650;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.main dd {
+  font-size: 1.5rem;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.facts small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.missing {
+  padding: 1.375rem 1.5rem;
+  background: var(--tint);
+}
+
+.source {
+  padding-top: 0.625rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}

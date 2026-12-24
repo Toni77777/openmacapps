@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AppFacts } from "@/components/app-facts";
+import { AppIcon } from "@/components/app-icon";
+import { AppList } from "@/components/app-list";
 import { CopyButton } from "@/components/copy-button";
-import { FactsLabel } from "@/components/facts-label";
 import { getApp, getAppIds } from "@/lib/apps";
 import { valueLabel } from "@/lib/catalogue";
+import { getEntries } from "@/lib/entries";
 import { REPOSITORY_URL } from "@/lib/site";
 import type { InstallMethod } from "@/lib/types";
 import styles from "./page.module.css";
+
+const RELATED_APPS = 6;
 
 export const dynamicParams = false;
 
@@ -25,18 +30,30 @@ export async function generateMetadata({ params }: PageProps<"/apps/[id]">): Pro
 
 export default async function AppPage({ params }: PageProps<"/apps/[id]">) {
   const app = getApp((await params).id);
+  const category = valueLabel("category", app.category);
+  const categoryUrl = `/categories/${app.category}/`;
+  const related = getEntries()
+    .filter((entry) => entry.category === app.category && entry.id !== app.id)
+    .slice(0, RELATED_APPS);
 
   return (
-    <article className={styles.layout}>
-      <div className={styles.about}>
-        <p className={styles.breadcrumb}>
-          <Link href="/">All apps</Link>
-          <span aria-hidden="true"> / </span>
-          <Link href={`/?category=${app.category}`}>{valueLabel("category", app.category)}</Link>
-        </p>
-        <h1>{app.name}</h1>
-        <p className={styles.description}>{app.description}</p>
+    <article>
+      <Link href={categoryUrl} className={styles.back}>
+        Back to {category}
+      </Link>
 
+      <div className={styles.header}>
+        <AppIcon id={app.id} category={app.category} />
+        <div>
+          <h1>{app.name}</h1>
+          <p>{app.description}</p>
+          <MainLink install={app.install} repository={app.repository} />
+        </div>
+      </div>
+
+      <AppFacts app={app} />
+
+      <div className={styles.columns}>
         <section>
           <h2>Install</h2>
           <ul className={styles.install}>
@@ -48,13 +65,6 @@ export default async function AppPage({ params }: PageProps<"/apps/[id]">) {
           </ul>
         </section>
 
-        {app.replaces && (
-          <section>
-            <h2>Can replace</h2>
-            <p>{new Intl.ListFormat("en").format(app.replaces)}</p>
-          </section>
-        )}
-
         <section>
           <h2>Source</h2>
           <p>
@@ -65,11 +75,37 @@ export default async function AppPage({ params }: PageProps<"/apps/[id]">) {
               Correct the data on this page
             </a>
           </p>
+          {app.replaces && (
+            <>
+              <h2>Can replace</h2>
+              <p>{new Intl.ListFormat("en").format(app.replaces)}</p>
+            </>
+          )}
         </section>
       </div>
 
-      <FactsLabel app={app} />
+      {related.length > 0 && (
+        <section className={styles.related}>
+          <h2>
+            More in <Link href={categoryUrl}>{category}</Link>
+          </h2>
+          <AppList entries={related} />
+        </section>
+      )}
     </article>
+  );
+}
+
+function MainLink({ install, repository }: { install: InstallMethod[]; repository: string }) {
+  const download = install.find((method) => method.method === "download");
+  return download ? (
+    <a href={download.url} className={styles.main}>
+      Download from {new URL(download.url).hostname}
+    </a>
+  ) : (
+    <a href={repository} className={styles.main}>
+      Open on GitHub
+    </a>
   );
 }
 

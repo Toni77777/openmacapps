@@ -1,0 +1,54 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import type { Entry } from "../lib/catalogue.ts";
+import { CATEGORIES } from "../lib/categories.ts";
+import { appGlyph } from "../lib/glyphs.ts";
+import { findAlternatives, SMALL_MENU_BAR_APPS } from "../lib/picks.ts";
+
+function entry(id: string, values: Partial<Entry> = {}): Entry {
+  return {
+    id,
+    name: id,
+    description: "",
+    replaces: [],
+    stars: null,
+    sizeBytes: null,
+    framework: null,
+    category: "menu-bar",
+    runtime: "native",
+    license: "MIT",
+    status: "active",
+    ...values,
+  };
+}
+
+test("groups open apps by the paid app they can replace", () => {
+  const alternatives = findAlternatives([
+    entry("one", { replaces: ["Paid B"] }),
+    entry("two", { replaces: ["Paid B", "Paid A"] }),
+    entry("three"),
+  ]);
+  assert.deepEqual(
+    alternatives.map(({ paid, first, others }) => [paid, first.id, others.map(({ id }) => id)]),
+    [
+      ["Paid A", "two", []],
+      ["Paid B", "one", ["two"]],
+    ],
+  );
+});
+
+test("small menu bar apps need a measured size below the limit", () => {
+  const includes = (values: Partial<Entry>) => SMALL_MENU_BAR_APPS.includes(entry("app", values));
+  assert.equal(includes({ sizeBytes: 9_999_999 }), true);
+  assert.equal(includes({ sizeBytes: 10_000_000 }), false);
+  assert.equal(includes({ sizeBytes: null }), false);
+  assert.equal(includes({ sizeBytes: 1, runtime: "electron" }), false);
+  assert.equal(includes({ sizeBytes: 1, category: "notes" }), false);
+});
+
+test("an app without its own icon gets the icon of its category", () => {
+  const [glyph, tone] = appGlyph("constructor", "notes");
+  assert.equal(glyph, CATEGORIES.notes.glyph);
+  assert.equal(Number.isInteger(tone), true);
+  assert.deepEqual(appGlyph("constructor", "notes"), [glyph, tone]);
+});

@@ -1,16 +1,21 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import Link from "next/link";
 import type { ReactNode } from "react";
-import { METHODOLOGY_URL, REPOSITORY_URL, SITE_DESCRIPTION, SITE_NAME } from "@/lib/site";
+import { Sidebar } from "@/components/sidebar";
+import {
+  METHODOLOGY_URL,
+  REPOSITORY_URL,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SUGGEST_URL,
+} from "@/lib/site";
 import "./globals.css";
 import styles from "./layout.module.css";
 
-const archivo = localFont({
-  src: "../node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2",
+const onest = localFont({
+  src: "../node_modules/@fontsource-variable/onest/files/onest-latin-wght-normal.woff2",
   weight: "100 900",
-  declarations: [{ prop: "font-stretch", value: "62% 125%" }],
-  variable: "--font-archivo",
+  variable: "--font-onest",
 });
 
 export const metadata: Metadata = {
@@ -21,30 +26,25 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={archivo.variable}>
-      <body>
+    <html lang="en" className={onest.variable}>
+      <body className={styles.shell}>
         <a href="#content" className={styles.skip}>
           Skip to content
         </a>
-        <header className={styles.header}>
-          <Link href="/" className={styles.wordmark}>
-            {SITE_NAME}
-          </Link>
-          <nav className={styles.nav} aria-label="Project">
-            <a href={METHODOLOGY_URL}>Methodology</a>
-            <a href={REPOSITORY_URL}>GitHub</a>
-          </nav>
-        </header>
-        <main id="content" className={styles.main}>
-          {children}
-        </main>
-        <footer className={styles.footer}>
-          <p>
-            Something missing or wrong?{" "}
-            <a href={`${REPOSITORY_URL}/issues/new/choose`}>Open an issue</a> or edit the data
-            on <a href={`${REPOSITORY_URL}/tree/main/data/apps`}>GitHub</a>.
-          </p>
-        </footer>
+        <Sidebar />
+        <div className={styles.page}>
+          <main id="content" className={styles.main}>
+            {children}
+          </main>
+          <footer className={styles.footer}>
+            <p>
+              Something missing or wrong? <a href={SUGGEST_URL}>Open an issue</a> or edit the data
+              on <a href={`${REPOSITORY_URL}/tree/main/data/apps`}>GitHub</a>. Read{" "}
+              <a href={METHODOLOGY_URL}>how the facts are checked</a>.
+            </p>
+            <p>The app icons are stand-ins drawn for this catalogue, not the real ones.</p>
+          </footer>
+        </div>
       </body>
     </html>
   );
