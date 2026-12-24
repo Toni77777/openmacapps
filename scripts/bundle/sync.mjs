@@ -75,7 +75,10 @@ async function updateApp(id, force) {
     if (!force && app.bundle?.release_tag === release.tag) return `unchanged: ${release.tag}`;
     bundle = await analyseRelease(release);
     // The build may be published elsewhere, so this is not proof that there is none.
-    if (!bundle) return `skipped: no Mac app in the files of ${release.tag}`;
+    if (!bundle) {
+      const names = release.assets.map(({ name }) => name).join(", ") || "none";
+      return `skipped: no Mac app in the files of ${release.tag} (${names})`;
+    }
   } else if (app.bundle === null) {
     return "unchanged: built from source only";
   }
