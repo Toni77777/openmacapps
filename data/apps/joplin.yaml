@@ -1,0 +1,9 @@
+name: Joplin
+description: Note-taking and to-do app that synchronises between devices.
+category: notes
+repository: https://github.com/laurent22/joplin
+install:
+  - method: homebrew
+    cask: joplin
+  - method: download
+    url: https://github.com/laurent22/joplin/releases/latest

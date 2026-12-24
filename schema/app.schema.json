@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "App",
+  "description": "One open source macOS app. The file lives at data/apps/<id>.yaml and the file name is the app id.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "description", "category", "repository", "install"],
+  "properties": {
+    "name": {
+      "description": "App name as its authors write it.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "description": {
+      "description": "One neutral sentence that says what the app does.",
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 160
+    },
+    "category": {
+      "description": "The one category that fits best.",
+      "enum": ["notes", "tasks", "screenshots", "menu-bar"]
+    },
+    "repository": {
+      "description": "Public GitHub repository, without a trailing slash or .git.",
+      "type": "string",
+      "pattern": "^https://github\\.com/[A-Za-z0-9-]+/[A-Za-z0-9._-]+(?<!\\.git)$"
+    },
+    "install": {
+      "description": "Every supported way to install the app, best one first.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/installMethod" }
+    },
+    "replaces": {
+      "description": "Paid Mac apps that this app can replace.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "github": { "$ref": "#/$defs/github" },
+    "bundle": {
+      "description": "Facts read from the app bundle of the latest release. Written by a script. Missing: not analysed yet. null: the project publishes no ready-made build.",
+      "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/bundle" }]
+    }
+  },
+  "if": {
+    "properties": {
+      "install": { "items": { "properties": { "method": { "const": "source" } } } }
+    }
+  },
+  "then": {
+    "properties": {
+      "bundle": {
+        "description": "An app that is only built from source has no bundle to analyse.",
+        "type": "null"
+      }
+    }
+  },
+  "$defs": {
+    "installMethod": {
+      "type": "object",
+      "required": ["method"],
+      "discriminator": { "propertyName": "method" },
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "required": ["method", "cask"],
+          "properties": {
+            "method": { "const": "homebrew" },
+            "cask": {
+              "description": "Homebrew cask token, as in: brew install --cask <token>.",
+              "type": "string",
+              "pattern": "^([a-z0-9-]+/[a-z0-9-]+/)?[a-z0-9][a-z0-9@.+-]*$"
+            }
+          }
+        },
+        {
+          "additionalProperties": false,
+          "required": ["method", "url"],
+          "properties": {
+            "method": { "const": "download" },
+            "url": {
+              "description": "Page where the user downloads the latest build.",
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            }
+          }
+        },
+        {
+          "additionalProperties": false,
+          "required": ["method"],
+          "properties": {
+            "method": { "const": "source" }
+          }
+        }
+      ]
+    },
+    "github": {
+      "description": "Repository metadata from the GitHub API. Written by a script. Missing: not fetched yet.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "checked_at",
+        "license",
+        "stars",
+        "language",
+        "last_commit_at",
+        "last_release",
+        "archived",
+        "status"
+      ],
+      "properties": {
+        "checked_at": { "$ref": "#/$defs/timestamp" },
+        "license": {
+          "description": "SPDX license id. null: GitHub could not detect the license.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "stars": { "type": "integer", "minimum": 0 },
+        "language": {
+          "description": "Main language. null: GitHub reports none.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "last_commit_at": { "$ref": "#/$defs/timestamp" },
+        "last_release": {
+          "description": "null: the project has no releases.",
+          "oneOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["tag", "published_at"],
+              "properties": {
+                "tag": { "type": "string", "minLength": 1 },
+                "published_at": { "$ref": "#/$defs/timestamp" }
+              }
+            }
+          ]
+        },
+        "archived": {
+          "description": "The owner archived the repository on GitHub.",
+          "type": "boolean"
+        },
+        "status": {
+          "description": "Computed by a script from the fields above.",
+          "enum": ["active", "slow", "abandoned"]
+        }
+      }
+    },
+    "bundle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "checked_at",
+        "release_tag",
+        "source_url",
+        "runtime",
+        "framework",
+        "size_bytes",
+        "architectures",
+        "min_macos"
+      ],
+      "properties": {
+        "checked_at": { "$ref": "#/$defs/timestamp" },
+        "release_tag": { "type": "string", "minLength": 1 },
+        "source_url": {
+          "description": "The exact file that was analysed.",
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "runtime": {
+          "description": "other: neither a native macOS UI nor Electron, for example Qt or Tauri.",
+          "enum": ["native", "electron", "other"]
+        },
+        "framework": {
+          "description": "UI framework, for example SwiftUI, AppKit, Electron, Qt. null: could not be determined.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "size_bytes": {
+          "description": "Size of the unpacked .app, not of the download.",
+          "type": "integer",
+          "minimum": 1
+        },
+        "architectures": {
+          "description": "arm64 means the app runs natively on Apple Silicon.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "enum": ["arm64", "x86_64"] }
+        },
+        "min_macos": {
+          "description": "LSMinimumSystemVersion, in quotes. null: the bundle does not declare it.",
+          "type": ["string", "null"],
+          "pattern": "^[0-9]+(\\.[0-9]+){0,2}$"
+        }
+      }
+    },
+    "timestamp": {
+      "description": "UTC time in quotes, for example \"2026-01-31T12:00:00Z\".",
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    }
+  }
+}
