@@ -18,3 +18,14 @@ github:
     published_at: "2026-12-20T11:00:48Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-24T21:48:12Z"
+  release_tag: v3.1.5
+  source_url: https://github.com/exelban/stats/releases/download/v3.1.5/Stats.dmg
+  runtime: native
+  framework: AppKit
+  size_bytes: 22209672
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"
