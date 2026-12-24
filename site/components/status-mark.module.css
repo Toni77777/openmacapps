@@ -1,0 +1,27 @@
+.mark {
+  display: inline-block;
+  width: 0.625em;
+  height: 0.625em;
+  margin-right: 0.4em;
+  border: 0.125em solid var(--muted);
+  border-radius: 50%;
+}
+
+.mark[data-status="active"] {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+/* Half full, so that the states differ without color. */
+.mark[data-status="slow"] {
+  border-color: var(--slow);
+  background: linear-gradient(to top, var(--slow) 50%, transparent 50%);
+}
+
+.mark[data-status="abandoned"] {
+  border-color: var(--abandoned);
+}
+
+.mark[data-status="unchecked"] {
+  display: none;
+}
