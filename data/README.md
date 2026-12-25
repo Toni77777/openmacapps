@@ -47,4 +47,5 @@ To run it on your machine, use `npm run sync:bundles`. It needs [7-Zip](https://
 
 - Name apps to limit the run: `npm run sync:bundles -- joplin stats`.
 - An app whose latest release was already analysed is skipped. Add `--force` to analyse it again: `npm run sync:bundles -- --force joplin`.
+- An app that can't be analysed makes the run fail, and its data stays as it was. The builds listed in [`known-failures.mjs`](../scripts/bundle/known-failures.mjs) only give a warning, as long as the error is the expected one.
 - If no app is found, the file is left as it was and the output says which files there were.
