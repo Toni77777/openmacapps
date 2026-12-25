@@ -1,5 +1,7 @@
 # openmacapps
 
+https://toni77777.github.io/openmacapps/
+
 An open catalogue of open source apps for macOS, with facts that are checked instead of claimed: whether an app is native or Electron, how large it is, whether it runs natively on Apple Silicon, and whether the project is still maintained.
 
 The catalogue is in early development. The data is in this repository, one file per app in [`data/apps`](data/apps), and the [website](site) is built from it.
