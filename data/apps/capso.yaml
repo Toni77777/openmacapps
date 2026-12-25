@@ -11,12 +11,12 @@ install:
 alternative_to:
   - CleanShot X
 bundle:
-  checked_at: "2026-12-24T22:12:09Z"
-  release_tag: v1.4.4
-  source_url: https://github.com/lzhgus/Capso/releases/download/v1.4.4/Capso-1.4.4.dmg
+  checked_at: "2026-12-25T12:20:10Z"
+  release_tag: v1.4.5
+  source_url: https://github.com/lzhgus/Capso/releases/download/v1.4.5/Capso-1.4.5.dmg
   runtime: native
   framework: SwiftUI
-  size_bytes: 28248049
+  size_bytes: 28315040
   architectures:
     - arm64
     - x86_64

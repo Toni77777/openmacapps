@@ -9,12 +9,12 @@ install:
   - method: download
     url: https://github.com/tw93/MiaoYan/releases/latest
 bundle:
-  checked_at: "2026-12-24T22:13:04Z"
-  release_tag: V4.17.0
-  source_url: https://github.com/tw93/MiaoYan/releases/download/V4.17.0/MiaoYan.dmg
+  checked_at: "2026-12-25T12:20:35Z"
+  release_tag: V4.18.0
+  source_url: https://github.com/tw93/MiaoYan/releases/download/V4.18.0/MiaoYan.dmg
   runtime: native
   framework: AppKit + SwiftUI
-  size_bytes: 42892984
+  size_bytes: 40022757
   architectures:
     - arm64
     - x86_64
