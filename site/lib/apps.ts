@@ -14,7 +14,7 @@ export function getAppIds(directory = DATA_DIRECTORY): string[] {
 }
 
 export function getApp(id: string, directory = DATA_DIRECTORY): App {
-  // Same YAML version as scripts/validate.mjs, so both read the same values.
+  // Same YAML version as scripts/shared/check-app.mjs, so both read the same values.
   const data = parse(readFileSync(join(directory, `${id}.yaml`), "utf8"), { version: "1.1" });
   return { id, ...data };
 }

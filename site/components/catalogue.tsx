@@ -31,7 +31,7 @@ export function Catalogue(props: CatalogueProps) {
 }
 
 function FilteredCatalogue(props: CatalogueProps) {
-  const [filters, setFilters] = useUrlFilters(props.entries);
+  const [filters, setFilters] = useUrlFilters(props.entries, props.facets);
   return <CatalogueView {...props} filters={filters} onChange={setFilters} />;
 }
 

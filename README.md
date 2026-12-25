@@ -29,7 +29,7 @@ npm test           # run the tests
 |---|---|
 | [`data/apps`](data/apps) | The catalogue, one YAML file per app |
 | [`schema/app.schema.json`](schema/app.schema.json) | Every field of an app file |
-| [`scripts`](scripts) | Validation and data collection |
+| [`scripts`](scripts) | Validation, GitHub metadata (`github`), bundle analysis (`bundle`), copying icons and screenshots, and the code they share (`shared`) |
 | [`site/public/icons`](site/public/icons) | Icons of the apps, each with its license |
 | [`site/public/screenshots`](site/public/screenshots) | Screenshots of the apps, each with its license |
 | [`site`](site) | The website, with [its own instructions](site/README.md) |

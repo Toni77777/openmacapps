@@ -39,10 +39,15 @@ export function countValues(entries: readonly Entry[], filters: Filters, facet: 
   return counts;
 }
 
-/** Reads filters from a query string. Values that are not on offer are ignored. */
-export function parseFilters(search: string, options: Record<Facet, Option[]>): Filters {
+/** Reads filters from a query string. Facets and values that are not on offer are ignored. */
+export function parseFilters(
+  search: string,
+  options: Record<Facet, Option[]>,
+  facets: readonly Facet[] = FACETS,
+): Filters {
   const params = new URLSearchParams(search);
   const read = (facet: Facet) => {
+    if (!facets.includes(facet)) return [];
     const requested = params.getAll(facet);
     return options[facet].map((option) => option.value).filter((value) => requested.includes(value));
   };

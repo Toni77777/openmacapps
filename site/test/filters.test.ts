@@ -60,3 +60,8 @@ test("ignores values in the URL that are not on offer", () => {
     license: ["MIT"],
   });
 });
+
+test("ignores a facet that the page does not offer", () => {
+  const filters = parseFilters("?category=tasks&license=MIT", options, ["license", "status"]);
+  assert.deepEqual(filters, { ...NO_FILTERS, license: ["MIT"] });
+});
