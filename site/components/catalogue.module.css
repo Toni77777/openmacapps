@@ -10,6 +10,34 @@
   font-size: 0.875rem;
 }
 
+/* Looks like the menus next to it. */
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding-inline: 1.125rem;
+  border: 0;
+  border-radius: 1.375rem;
+  background: var(--tint);
+  color: inherit;
+  cursor: pointer;
+}
+
+.toggle:disabled {
+  color: var(--muted);
+  cursor: default;
+}
+
+.toggle[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.toggle[aria-pressed="true"] .count {
+  color: inherit;
+}
+
 .clear {
   min-height: 2.75rem;
   padding-inline: 0.75rem;

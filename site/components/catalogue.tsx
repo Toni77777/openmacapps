@@ -3,7 +3,8 @@
 import { Suspense } from "react";
 import type { Entry } from "@/lib/entry";
 import { type Facet, facetOptions } from "@/lib/facets";
-import { countValues, filterEntries, type Filters, NO_FILTERS } from "@/lib/filters";
+import { countValues, filterEntries, type Filters, LIGHT_BYTES, NO_FILTERS } from "@/lib/filters";
+import { formatSize } from "@/lib/format";
 import type { Subcategory } from "@/lib/subcategories";
 import { AppList } from "./app-list";
 import styles from "./catalogue.module.css";
@@ -44,11 +45,25 @@ interface CatalogueViewProps extends CatalogueProps {
 function CatalogueView({ entries, facets, groups, filters, onChange }: CatalogueViewProps) {
   const options = facetOptions(entries);
   const visible = filterEntries(entries, filters);
-  const isFiltered = filters.query.trim() !== "" || facets.some((facet) => filters[facet].length > 0);
+  const lightCount = filterEntries(entries, { ...filters, light: true }).length;
+  const isFiltered =
+    filters.query.trim() !== "" ||
+    filters.light ||
+    facets.some((facet) => filters[facet].length > 0);
 
   return (
     <>
       <div className={styles.bar}>
+        <button
+          type="button"
+          className={styles.toggle}
+          aria-pressed={filters.light}
+          disabled={lightCount === 0 && !filters.light}
+          onClick={() => onChange?.({ ...filters, light: !filters.light })}
+        >
+          Native and light, under {formatSize(LIGHT_BYTES)}
+          <span className={styles.count}>{lightCount}</span>
+        </button>
         {facets.map((facet) => (
           <FacetMenu
             key={facet}

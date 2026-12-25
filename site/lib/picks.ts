@@ -1,4 +1,4 @@
-import type { Entry } from "./entry.ts";
+import { type Entry, isNativeUnder } from "./entry.ts";
 
 /** A hand-written theme whose apps follow from the checked facts. */
 export interface Collection {
@@ -14,11 +14,7 @@ export const SMALL_MENU_BAR_APPS: Collection = {
   id: "small-menu-bar-apps",
   title: "Small apps for the menu bar",
   description: "Native menu bar apps that take up less than 10 MB.",
-  includes: (entry) =>
-    entry.isMenuBarApp &&
-    entry.runtime === "native" &&
-    entry.sizeBytes !== null &&
-    entry.sizeBytes < SMALL_BYTES,
+  includes: (entry) => entry.isMenuBarApp && isNativeUnder(entry, SMALL_BYTES),
 };
 
 export const COLLECTIONS = [SMALL_MENU_BAR_APPS];

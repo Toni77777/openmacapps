@@ -102,4 +102,6 @@ The script recognises toolkits by the files and code they leave in the app. A to
 | `architectures` | `arm64` means that the app runs natively on Apple Silicon, `x86_64` that it runs on Intel Macs. If a release has a separate file for each processor, both are counted |
 | `min_macos` | The minimum macOS version the app declares. If it declares none, the version its main executable was built for |
 
+The filter "Native and light" on the site shows apps with the `runtime` `native` and a `size_bytes` below 50 MB (50,000,000 bytes). Apps whose build has not been read are left out, because their size is not known.
+
 When a release has separate files, every field except `architectures` describes the file in `source_url`. The minimum macOS version is what the developer states. The catalogue does not test whether the app works on that version or on the current one.

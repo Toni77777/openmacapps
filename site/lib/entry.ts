@@ -50,6 +50,11 @@ export function toEntry(app: App): Entry {
   };
 }
 
+/** A size that is not known never counts as small. */
+export function isNativeUnder({ runtime, sizeBytes }: Entry, bytes: number): boolean {
+  return runtime === "native" && sizeBytes !== null && sizeBytes < bytes;
+}
+
 /** Most starred first; apps without data last, by name. */
 export function sortEntries(entries: readonly Entry[]): Entry[] {
   return entries.toSorted(
