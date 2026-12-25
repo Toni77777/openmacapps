@@ -58,9 +58,11 @@ A [scheduled workflow](.github/workflows/bundle-data.yml) looks for new releases
 
 ### Which file is checked
 
-Only `.dmg` and `.zip` files are read. Among them, the script prefers files marked for macOS, then universal builds, then builds for Apple Silicon.
+The script reads `.dmg`, `.zip`, `.pkg` and tar files. Among them, it prefers files marked for macOS, then universal builds, then builds for Apple Silicon.
 
-If the latest release has no such file with an app in it, or the project has no GitHub release, the data stays as it was. This includes projects that publish their builds elsewhere or only as `.pkg`. `bundle: null` is written only for apps whose sole install method is `source`.
+Some projects do not attach a Mac build to their latest GitHub release. If such an app can be installed with Homebrew, the script reads the file that Homebrew downloads, which usually comes from the project's own site. `release_tag` is then the version in Homebrew.
+
+If neither source has a file with an app in it, the data stays as it was. `bundle: null` is written only for apps whose sole install method is `source`.
 
 ### Native, Electron or other
 

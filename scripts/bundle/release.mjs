@@ -1,7 +1,7 @@
-// Finds, downloads and unpacks the macOS build of a GitHub release.
+// Finds, downloads and unpacks the macOS build of an app.
 import { spawnSync } from "node:child_process";
-import { createWriteStream } from "node:fs";
-import { join } from "node:path";
+import { createWriteStream, mkdirSync, mkdtempSync, readdirSync } from "node:fs";
+import { basename, join } from "node:path";
 import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 import { parseRepoUrl } from "../github/client.mjs";
@@ -22,18 +22,26 @@ export function namedArch(name) {
 // Next to an arm64 file, a file that names no architecture is usually the Intel build.
 const ARCH_ORDER = ["universal", "arm64", null, "x86_64"];
 
+const FORMATS = [/\.dmg$/i, /\.zip$/i, /\.(tar\.(gz|xz|bz2)|tgz|tbz)$/i, /\.pkg$/i];
+
 /**
  * Orders the release files that can hold a Mac app, best first: files that say they are for
- * macOS, then by architecture, then .dmg before .zip.
+ * macOS, then by architecture, then by format.
  */
 export function rankAssets(assets) {
-  const score = ({ name }) => {
-    const isDmg = /\.dmg$/i.test(name);
-    return (isDmg || MAC.test(name) ? 0 : 10) + 2 * ARCH_ORDER.indexOf(namedArch(name)) + (isDmg ? 0 : 1);
-  };
-  return assets
-    .filter(({ name }) => /\.dmg$/i.test(name) || (/\.zip$/i.test(name) && !NOT_MAC_APP.test(name)))
-    .sort((a, b) => score(a) - score(b) || a.name.localeCompare(b.name));
+  const ranked = [];
+  for (const asset of assets) {
+    const { name } = asset;
+    const format = FORMATS.findIndex((pattern) => pattern.test(name));
+    const isDmg = format === 0;
+    const isMac = isDmg || MAC.test(name);
+    // Tar files that do not mention macOS are source code or Linux builds.
+    if (format === -1 || (!isDmg && NOT_MAC_APP.test(name)) || (format === 2 && !isMac)) continue;
+    ranked.push({ asset, score: (isMac ? 0 : 100) + 10 * ARCH_ORDER.indexOf(namedArch(name)) + format });
+  }
+  return ranked
+    .sort((a, b) => a.score - b.score || a.asset.name.localeCompare(b.asset.name))
+    .map(({ asset }) => asset);
 }
 
 /** Returns the latest full release, or null when the repository has none. */
@@ -53,6 +61,30 @@ export async function fetchLatestRelease(repository, token) {
   return { tag, assets: assets.map((asset) => ({ name: asset.name, url: asset.browser_download_url })) };
 }
 
+/**
+ * Returns the build that Homebrew installs, for projects that do not attach one to their GitHub
+ * releases. null when Homebrew does not know the cask, which includes casks from other taps.
+ */
+export async function fetchCask(token) {
+  if (token.includes("/")) return null;
+  const response = await fetch(`https://formulae.brew.sh/api/cask/${token}.json`, {
+    signal: AbortSignal.timeout(30_000),
+  });
+  if (response.status === 404) return null;
+  if (!response.ok) throw new Error(`Homebrew answered ${response.status} for ${token}`);
+  const { version, url, variations = {} } = await response.json();
+
+  // The main address is for Apple Silicon. Variations are named after macOS versions, with an
+  // "arm64_" prefix unless they are for Intel.
+  const intel = Object.entries(variations).find(([system, { url: other }]) =>
+    !/^arm64_|linux/.test(system) && other && other !== url);
+  const file = (address) => ({ name: basename(new URL(address).pathname) || "download", url: address });
+  return {
+    tag: version.split(",")[0],
+    files: [file(url), ...(intel ? [{ ...file(intel[1].url), arch: "x86_64" }] : [])],
+  };
+}
+
 export async function download(url, file) {
   // A stalled download must not use up the time of the whole run.
   const response = await fetch(url, { signal: AbortSignal.timeout(10 * 60_000) });
@@ -70,21 +102,11 @@ function sevenZip(args) {
   throw new Error("7-Zip is not installed (looked for 7zz and 7z)");
 }
 
-/** Unpacks the outermost .app of a .dmg or .zip. Returns its path, or null when there is none. */
-export function unpackApp(archive, directory) {
-  const listing = sevenZip(["l", "-slt", "-sns-", "--", archive]);
-  const apps = [...listing.stdout.matchAll(/^Path = (.+\.app)[/\\]Contents[/\\]Info\.plist$/gm)]
-    .map(([, path]) => path)
-    .filter((path) => !/\.app[/\\]/.test(path) && !path.startsWith("__MACOSX"))
-    .sort((a, b) => a.length - b.length || a.localeCompare(b));
-  if (apps.length === 0) {
-    if (listing.status !== 0) throw new Error(`7-Zip cannot read the file: ${listing.stderr.trim()}`);
-    return null;
-  }
-
-  // Only the .app is unpacked: disk images also hold a link to /Applications, which 7-Zip rejects.
+/** Unpacks one entry of an archive, or everything when no path is given. */
+function extract(archive, directory, path) {
   // -spd takes the name literally, -sns- leaves out extended attributes.
-  const result = sevenZip(["x", "-y", "-spd", "-sns-", `-o${directory}`, `-i!${apps[0]}`, "--", archive]);
+  const only = path ? [`-i!${path}`] : [];
+  const result = sevenZip(["x", "-y", "-spd", "-sns-", `-o${directory}`, ...only, "--", archive]);
   // Recent versions refuse links that pass through another link, which every framework has, and
   // leave an empty file instead. The analysis does not follow links, so this changes nothing.
   const errors = result.stderr.split("\n").filter((line) => line.startsWith("ERROR"));
@@ -92,5 +114,44 @@ export function unpackApp(archive, directory) {
   if (result.status !== 0 && !onlyLinks) {
     throw new Error(`7-Zip cannot unpack the file: ${result.stderr.trim()}`);
   }
-  return join(directory, apps[0]);
+  return join(directory, path ?? readdirSync(directory)[0]);
+}
+
+const plain = (name) => name.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+
+// An archive in an archive: an installer in a disk image, the tar in a .tar.gz, and the payload of
+// an installer, which is a compressed cpio archive that 7-Zip shows as "Payload~".
+const NESTED = /(^|[/\\])(Payload~?|[^/\\]+\.(dmg|zip|pkg|tar))$/i;
+
+/**
+ * Unpacks the app of a release file, also from an installer. When there are several apps, takes the
+ * one called appName, or else the one with the shortest path. Returns its path, or null.
+ */
+export function unpackApp(archive, directory, appName = "", depth = 4) {
+  const listing = sevenZip(["l", "-slt", "-sns-", "--", archive]);
+  const paths = [...listing.stdout.matchAll(/^Path = (.+)$/gm)].map(([, path]) => path);
+  const isWanted = (path) => plain(path.split(/[/\\]/).at(-1).slice(0, -4)) === plain(appName);
+  const apps = paths
+    .map((path) => /^(.+\.app)[/\\]Contents[/\\]Info\.plist$/.exec(path)?.[1])
+    .filter((path) => path && !/\.app[/\\]/.test(path) && !path.startsWith("__MACOSX"))
+    .sort((a, b) => isWanted(b) - isWanted(a) || a.length - b.length || a.localeCompare(b));
+  // Only the .app is unpacked: disk images also hold a link to /Applications, which 7-Zip rejects.
+  if (apps.length > 0) return extract(archive, directory, apps[0]);
+
+  // The first path is the archive itself. A folder can also be called .pkg.
+  const nested = paths.slice(1).filter((path) =>
+    NESTED.test(path) && !path.startsWith("__MACOSX") && !paths.some((other) => other.startsWith(`${path}/`)));
+  if (nested.length === 0 && listing.status !== 0) {
+    throw new Error(`7-Zip cannot read the file: ${listing.stderr.trim()}`);
+  }
+  // 7-Zip shows no name for the one file in a .xz or .bz2.
+  if (paths.length === 1 && /^Type = (xz|bzip2)$/m.test(listing.stdout)) nested.push(undefined);
+  if (depth === 0) return null;
+  mkdirSync(directory, { recursive: true });
+  for (const path of nested) {
+    const inner = extract(archive, mkdtempSync(join(directory, "nested-")), path);
+    const app = unpackApp(inner, mkdtempSync(join(directory, "nested-")), appName, depth - 1);
+    if (app) return app;
+  }
+  return null;
 }

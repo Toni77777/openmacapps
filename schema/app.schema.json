@@ -236,7 +236,11 @@
       ],
       "properties": {
         "checked_at": { "$ref": "#/$defs/timestamp" },
-        "release_tag": { "type": "string", "minLength": 1 },
+        "release_tag": {
+          "description": "Tag of the GitHub release or, for a build from Homebrew, the version of the cask.",
+          "type": "string",
+          "minLength": 1
+        },
         "source_url": {
           "description": "The file that was analysed. When a release has one file per architecture, the arm64 one.",
           "type": "string",
