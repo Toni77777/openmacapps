@@ -34,7 +34,7 @@ npm test           # run the tests
 | [`site/public/screenshots`](site/public/screenshots) | Screenshots of the apps, each with its license |
 | [`site`](site) | The website, with [its own instructions](site/README.md) |
 | [`test`](test) | Tests |
-| [`roadmap.md`](roadmap.md) | Plans for the project, in Russian |
+| [`roadmap.md`](roadmap.md) | Plans for the project |
 
 ## Trademarks
 

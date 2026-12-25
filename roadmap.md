@@ -1,96 +1,95 @@
-# openmacapps: роадмап
- 
-Открытый каталог open source приложений для macOS с измеренными данными: нативность, потребление памяти, активность проекта и совместимость с текущей macOS.
- 
-Позиционирование: открытые альтернативы платным Mac-приложениям. Платные приложения в каталог не входят, но упоминаются как то, что заменяем.
- 
-## Принципы
- 
-- В каталоге только приложения с открытым кодом и публичным репозиторием на GitHub.
-- Сам проект тоже open source: код и данные открыты.
-- Статический сайт без бэкенда и базы данных.
-- Без аккаунтов, паролей и приёма оплаты.
-- Правки идут через pull request и issue.
-- У каждой цифры есть дата проверки и источник.
-- Аналитика без cookies.
- 
-## Не делаем
- 
-- Закрытые и проприетарные приложения.
-- Партнёрские ссылки и рейтинги за деньги.
-- Отзывы и комментарии пользователей на сайте.
- 
-## Данные о приложении
- 
-| Поле | Откуда берётся | В MVP |
+# openmacapps: roadmap
+
+An open catalogue of open source apps for macOS with measured data: whether an app is native, how much memory it uses, how active the project is and whether it works on the current macOS.
+
+Positioning: open alternatives to paid Mac apps. Paid apps are not listed in the catalogue, but they are mentioned as what we replace.
+
+## Principles
+
+- Only apps with open source code and a public GitHub repository.
+- The project itself is open source too: both the code and the data are open.
+- A static site without a backend or a database.
+- No accounts, passwords or payments.
+- Changes come through pull requests and issues.
+- Every number has a source and the date it was checked.
+- Analytics without cookies.
+
+## What we don't do
+
+- Closed source and proprietary apps.
+- Affiliate links and paid ratings.
+- User reviews and comments on the site.
+
+## App data
+
+| Field | Where it comes from | In the MVP |
 |---|---|---|
-| Название, категория, ссылка на репозиторий | вручную, через pull request | обязательно |
-| Лицензия, звёзды, язык, последний коммит, последний релиз | GitHub API, автоматически | обязательно |
-| Статус проекта: активный, медленный, заброшенный | считается по датам коммитов и релизов | обязательно |
-| Нативное или Electron, фреймворк | из бандла последнего релиза | обязательно, если есть готовая сборка |
-| Размер, Apple Silicon, минимальная macOS | из бандла последнего релиза | обязательно, если есть готовая сборка |
-| Способ установки: Homebrew, загрузка, только сборка из исходников | вручную или автоматически | обязательно |
-| Какие платные приложения заменяет | вручную | необязательно |
-| Память в простое | автозамер в CI | необязательно |
-| Работает на текущей macOS | запуск в CI | необязательно |
- 
-Если замера памяти нет, карточка пишет «ещё не измерено».
- 
-## MVP: каталог работает
- 
-Цель: живой сайт с честными данными по небольшому набору приложений.
- 
-- Репозиторий: одно приложение — один файл данных, схема и проверка схемы в CI.
-- 50–100 приложений в 3–4 категориях (заметки, задачи, скриншоты, утилиты строки меню).
-- GitHub Action по расписанию подтягивает данные из GitHub API и обновляет статус проекта.
-- Скрипт читает бандл последнего релиза и заполняет поля о нативности и совместимости.
-- Статический сайт: главная с поиском и фильтрами (категория, нативность, лицензия, активность), страница приложения.
-- README, CONTRIBUTING, METHODOLOGY, шаблоны issue.
-- Лицензии: отдельно для кода и для данных.
-- Автодеплой на бесплатный хостинг при merge.
- 
-Готово, когда: сайт открыт, любой может добавить приложение через pull request, данные из GitHub обновляются без участия человека.
- 
-## v1: трафик и замеры
- 
-Цель: людям есть зачем приходить из поиска, а на карточках появляется память.
- 
-- Страницы «Открытые альтернативы X», генерируются из данных.
-- Автозамер памяти в CI на macOS-раннерах GitHub: установка, запуск, замер в простое. Результат помечается как автозамер.
-- Категории и подборки по профессиям.
-- «Мой набор»: хранение в браузере, ссылка для шаринга, скрипт установки через Homebrew.
-- Пометка заброшенных проектов и RSS с изменениями.
-- Аналитика без cookies.
- 
-## v2: сообщество и рост
- 
-Цель: каталог растёт без ручной работы одного человека.
- 
-- Бейджи для README авторов («Native · 84 MB · checked»), которые ведут на карточку.
-- Бот ищет новые приложения по темам и релизам на GitHub и предлагает их через issue.
-- CLI для контрибьюторов: замер на реальном Mac одной командой, медиана по нескольким замерам.
-- Трекер совместимости с новой macOS: запуск всех приложений на новом образе раннера.
-- Спонсорский слот, всегда с пометкой.
- 
-## v3: платформа
- 
-Цель: данными пользуются за пределами сайта.
- 
-- Открытый дамп данных и статический JSON API.
-- Этикетки приватности: сеть, разрешения, трекеры.
-- История замеров по версиям приложения.
-- Локализация.
- 
-## Что решить до старта
- 
-1. **Схема данных.** Формат файла, обязательные и необязательные поля. Менять схему после 100 карточек дорого.
-2. **Что считать open source.** Только лицензии, одобренные OSI, или любой открытый код. Отдельно: проекты, где код открыт, а готовая сборка платная.
-3. **Приложения без готовой сборки.** Берём ли проекты, которые надо собирать из исходников, и как тогда заполнять поля из бандла.
-4. **Методика замеров.** Какую метрику памяти берём, в каких условиях, как помечаем источник.
-5. **Лицензии проекта.** Одна для кода, другая для данных. От лицензии на данные зависит, смогут ли другие их переиспользовать.
-6. **Порог включения.** Минимум звёзд или активности, чтобы каталог не забился заброшенными экспериментами.
-7. **Название и домен.** Свободно ли имя, нет ли похожих проектов.
-8. **Язык сайта.** Только английский на старте или сразу несколько.
-9. **Стек и хостинг.** Генератор статических сайтов и площадка для деплоя.
-10. **Время на поддержку.** Сколько часов в неделю есть на проверку pull request.
- 
+| Name, category, link to the repository | by hand, through a pull request | required |
+| License, stars, language, last commit, last release | GitHub API, automatically | required |
+| Project status: active, slow, abandoned | calculated from the dates of commits and releases | required |
+| Native or Electron, framework | from the bundle of the latest release | required if there is a ready-made build |
+| Size, Apple Silicon, minimum macOS | from the bundle of the latest release | required if there is a ready-made build |
+| Install method: Homebrew, download, build from source only | by hand or automatically | required |
+| Which paid apps it replaces | by hand | optional |
+| Idle memory | measured automatically in CI | optional |
+| Works on the current macOS | launched in CI | optional |
+
+If memory has not been measured, the app page says "not measured yet".
+
+## MVP: the catalogue works
+
+Goal: a live site with honest data on a small set of apps.
+
+- Repository: one data file per app, a schema and a schema check in CI.
+- 50–100 apps in 3–4 categories (notes, tasks, screenshots, menu bar utilities).
+- A scheduled GitHub Action reads data from the GitHub API and updates the project status.
+- A script reads the bundle of the latest release and fills in the fields about native code and compatibility.
+- A static site: a home page with search and filters (category, native or not, license, activity) and an app page.
+- README, CONTRIBUTING, METHODOLOGY and issue templates.
+- Licenses: one for the code and one for the data.
+- Automatic deployment to free hosting on merge.
+
+Done when: the site is live, anyone can add an app through a pull request, and the GitHub data is updated without human involvement.
+
+## v1: traffic and measurements
+
+Goal: people have a reason to come from search, and app pages show memory use.
+
+- "Open source alternatives to X" pages, generated from the data.
+- Automatic memory measurement in CI on GitHub's macOS runners: install, launch, measure when idle. The result is marked as measured automatically.
+- Categories and collections by profession.
+- "My set": stored in the browser, with a link to share it and a script that installs it through Homebrew.
+- A mark on abandoned projects, and an RSS feed of changes.
+- Analytics without cookies.
+
+## v2: community and growth
+
+Goal: the catalogue grows without the manual work of one person.
+
+- Badges for authors' READMEs ("Native · 84 MB · checked") that link to the app page.
+- A bot that looks for new apps by GitHub topics and releases and suggests them through issues.
+- A CLI for contributors: one command measures an app on a real Mac and takes the median of several runs.
+- A compatibility tracker for new macOS versions: launches every app on the new runner image.
+- A sponsor slot, always labelled as such.
+
+## v3: platform
+
+Goal: the data is used outside the site.
+
+- An open data dump and a static JSON API.
+- Privacy labels: network, permissions, trackers.
+- A history of measurements by app version.
+- Localisation.
+
+## To decide before the start
+
+1. **Data schema.** File format, required and optional fields. Changing the schema after 100 apps is expensive.
+2. **What counts as open source.** Only OSI-approved licenses, or any open code. A separate question: projects whose code is open but whose ready-made build is paid.
+3. **Apps without a ready-made build.** Whether to accept projects that have to be built from source, and how to fill in the bundle fields for them.
+4. **Measurement method.** Which memory metric to use, under what conditions, and how to label the source.
+5. **Project licenses.** One for the code, another for the data. The data license decides whether others can reuse the data.
+6. **Threshold for inclusion.** A minimum of stars or activity, so that the catalogue does not fill up with abandoned experiments.
+7. **Name and domain.** Whether the name is free and whether similar projects exist.
+8. **Site language.** Only English at the start, or several languages at once.
+9. **Stack and hosting.** The static site generator and the place to deploy to.
+10. **Time for maintenance.** How many hours a week there are for reviewing pull requests.
