@@ -6,7 +6,7 @@ The catalogue is in early development. The data is in this repository, one file 
 
 ## What makes it different
 
-- Only apps with an OSI-approved open source license and a public GitHub repository.
+- Only apps with an OSI-approved open source license, a public GitHub repository and no closed source parts in their builds.
 - Technical facts come from the app's latest release and from the GitHub API. Each set of facts has the date it was checked. [METHODOLOGY.md](METHODOLOGY.md) explains how they are obtained.
 - No paid ratings, affiliate links or user reviews.
 - Anyone can suggest or correct an app through an issue or a pull request.

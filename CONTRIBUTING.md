@@ -8,11 +8,12 @@ An app belongs in the catalogue if:
 
 - it runs on macOS;
 - its source code is in a public GitHub repository, under a license [approved by the OSI](https://opensource.org/licenses);
+- its ready-made builds have no closed source parts, such as paid features or a private component that is missing from the repository;
 - it fits one of the [categories](#categories).
 
 An app without a ready-made build also qualifies. Use `source` as its install method.
 
-Closed source apps, and apps whose license restricts who can use them or for what, are not listed. Closed source products are only named in `alternative_to`.
+A closed source server that the app connects to does not rule it out, and neither do the frameworks that come with macOS. Closed source apps, and apps whose license restricts who can use them or for what, are not listed. Closed source products are only named in `alternative_to`.
 
 ## Suggest an app without writing a file
 

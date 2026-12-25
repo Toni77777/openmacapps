@@ -73,5 +73,7 @@ body:
       options:
         - label: The app has a license [approved by the OSI](https://opensource.org/licenses).
           required: true
+        - label: As far as I know, its ready-made builds have no closed source parts.
+          required: true
         - label: The app is not in the [catalogue](https://github.com/Toni77777/openmacapps/tree/main/data/apps) yet.
           required: true

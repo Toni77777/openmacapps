@@ -21,6 +21,7 @@ body:
         - Install method
         - Products it is an alternative to
         - License, stars, language, last commit or last release
+        - Closed source parts in the builds
         - Project status (active, slow, abandoned)
         - Native, Electron or framework
         - App size

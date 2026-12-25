@@ -8,6 +8,8 @@ install:
     cask: rustdesk
   - method: download
     url: https://github.com/rustdesk/rustdesk/releases/latest
+alternative_to:
+  - TeamViewer
 github:
   checked_at: "2026-12-24T23:45:39Z"
   license: AGPL-3.0
