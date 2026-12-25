@@ -13,6 +13,10 @@ This page explains where each fact in the catalogue comes from and what it does 
 
 `github` and `bundle` have a `checked_at` time in UTC. A missing section means that there is no data yet. An empty value (`null`) means that the app was checked but the fact doesn't exist or couldn't be determined, for example the last release of a project that has none.
 
+## Closed source parts
+
+An app is listed only if its ready-made builds have no closed source parts. A person checks this from what the project and package maintainers say about the builds. No script compares a build with its source code, so a closed part that nobody has written about can be missed. If you know of one, open a [Wrong data](https://github.com/Toni77777/openmacapps/issues/new?template=wrong-data.yml) issue.
+
 ## Alternatives
 
 `alternative_to` names closed source products that do a similar job. A person decides this from what both projects say about themselves. It does not mean that the features are the same, that the app works with the product's files, or that the owner of the product has anything to do with the app or with this catalogue.
