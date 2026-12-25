@@ -19,14 +19,3 @@ github:
     published_at: "2026-11-24T17:37:49Z"
   archived: false
   status: active
-screenshots:
-  commit: 4874a453e8977bd5d74451c9a77fb8039473e8fd
-  license: MIT
-  credit: Anoop M D, Anusree P S and Contributors
-  files:
-    - path: assets/images/landing-2-dark.png
-      width: 1400
-      height: 875
-    - path: assets/images/landing-2-light.png
-      width: 1400
-      height: 876
