@@ -7,6 +7,7 @@ import { SizeComparison } from "@/components/size-comparison";
 import { getApp, getAppIds } from "@/lib/apps";
 import { type Entry, valueLabel } from "@/lib/catalogue";
 import { getEntries } from "@/lib/entries";
+import { pageMetadata } from "@/lib/metadata";
 import { METHODOLOGY_URL, REPOSITORY_URL } from "@/lib/site";
 import { compareSizes } from "@/lib/sizes";
 import type { InstallMethod } from "@/lib/types";
@@ -22,11 +23,12 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/apps/[id]">): Promise<Metadata> {
   const app = getApp((await params).id);
-  return {
+  return pageMetadata({
     title: app.name,
     description: app.description,
-    openGraph: { title: app.name, description: app.description },
-  };
+    path: `/apps/${app.id}/`,
+    preview: app.id,
+  });
 }
 
 export default async function AppPage({ params }: PageProps<"/apps/[id]">) {

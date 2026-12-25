@@ -1,8 +1,10 @@
-/** The dusk landscape behind the first panel of the home page. */
-export function Hills({ className }: { className?: string }) {
+import type { SVGProps } from "react";
+
+/** The dusk landscape behind the first panel of the home page and its preview image. */
+export function Hills(props: SVGProps<SVGSVGElement>) {
   return (
     <svg
-      className={className}
+      {...props}
       viewBox="0 0 1440 500"
       preserveAspectRatio="xMidYMax slice"
       aria-hidden="true"

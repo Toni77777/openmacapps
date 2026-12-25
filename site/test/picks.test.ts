@@ -3,7 +3,7 @@ import { test } from "node:test";
 import type { Entry } from "../lib/catalogue.ts";
 import { CATEGORIES } from "../lib/categories.ts";
 import { appGlyph } from "../lib/glyphs.ts";
-import { findAlternatives, SMALL_MENU_BAR_APPS } from "../lib/picks.ts";
+import { findAlternatives, findPopular, SMALL_MENU_BAR_APPS } from "../lib/picks.ts";
 
 function entry(id: string, values: Partial<Entry> = {}): Entry {
   return {
@@ -53,4 +53,20 @@ test("an app without its own icon gets the icon of its category", () => {
   assert.equal(glyph, CATEGORIES.notes.glyph);
   assert.equal(Number.isInteger(tone), true);
   assert.deepEqual(appGlyph("constructor", "notes"), [glyph, tone]);
+});
+
+test("lists popular apps only when their release was inspected", () => {
+  const popular = findPopular(
+    [
+      entry("unchecked"),
+      entry("first", { sizeBytes: 5_000_000 }),
+      entry("second", { sizeBytes: 6_000_000 }),
+      entry("third", { sizeBytes: 7_000_000 }),
+    ],
+    2,
+  );
+  assert.deepEqual(
+    popular.map(({ id }) => id),
+    ["first", "second"],
+  );
 });

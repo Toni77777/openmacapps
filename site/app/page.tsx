@@ -1,17 +1,28 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { AppIcon } from "@/components/app-icon";
 import { AppList } from "@/components/app-list";
 import { Hills } from "@/components/hills";
 import type { Entry } from "@/lib/catalogue";
 import { getEntries } from "@/lib/entries";
-import { type Alternative, findAlternatives, SMALL_MENU_BAR_APPS } from "@/lib/picks";
+import { pageMetadata } from "@/lib/metadata";
+import { type Alternative, findAlternatives, findPopular, SMALL_MENU_BAR_APPS } from "@/lib/picks";
+import { SITE_DESCRIPTION, SITE_NAME } from "@/lib/site";
 import styles from "./page.module.css";
 
 const LISTED_APPS = 6;
 const LISTED_ALTERNATIVES = 8;
 
+const title = `${SITE_NAME}: open source Mac apps`;
+
+export const metadata: Metadata = {
+  ...pageMetadata({ title, description: SITE_DESCRIPTION, path: "/" }),
+  title: { absolute: title },
+};
+
 export default function HomePage() {
   const entries = getEntries();
+  const inspected = entries.filter(({ sizeBytes }) => sizeBytes !== null).length;
   const featured = SMALL_MENU_BAR_APPS;
   const featuredEntries = entries.filter(featured.includes);
   const screenshots = entries.filter(
@@ -21,9 +32,10 @@ export default function HomePage() {
   return (
     <>
       <div className={styles.intro}>
-        <h1>Open source Mac apps, with the facts checked</h1>
+        <h1>Open source apps for your Mac</h1>
         <p>
-          See what an app is built with, how big it is and whether it is still maintained.
+          See which ones are still maintained, what they are built with and how big they are. We
+          have looked inside {inspected} of {entries.length} so far.
         </p>
       </div>
 
@@ -58,8 +70,8 @@ export default function HomePage() {
       </section>
 
       <section className={styles.section}>
-        <h2>All apps</h2>
-        <AppList entries={entries.slice(0, LISTED_APPS)} />
+        <h2>Popular apps</h2>
+        <AppList entries={findPopular(entries, LISTED_APPS)} />
         <Link href="/apps/" className={styles.all}>
           See all {entries.length} apps
         </Link>

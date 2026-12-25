@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { type Entry, NO_BUILD, UNCHECKED, valueLabel } from "@/lib/catalogue";
+import { builtWithLabel, type Entry, UNCHECKED, valueLabel } from "@/lib/catalogue";
 import { formatSize } from "@/lib/format";
 import { AppIcon } from "./app-icon";
 import styles from "./app-list.module.css";
@@ -35,12 +35,9 @@ function Facts({ entry }: { entry: Entry }) {
   const warning = entry.status === "slow" || entry.status === "abandoned";
   if (!isChecked && !warning) return null;
 
-  const hasFramework = entry.runtime !== "native" && entry.runtime !== NO_BUILD;
-  const builtWith = (hasFramework && entry.framework) || valueLabel("runtime", entry.runtime);
-
   return (
     <p className={styles.facts}>
-      {isChecked && <span>{builtWith}</span>}
+      {isChecked && <span>{builtWithLabel(entry)}</span>}
       {entry.sizeBytes !== null && <span>{formatSize(entry.sizeBytes)}</span>}
       {warning && (
         <span>

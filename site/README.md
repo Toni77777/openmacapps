@@ -21,6 +21,8 @@ npm test
 
 App icons are drawn from [Lucide](https://lucide.dev) glyphs, not taken from the apps. `lib/glyphs.ts` picks the glyph for each app; an app without an entry gets the glyph of its category. The cover of an app page takes its colours from the same glyph entry. Categories, with their labels and glyphs, are listed in `lib/categories.ts`, and the panels on the home page in `lib/picks.ts`.
 
+The build draws a preview picture for shared links of the home page and of every app in `app/previews`, and lists the pages for search engines in `sitemap.xml`. Both need the full address of the site, which is `SITE_URL` in `lib/site.ts`.
+
 Set `BASE_PATH` when the site is not served from the root of a domain, for example `BASE_PATH=/openmacapps`.
 
 ## Deployment

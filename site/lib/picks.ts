@@ -23,6 +23,11 @@ export const SMALL_MENU_BAR_APPS: Collection = {
 
 export const COLLECTIONS = [SMALL_MENU_BAR_APPS];
 
+/** The most popular apps whose release was inspected, so that a short list shows real facts. */
+export function findPopular(entries: Entry[], limit: number): Entry[] {
+  return entries.filter(({ sizeBytes }) => sizeBytes !== null).slice(0, limit);
+}
+
 export interface Alternative {
   /** The closed source product. */
   product: string;
