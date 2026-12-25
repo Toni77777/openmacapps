@@ -3,6 +3,8 @@ description: Mixes music live as DJ software, with support for DJ controllers.
 category: audio
 subcategory: making-music
 repository: https://github.com/mixxxdj/mixxx
+license: GPL-2.0
+license_url: https://github.com/mixxxdj/mixxx/blob/d7148f6ed987b4fbf970c4dd9990a689a6d99db0/LICENSE
 install:
   - method: homebrew
     cask: mixxx

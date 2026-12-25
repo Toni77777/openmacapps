@@ -3,6 +3,8 @@ description: Takes screenshots, records the screen and edits both.
 category: screenshots
 subcategory: screenshots
 repository: https://github.com/KartikLabhshetwar/better-shot
+license: BSD-3-Clause AND AGPL-3.0
+license_url: https://github.com/KartikLabhshetwar/better-shot/blob/0e005e9ce4bcf0c35f6672367e659039bbb85f90/LICENSE
 install:
   - method: homebrew
     cask: bettershot

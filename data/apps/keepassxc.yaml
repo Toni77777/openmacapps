@@ -3,6 +3,8 @@ description: Stores passwords in an encrypted file on the device.
 category: security
 subcategory: passwords
 repository: https://github.com/keepassxreboot/keepassxc
+license: GPL-2.0 OR GPL-3.0
+license_url: https://github.com/keepassxreboot/keepassxc/blob/2413eacab4915fedc98ea90e58400374bcb70429/COPYING
 install:
   - method: homebrew
     cask: keepassxc

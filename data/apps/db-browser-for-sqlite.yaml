@@ -3,6 +3,8 @@ description: Creates, searches and edits SQLite database files.
 category: developer
 subcategory: databases
 repository: https://github.com/sqlitebrowser/sqlitebrowser
+license: MPL-2.0 OR GPL-3.0
+license_url: https://github.com/sqlitebrowser/sqlitebrowser/blob/07f6b3a3385bbcee1c80d21ab9de486560f345b1/LICENSE
 install:
   - method: homebrew
     cask: db-browser-for-sqlite

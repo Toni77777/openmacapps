@@ -4,6 +4,8 @@ category: tasks
 subcategory: calendar-clock
 menu_bar: true
 repository: https://github.com/n0shake/clocker
+license: MIT
+license_url: https://github.com/n0shake/clocker/blob/0d8dd53fd6bec1fd785f55cc5b10945fb1468e29/Readme.md
 install:
   - method: homebrew
     cask: clocker

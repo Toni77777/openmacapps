@@ -3,6 +3,8 @@ description: Adds subtitles, chapters and metadata to MP4 files.
 category: video
 subcategory: subtitles
 repository: https://github.com/SublerApp/Subler
+license: GPL-2.0
+license_url: https://github.com/SublerApp/Subler/blob/e259aeb5568f4646900162e7927965a5ef4cde70/LICENSE
 install:
   - method: homebrew
     cask: subler

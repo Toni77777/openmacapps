@@ -3,6 +3,8 @@ description: Makes music with code, live or in lessons.
 category: audio
 subcategory: making-music
 repository: https://github.com/sonic-pi-net/sonic-pi
+license: AGPL-3.0
+license_url: https://github.com/sonic-pi-net/sonic-pi/blob/68a38d07b8bd7e261e05649228f365635641b55c/LICENSE.md
 install:
   - method: homebrew
     cask: sonic-pi

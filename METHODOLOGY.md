@@ -6,7 +6,7 @@ This page explains where each fact in the catalogue comes from and what it does 
 
 | Section of an app file | Written by | Contents |
 |---|---|---|
-| Top-level fields | People, through pull requests | Name, description, category, subcategory, whether it is a menu bar app, repository, install methods, products it is an alternative to |
+| Top-level fields | People, through pull requests | Name, description, category, subcategory, whether it is a menu bar app, repository, license if GitHub can't identify it, install methods, products it is an alternative to |
 | `screenshots` | A script that a person runs after checking the license | Images copied from the app's repository, with their license |
 | `github` | A script that reads the GitHub API | License, stars, language, last commit, last release, project status |
 | `bundle` | A script that reads the app's latest release | Native or Electron, framework, size, Apple Silicon support, minimum macOS |
@@ -15,7 +15,9 @@ This page explains where each fact in the catalogue comes from and what it does 
 
 ## License and closed source parts
 
-An app is listed only if its license is clear and its ready-made builds have no closed source parts. A person checks this from what the project and package maintainers say. An app stays out while either point is in doubt, for example when a project doesn't say which of its paid features are in the build. No script compares a build with its source code, so a closed part that nobody has written about can be missed. If you know of one, open a [Wrong data](https://github.com/Toni77777/openmacapps/issues/new?template=wrong-data.yml) issue.
+An app is listed only if its license is clear and its ready-made builds have no closed source parts. A person checks this from what the project and package maintainers say. An app stays out while either point is in doubt, for example when a project doesn't say which of its paid features are in the build. The license is the one that the project names for its source code. Logos, icons and other artwork in an app can have other terms. If GitHub can't identify the license, a person reads it in the repository, and the app page links to the file at the commit that was read. This is not repeated for every release, so a later change of the license can be missed.
+
+No script compares a build with its source code, so a closed part that nobody has written about can be missed. If you know of one, open a [Wrong data](https://github.com/Toni77777/openmacapps/issues/new?template=wrong-data.yml) issue.
 
 ## Alternatives
 
@@ -31,7 +33,7 @@ A [scheduled workflow](.github/workflows/github-metadata.yml) refreshes this sec
 
 | Field | Meaning |
 |---|---|
-| `license` | The SPDX id that GitHub detects. `null` if there is no license file or GitHub can't identify it, so `null` does not prove that a project has no license. Whether the license is OSI-approved is checked by a person when the app is added |
+| `license` | The SPDX id that GitHub detects. `null` if there is no license file or GitHub can't identify it, so `null` does not prove that a project has no license. The site then shows the license that [a person has read](#license-and-closed-source-parts). Whether the license is OSI-approved is checked by a person when the app is added |
 | `stars` | Number of stars |
 | `language` | The main language GitHub reports for the repository. It is not always the language of the Mac app, especially in cross-platform projects |
 | `last_commit_at` | Date of the latest commit on the default branch. Work on other branches does not count |

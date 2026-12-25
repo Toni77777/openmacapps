@@ -3,6 +3,8 @@ description: Converts video files and discs to modern formats.
 category: video
 subcategory: conversion
 repository: https://github.com/HandBrake/HandBrake
+license: GPL-2.0
+license_url: https://github.com/HandBrake/HandBrake/blob/6b5c0a13ce5d541e916a92340b7d2d1fc7e0de7c/LICENSE
 install:
   - method: homebrew
     cask: handbrake-app

@@ -55,6 +55,17 @@
       "type": "string",
       "pattern": "^https://github\\.com/[A-Za-z0-9-]+/[A-Za-z0-9._-]+(?<!\\.git)$"
     },
+    "license": {
+      "description": "License of the source code. Only for an app whose license GitHub can't identify. SPDX ids as GitHub writes them, without -only or -or-later. OR: users can choose. AND: parts of the app have different licenses.",
+      "type": "string",
+      "pattern": "^(?!.*-(only|or-later)\\b)[A-Za-z0-9.+-]+( (AND|OR) [A-Za-z0-9.+-]+)*$"
+    },
+    "license_url": {
+      "description": "Where the project states that license, at the commit that was read.",
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://github\\.com/.+/blob/[0-9a-f]{40}/.+$"
+    },
     "install": {
       "description": "Every supported way to install the app, best one first.",
       "type": "array",
@@ -77,6 +88,7 @@
       "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/bundle" }]
     }
   },
+  "dependentRequired": { "license": ["license_url"], "license_url": ["license"] },
   "if": {
     "properties": {
       "install": { "items": { "properties": { "method": { "const": "source" } } } }

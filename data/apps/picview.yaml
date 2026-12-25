@@ -3,6 +3,8 @@ description: Views images, including images inside archives and comic books.
 category: photo
 subcategory: viewing
 repository: https://github.com/Ruben2776/PicView
+license: GPL-3.0
+license_url: https://github.com/Ruben2776/PicView/blob/66737b60ac702e1b963ed111079b2e80b5f3500e/LICENSE.txt
 install:
   - method: homebrew
     cask: picview

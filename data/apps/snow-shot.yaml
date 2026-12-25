@@ -3,6 +3,8 @@ description: Takes scrolling screenshots, annotates them, recognises text and re
 category: screenshots
 subcategory: screenshots
 repository: https://github.com/mg-chao/snow-shot
+license: GPL-3.0
+license_url: https://github.com/mg-chao/snow-shot/blob/86a7bb1da032a00798076139bca25d6513585fb2/LICENSE.md
 install:
   - method: homebrew
     cask: mg-chao/tap/snow-shot

@@ -3,6 +3,8 @@ description: Native password manager for KeePass files.
 category: security
 subcategory: passwords
 repository: https://github.com/MacPass/MacPass
+license: GPL-3.0
+license_url: https://github.com/MacPass/MacPass/blob/98cc411ac524bbb6f171775e06ca55c9e577f4cc/LICENSE.txt
 install:
   - method: homebrew
     cask: macpass

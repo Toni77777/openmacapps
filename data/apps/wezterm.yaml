@@ -3,6 +3,8 @@ description: Terminal and multiplexer that is configured in Lua.
 category: developer
 subcategory: terminals
 repository: https://github.com/wezterm/wezterm
+license: MIT
+license_url: https://github.com/wezterm/wezterm/blob/5bd1a6af071cb65279e1bd0bd2aa2b455adb0050/LICENSE.md
 install:
   - method: homebrew
     cask: wezterm

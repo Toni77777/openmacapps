@@ -3,6 +3,8 @@ description: Writes, plays and prints sheet music.
 category: audio
 subcategory: making-music
 repository: https://github.com/musescore/MuseScore
+license: GPL-3.0
+license_url: https://github.com/musescore/MuseScore/blob/ecad6616301e7d31c7fecf120b1e018ee06b4256/LICENSE.txt
 install:
   - method: homebrew
     cask: musescore

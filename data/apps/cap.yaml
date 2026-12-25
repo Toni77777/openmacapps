@@ -3,6 +3,8 @@ description: Records the screen, edits the recording and shares it with a link.
 category: screenshots
 subcategory: screen-recording
 repository: https://github.com/CapSoftware/Cap
+license: AGPL-3.0
+license_url: https://github.com/CapSoftware/Cap/blob/5a559277135936d1ca89a613e4b799fe0c282101/LICENSE
 install:
   - method: homebrew
     cask: cap

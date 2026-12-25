@@ -3,6 +3,8 @@ description: Edits plain text and code in a native Mac interface.
 category: developer
 subcategory: code-editors
 repository: https://github.com/coteditor/CotEditor
+license: Apache-2.0
+license_url: https://github.com/coteditor/CotEditor/blob/8f8aa26f095f22ed9552f2515426f21020f0d22b/LICENSE
 install:
   - method: homebrew
     cask: coteditor

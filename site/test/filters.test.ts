@@ -65,3 +65,14 @@ test("ignores a facet that the page does not offer", () => {
   const filters = parseFilters("?category=tasks&license=MIT", options, ["license", "status"]);
   assert.deepEqual(filters, { ...NO_FILTERS, license: ["MIT"] });
 });
+
+test("finds an app with two licenses by either of them", () => {
+  const dual = [...entries, makeEntry("Delta", { license: "GPL-3.0 OR MPL-2.0" })];
+  const find = (license: string) =>
+    filterEntries(dual, { ...NO_FILTERS, license: [license] }).map(({ id }) => id);
+  assert.deepEqual(find("GPL-3.0"), ["Gamma", "Delta"]);
+  assert.deepEqual(find("MPL-2.0"), ["Delta"]);
+  assert.equal(countValues(dual, NO_FILTERS, "license").get("GPL-3.0"), 2);
+  const offered = facetOptions(dual).license.map(({ value }) => value);
+  assert.deepEqual(offered, ["GPL-3.0", "MIT", "MPL-2.0", "unknown"]);
+});

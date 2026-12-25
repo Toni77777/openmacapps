@@ -3,6 +3,8 @@ description: Creates, times and styles subtitles.
 category: video
 subcategory: subtitles
 repository: https://github.com/TypesettingTools/Aegisub
+license: BSD-3-Clause
+license_url: https://github.com/TypesettingTools/Aegisub/blob/b8896988512daa1cc4577182c9d1732afbf0d628/LICENCE
 install:
   - method: homebrew
     cask: aegisub

@@ -3,6 +3,8 @@ description: Turns speech into text in any app.
 category: audio
 subcategory: speech-to-text
 repository: https://github.com/Beingpax/VoiceInk
+license: GPL-3.0
+license_url: https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md
 install:
   - method: homebrew
     cask: voiceink

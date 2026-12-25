@@ -3,6 +3,8 @@ description: Writes Raspberry Pi systems to SD cards and USB drives.
 category: utilities
 subcategory: virtual-machines
 repository: https://github.com/raspberrypi/rpi-imager
+license: Apache-2.0
+license_url: https://github.com/raspberrypi/rpi-imager/blob/59702384339f6096b9b84c98935384564a705fd1/license.txt
 install:
   - method: homebrew
     cask: raspberry-pi-imager

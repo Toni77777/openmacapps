@@ -172,7 +172,6 @@ const APP_GLYPHS: Record<string, AppGlyph> = {
   minisim: ["smartphone", 0],
   mixxx: ["disc-2", 2],
   monitorcontrol: ["sun", 6],
-  motrix: ["cloud-download", 11],
   mountmate: ["hard-drive", 11],
   "mullvad-vpn": ["shield-ellipsis", 13],
   musescore: ["music-4", 0],

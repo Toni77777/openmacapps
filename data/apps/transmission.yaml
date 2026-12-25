@@ -3,6 +3,8 @@ description: Downloads and shares files over BitTorrent.
 category: files
 subcategory: downloads
 repository: https://github.com/transmission/transmission
+license: GPL-2.0 OR GPL-3.0
+license_url: https://github.com/transmission/transmission/blob/4c99ee734cd91797f003b66efc371c7e5915ece2/COPYING
 install:
   - method: homebrew
     cask: transmission

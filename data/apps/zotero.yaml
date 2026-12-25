@@ -3,6 +3,8 @@ description: Collects, organises and cites research sources.
 category: documents
 subcategory: writing
 repository: https://github.com/zotero/zotero
+license: AGPL-3.0
+license_url: https://github.com/zotero/zotero/blob/d2eb57063907a3dcbaba0f507463989e38339617/COPYING
 install:
   - method: homebrew
     cask: zotero

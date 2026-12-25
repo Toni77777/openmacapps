@@ -30,6 +30,7 @@ test("tells apart facts that are missing, unknown and not applicable", () => {
     status: "active" as const,
   };
   assert.equal(toEntry({ ...app, github }).license, "unknown");
+  assert.equal(toEntry({ ...app, github, license: "GPL-3.0" }).license, "GPL-3.0");
 });
 
 test("sorts by stars, then by name, with missing data last", () => {

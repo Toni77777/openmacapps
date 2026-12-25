@@ -3,6 +3,8 @@ description: Records and edits audio on several tracks.
 category: audio
 subcategory: making-music
 repository: https://github.com/audacity/audacity
+license: GPL-3.0
+license_url: https://github.com/audacity/audacity/blob/f29cf3d9220dcf8fd053c54064fdd70976bc57d9/LICENSE.txt
 install:
   - method: homebrew
     cask: audacity

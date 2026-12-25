@@ -1,5 +1,5 @@
 import type { Entry } from "./entry.ts";
-import { type Facet, FACETS, type Option, valueLabel } from "./facets.ts";
+import { type Facet, FACETS, facetValues, type Option, valueLabel } from "./facets.ts";
 
 export type Filters = { query: string } & Record<Facet, string[]>;
 
@@ -26,7 +26,11 @@ export function filterEntries(entries: readonly Entry[], filters: Filters): Entr
   return entries.filter(
     (entry) =>
       matchesQuery(entry, filters.query) &&
-      FACETS.every((facet) => filters[facet].length === 0 || filters[facet].includes(entry[facet])),
+      FACETS.every(
+        (facet) =>
+          filters[facet].length === 0 ||
+          facetValues(entry, facet).some((value) => filters[facet].includes(value)),
+      ),
   );
 }
 
@@ -34,7 +38,7 @@ export function filterEntries(entries: readonly Entry[], filters: Filters): Entr
 export function countValues(entries: readonly Entry[], filters: Filters, facet: Facet): Map<string, number> {
   const counts = new Map<string, number>();
   for (const entry of filterEntries(entries, { ...filters, [facet]: [] })) {
-    counts.set(entry[facet], (counts.get(entry[facet]) ?? 0) + 1);
+    for (const value of facetValues(entry, facet)) counts.set(value, (counts.get(value) ?? 0) + 1);
   }
   return counts;
 }
