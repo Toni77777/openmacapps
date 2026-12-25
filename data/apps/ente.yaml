@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-23T09:35:15Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:13:21Z"
+  release_tag: 2.0.0
+  source_url: https://github.com/ente-io/photos-desktop/releases/download/v2.0.0/ente-2.0.0-universal.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 721079173
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.3"

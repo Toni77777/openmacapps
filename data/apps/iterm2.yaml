@@ -17,3 +17,14 @@ github:
   last_release: null
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:15:53Z"
+  release_tag: 3.7.10
+  source_url: https://iterm2.com/downloads/stable/iTerm2-3_7_10.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 286342922
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

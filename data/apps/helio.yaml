@@ -25,3 +25,14 @@ screenshots:
     - path: Docs/images/screen-v3.png
       width: 1024
       height: 650
+bundle:
+  checked_at: "2026-12-25T01:15:46Z"
+  release_tag: "3.18"
+  source_url: https://ci.helio.fm/helio-3.18.dmg
+  runtime: other
+  framework: null
+  size_bytes: 15079150
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

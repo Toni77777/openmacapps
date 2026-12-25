@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-20T17:50:42Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:17:43Z"
+  release_tag: 7.4.1
+  source_url: https://github.com/Ranchero-Software/NetNewsWire/releases/download/mac-7.4.1/NetNewsWire7.4.1.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 25075926
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "15.0"

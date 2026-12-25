@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-22T17:19:37Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:17:11Z"
+  release_tag: 2.6.1
+  source_url: https://downloads.mixxx.org/releases/2.6.1/mixxx-2.6.1-macosarm.dmg
+  runtime: native
+  framework: AppKit
+  size_bytes: 220979917
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

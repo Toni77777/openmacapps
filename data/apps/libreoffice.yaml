@@ -17,3 +17,14 @@ github:
   last_release: null
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:16:56Z"
+  release_tag: 26.8.4
+  source_url: https://download.documentfoundation.org/libreoffice/stable/26.8.4/mac/aarch64/LibreOffice_26.8.4_MacOS_aarch64.dmg
+  runtime: other
+  framework: null
+  size_bytes: 806133898
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: 11.0.0

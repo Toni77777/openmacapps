@@ -17,3 +17,14 @@ github:
   last_release: null
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:12:58Z"
+  release_tag: "4098"
+  source_url: https://cogcdn.cog.losno.co/Cog-35feb9726.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 142497256
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

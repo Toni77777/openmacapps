@@ -26,3 +26,14 @@ screenshots:
     - path: docs/screencaps/sigil.png
       width: 1400
       height: 975
+bundle:
+  checked_at: "2026-12-25T01:19:16Z"
+  release_tag: 2.8.7
+  source_url: https://github.com/Sigil-Ebook/Sigil/releases/download/2.8.7/Sigil.app-2.8.7-Mac-arm64.txz
+  runtime: other
+  framework: Qt
+  size_bytes: 556326190
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

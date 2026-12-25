@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-17T19:11:07Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:17:05Z"
+  release_tag: "26.12"
+  source_url: https://mediaarea.net/download/binary/mediainfo-gui/26.12/MediaInfo_GUI_26.12_Mac.dmg
+  runtime: other
+  framework: wxWidgets
+  size_bytes: 34709134
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.10"

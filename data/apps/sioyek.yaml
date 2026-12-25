@@ -18,3 +18,13 @@ github:
     published_at: "2022-12-16T16:29:08Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:19:23Z"
+  release_tag: v2.0.0
+  source_url: https://github.com/ahrm/sioyek/releases/download/v2.0.0/sioyek-release-mac.zip
+  runtime: other
+  framework: Qt
+  size_bytes: 68608882
+  architectures:
+    - x86_64
+  min_macos: "10.15"

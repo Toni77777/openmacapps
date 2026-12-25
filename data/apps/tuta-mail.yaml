@@ -27,3 +27,14 @@ screenshots:
     - path: integrations/nextcloud/tutamail/screenshots/screenshot-2.png
       width: 1400
       height: 788
+bundle:
+  checked_at: "2026-12-25T01:20:14Z"
+  release_tag: 377.261215.0
+  source_url: https://app.tuta.com/desktop/tutanota-desktop-mac.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 652891543
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

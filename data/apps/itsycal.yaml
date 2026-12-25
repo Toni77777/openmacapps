@@ -18,3 +18,14 @@ github:
   last_release: null
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:15:54Z"
+  release_tag: 0.29.0
+  source_url: https://itsycal.s3.amazonaws.com/Itsycal-0.29.0.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 3721935
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "27.0"

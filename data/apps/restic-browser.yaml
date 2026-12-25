@@ -19,3 +19,14 @@ github:
     published_at: "2025-10-14T09:05:09Z"
   archived: false
   status: slow
+bundle:
+  checked_at: "2026-12-25T01:18:30Z"
+  release_tag: v0.3.3
+  source_url: https://github.com/emuell/restic-browser/releases/download/v0.3.3/Restic-Browser-v0.3.3-macOS.zip
+  runtime: other
+  framework: Tauri
+  size_bytes: 25577333
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

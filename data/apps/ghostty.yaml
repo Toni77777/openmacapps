@@ -17,3 +17,14 @@ github:
   last_release: null
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:15:32Z"
+  release_tag: 1.4.0
+  source_url: https://release.files.ghostty.org/1.4.0/Ghostty.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 67299065
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"
