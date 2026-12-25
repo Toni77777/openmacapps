@@ -1,4 +1,4 @@
-import type { Entry } from "./catalogue.ts";
+import type { Entry } from "./entry.ts";
 
 /** A hand-written theme whose apps follow from the checked facts. */
 export interface Collection {
@@ -24,7 +24,7 @@ export const SMALL_MENU_BAR_APPS: Collection = {
 export const COLLECTIONS = [SMALL_MENU_BAR_APPS];
 
 /** The most popular apps whose release was inspected, so that a short list shows real facts. */
-export function findPopular(entries: Entry[], limit: number): Entry[] {
+export function findPopular(entries: readonly Entry[], limit: number): Entry[] {
   return entries.filter(({ sizeBytes }) => sizeBytes !== null).slice(0, limit);
 }
 
@@ -37,7 +37,7 @@ export interface Alternative {
 }
 
 /** Closed source products that something in the catalogue is an alternative to, by name. */
-export function findAlternatives(entries: Entry[]): Alternative[] {
+export function findAlternatives(entries: readonly Entry[]): Alternative[] {
   const byProduct = new Map<string, Alternative>();
   for (const entry of entries) {
     for (const product of entry.alternativeTo) {

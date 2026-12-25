@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { Entry } from "@/lib/catalogue";
+import type { Entry } from "@/lib/entry";
 import { appGlyph } from "@/lib/glyphs";
 import { isDarkIcon } from "@/lib/icons";
 import { ICONS_URL } from "@/lib/site";

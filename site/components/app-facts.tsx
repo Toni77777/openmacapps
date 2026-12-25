@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { valueLabel } from "@/lib/catalogue";
+import { valueLabel } from "@/lib/facets";
 import { formatDate, formatInteger, formatSize } from "@/lib/format";
 import type { App, BundleFacts, GitHubFacts } from "@/lib/types";
 import styles from "./app-facts.module.css";

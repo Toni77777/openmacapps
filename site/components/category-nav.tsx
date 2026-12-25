@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
+import { isSamePath } from "@/lib/routes";
 import { Glyph } from "./glyph";
 import styles from "./sidebar.module.css";
 
@@ -14,10 +15,8 @@ export interface NavItem {
   count?: number;
 }
 
-const withoutSlash = (path: string) => path.replace(/\/$/, "");
-
 export function CategoryNav({ items }: { items: NavItem[] }) {
-  const pathname = withoutSlash(usePathname());
+  const pathname = usePathname();
   const list = useRef<HTMLUListElement>(null);
 
   // On phones the categories are a row that scrolls sideways, so bring the open one into view.
@@ -37,7 +36,7 @@ export function CategoryNav({ items }: { items: NavItem[] }) {
             <Link
               href={href}
               className={styles.item}
-              aria-current={withoutSlash(href) === pathname ? "page" : undefined}
+              aria-current={isSamePath(href, pathname) ? "page" : undefined}
             >
               <Glyph name={glyph} />
               <span className={styles.label}>{label}</span>

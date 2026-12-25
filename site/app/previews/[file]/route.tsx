@@ -4,7 +4,8 @@ import { ImageResponse } from "next/og";
 import type { ReactNode } from "react";
 import { Hills } from "@/components/hills";
 import { getApp, getAppIds } from "@/lib/apps";
-import { builtWithLabel, toEntry, UNCHECKED, UNKNOWN } from "@/lib/catalogue";
+import { toEntry, UNCHECKED, UNKNOWN } from "@/lib/entry";
+import { builtWithLabel } from "@/lib/facets";
 import { formatSize } from "@/lib/format";
 import { PREVIEW_SIZE, SITE_NAME } from "@/lib/site";
 

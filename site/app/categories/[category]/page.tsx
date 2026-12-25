@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Catalogue } from "@/components/catalogue";
 import { PageHeading } from "@/components/page-heading";
-import { FACETS, valueLabel } from "@/lib/catalogue";
 import { CATEGORY_IDS } from "@/lib/categories";
 import { getEntries } from "@/lib/entries";
+import { FACETS, valueLabel } from "@/lib/facets";
 import { pageMetadata } from "@/lib/metadata";
+import { categoryPath } from "@/lib/routes";
 import { getSubcategories } from "@/lib/subcategories";
 
 const OTHER_FACETS = FACETS.filter((facet) => facet !== "category");
@@ -24,7 +25,7 @@ export async function generateMetadata({
   return pageMetadata({
     title: label,
     description: `Open source Mac apps in the category “${label}”.`,
-    path: `/categories/${category}/`,
+    path: categoryPath(category),
   });
 }
 

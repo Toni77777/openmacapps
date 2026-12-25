@@ -16,7 +16,8 @@ npm test
 |---|---|
 | `app` | Pages and global styles |
 | `components` | Interface parts |
-| `lib` | Reading app files, search, filters and formatting |
+| `lib` | Everything that is not interface: reading app files, the facts that lists show (`entry.ts`), filters, addresses and formatting |
+| `test`, `testing` | Tests, and the made-up apps that they use |
 | `public/icons` | Icons of the apps, each with its license. [How to add them](../CONTRIBUTING.md#add-an-icon) |
 | `public/screenshots` | Screenshots of the apps, each with its license. [How to add them](../CONTRIBUTING.md#add-screenshots) |
 

@@ -1,0 +1,68 @@
+import type { Entry } from "./entry.ts";
+import { type Facet, FACETS, type Option, valueLabel } from "./facets.ts";
+
+export type Filters = { query: string } & Record<Facet, string[]>;
+
+export const NO_FILTERS: Filters = { query: "", category: [], runtime: [], license: [], status: [] };
+
+function matchesQuery(entry: Entry, query: string): boolean {
+  const text = [
+    entry.name,
+    entry.description,
+    entry.framework ?? "",
+    valueLabel("category", entry.category),
+    ...entry.alternativeTo,
+  ]
+    .join("\n")
+    .toLowerCase();
+  return query
+    .toLowerCase()
+    .split(/\s+/)
+    .every((word) => text.includes(word));
+}
+
+/** Choices within a facet widen the result, different facets narrow it. */
+export function filterEntries(entries: readonly Entry[], filters: Filters): Entry[] {
+  return entries.filter(
+    (entry) =>
+      matchesQuery(entry, filters.query) &&
+      FACETS.every((facet) => filters[facet].length === 0 || filters[facet].includes(entry[facet])),
+  );
+}
+
+/** How many apps each choice of a facet would show, given the search and the other facets. */
+export function countValues(entries: readonly Entry[], filters: Filters, facet: Facet): Map<string, number> {
+  const counts = new Map<string, number>();
+  for (const entry of filterEntries(entries, { ...filters, [facet]: [] })) {
+    counts.set(entry[facet], (counts.get(entry[facet]) ?? 0) + 1);
+  }
+  return counts;
+}
+
+/** Reads filters from a query string. Values that are not on offer are ignored. */
+export function parseFilters(search: string, options: Record<Facet, Option[]>): Filters {
+  const params = new URLSearchParams(search);
+  const read = (facet: Facet) => {
+    const requested = params.getAll(facet);
+    return options[facet].map((option) => option.value).filter((value) => requested.includes(value));
+  };
+  return {
+    query: params.get("q") ?? "",
+    category: read("category"),
+    runtime: read("runtime"),
+    license: read("license"),
+    status: read("status"),
+  };
+}
+
+/** Returns "" or a query string that starts with "?". */
+export function serializeFilters(filters: Filters): string {
+  const params = new URLSearchParams();
+  const query = filters.query.trim();
+  if (query) params.set("q", query);
+  for (const facet of FACETS) {
+    for (const value of filters[facet]) params.append(facet, value);
+  }
+  const search = params.toString();
+  return search && `?${search}`;
+}

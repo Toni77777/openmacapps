@@ -1,20 +1,10 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { type Entry, toEntry } from "../lib/catalogue.ts";
 import { compareSizes } from "../lib/sizes.ts";
+import { makeEntry } from "../testing/make-entry.ts";
 
-function entry(id: string, sizeBytes: number | null, subcategory = "markdown-editors"): Entry {
-  const app = toEntry({
-    id,
-    name: id.toUpperCase(),
-    description: "Does something useful.",
-    category: "notes",
-    subcategory,
-    repository: `https://github.com/example/${id}`,
-    install: [{ method: "source" }],
-  });
-  return { ...app, sizeBytes };
-}
+const entry = (id: string, sizeBytes: number | null, subcategory?: string) =>
+  makeEntry(id, { name: id.toUpperCase(), sizeBytes, ...(subcategory && { subcategory }) });
 
 test("compares an app with its subcategory, smallest first", () => {
   const entries = [entry("a", 300), entry("b", 100), entry("c", null), entry("d", 50, "other")];

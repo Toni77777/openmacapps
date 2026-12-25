@@ -5,9 +5,11 @@ import { AppFacts } from "@/components/app-facts";
 import { AppList } from "@/components/app-list";
 import { SizeComparison } from "@/components/size-comparison";
 import { getApp, getAppIds } from "@/lib/apps";
-import { type Entry, valueLabel } from "@/lib/catalogue";
 import { getEntries } from "@/lib/entries";
+import { valueLabel } from "@/lib/facets";
 import { pageMetadata } from "@/lib/metadata";
+import { relatedEntries } from "@/lib/related";
+import { appPath, categoryPath } from "@/lib/routes";
 import { METHODOLOGY_URL, REPOSITORY_URL } from "@/lib/site";
 import { compareSizes } from "@/lib/sizes";
 import type { InstallMethod } from "@/lib/types";
@@ -26,7 +28,7 @@ export async function generateMetadata({ params }: PageProps<"/apps/[id]">): Pro
   return pageMetadata({
     title: app.name,
     description: app.description,
-    path: `/apps/${app.id}/`,
+    path: appPath(app.id),
     preview: app.id,
   });
 }
@@ -34,18 +36,10 @@ export async function generateMetadata({ params }: PageProps<"/apps/[id]">): Pro
 export default async function AppPage({ params }: PageProps<"/apps/[id]">) {
   const app = getApp((await params).id);
   const category = valueLabel("category", app.category);
-  const categoryUrl = `/categories/${app.category}/`;
+  const categoryUrl = categoryPath(app.category);
   const entries = getEntries();
   const sizes = compareSizes(app.id, entries);
-  const others = entries.filter(
-    (entry) => entry.category === app.category && entry.id !== app.id,
-  );
-  // Closest first: the same subcategory, then the rest of the category.
-  const isClose = (entry: Entry) => entry.subcategory === app.subcategory;
-  const related = [...others.filter(isClose), ...others.filter((entry) => !isClose(entry))].slice(
-    0,
-    RELATED_APPS,
-  );
+  const related = relatedEntries(app, entries, RELATED_APPS);
 
   return (
     <article>
