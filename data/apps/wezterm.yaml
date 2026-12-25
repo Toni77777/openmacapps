@@ -27,3 +27,8 @@ screenshots:
     - path: docs/screenshots/two.png
       width: 1362
       height: 838
+icon:
+  commit: 5bd1a6af071cb65279e1bd0bd2aa2b455adb0050
+  path: assets/icon/terminal.png
+  license: MIT
+  credit: Wez Furlong

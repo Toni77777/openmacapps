@@ -18,3 +18,7 @@ github:
     published_at: "2025-07-26T22:28:33Z"
   archived: false
   status: active
+icon:
+  commit: b8b993a5e0433ba7fa066e68d2346cc7dd1a7a8c
+  path: dist/mac/qView.icns
+  license: GPL-3.0

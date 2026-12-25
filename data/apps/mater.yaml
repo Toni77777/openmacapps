@@ -39,3 +39,8 @@ screenshots:
     - path: screenshot.png
       width: 1288
       height: 1126
+icon:
+  commit: 87eb79d21ef672d32b4d4474ff52fd3d71f51608
+  path: app-icon.png
+  license: MIT
+  credit: Jason Long

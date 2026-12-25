@@ -17,3 +17,7 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 35feb972683cbf1ea07f924e62116faffcc4dfc3
+  path: CogAssets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: GPL-2.0

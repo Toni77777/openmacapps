@@ -19,3 +19,8 @@ github:
     published_at: "2026-09-07T16:23:40Z"
   archived: false
   status: active
+icon:
+  commit: 2abc3f06f186930f5b99df9c9e3fbe58208062b7
+  path: branding/logo.png
+  license: Apache-2.0
+  credit: Ferdium Contributors

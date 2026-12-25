@@ -19,3 +19,7 @@ github:
     published_at: "2026-08-09T15:29:05Z"
   archived: false
   status: active
+icon:
+  commit: e693a3a34e9f592657527c9796fc9543c7748392
+  path: res/appicon.png
+  license: GPL-3.0

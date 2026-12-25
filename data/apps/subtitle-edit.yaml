@@ -19,3 +19,8 @@ github:
     published_at: "2026-12-19T13:11:10Z"
   archived: false
   status: active
+icon:
+  commit: be1250fa2fa67877a2eb290c6433ff5d8f119676
+  path: src/libse/Icon.png
+  license: MIT
+  credit: Nikolaj Olsson

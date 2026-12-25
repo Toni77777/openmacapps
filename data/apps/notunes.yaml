@@ -19,3 +19,8 @@ github:
     published_at: "2024-07-08T16:15:22Z"
   archived: false
   status: abandoned
+icon:
+  commit: ee96b7befa80f65ccda05b2759c89de87cd41ac6
+  path: noTunes/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png
+  license: MIT
+  credit: Tom Taylor

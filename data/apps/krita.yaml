@@ -17,3 +17,8 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: dd8726dc78dcababb9ac6f884be5d8abd2db27a1
+  path: packaging/macos/KritaIcon.icns
+  license: GPL-3.0
+  terms_url: https://krita.org/en/posts/2013/krita-trademark-policy/

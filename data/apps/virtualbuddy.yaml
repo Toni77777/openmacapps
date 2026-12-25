@@ -30,3 +30,8 @@ screenshots:
     - path: assets/GuestApp.webp
       width: 1400
       height: 683
+icon:
+  commit: 584ca234a6e10976fcede4d02c155b2b6e409833
+  path: VirtualBuddyGuest/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x@2x.png
+  license: BSD-2-Clause
+  credit: Guilherme Rambo

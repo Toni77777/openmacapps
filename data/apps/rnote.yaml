@@ -19,3 +19,7 @@ github:
     published_at: "2026-05-01T11:07:16Z"
   archived: false
   status: active
+icon:
+  commit: 0eb3da68c800fea8c832ca666115ba15fe01b6c7
+  path: crates/rnote-ui/data/icons/scalable/apps/rnote.svg
+  license: GPL-3.0

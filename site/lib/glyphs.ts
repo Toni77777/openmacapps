@@ -19,7 +19,7 @@ const INTERFACE_GLYPHS = [
 ];
 
 /**
- * Stand-ins until the catalogue has the real icons of the apps.
+ * Icons for apps whose own icon the catalogue cannot show. The tone also colours the app page.
  * An app that is not listed here gets the icon of its category.
  */
 const APP_GLYPHS: Record<string, AppGlyph> = {

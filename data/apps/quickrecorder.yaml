@@ -40,3 +40,7 @@ screenshots:
     - path: img/preview_dark.png
       width: 1400
       height: 1197
+icon:
+  commit: e82051787f013ec2e811fcceab2d7de80e9d4dbe
+  path: QuickRecorder/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: AGPL-3.0

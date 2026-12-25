@@ -19,3 +19,8 @@ github:
     published_at: "2026-12-14T22:45:46Z"
   archived: false
   status: active
+icon:
+  commit: f7e0759dce3c1dd8587dbc7689a39c7098ab6c15
+  path: jabgui/buildres/macos/JabRef.icns
+  license: MIT
+  credit: JabRef Authors

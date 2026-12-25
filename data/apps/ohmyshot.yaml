@@ -39,3 +39,7 @@ screenshots:
     - path: Docs/assets/capture-launcher-dark.png
       width: 840
       height: 862
+icon:
+  commit: 494a31ec05ea270772baf8d0dd32f99f68354882
+  path: Tools/logo/preview/icon-light.svg
+  license: GPL-3.0

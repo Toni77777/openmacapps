@@ -19,3 +19,8 @@ github:
     published_at: "2026-12-12T13:22:09Z"
   archived: false
   status: active
+icon:
+  commit: c9c3e3fc01fbf96a835838b067a30f51787344bc
+  path: app/macos/Runner/Assets.xcassets/AppIcon.appiconset/logo-1024-mac-1024.png
+  license: Apache-2.0
+  credit: Tien Nam Do

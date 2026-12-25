@@ -30,3 +30,8 @@ screenshots:
     - path: screenshot_dark.png
       width: 1400
       height: 891
+icon:
+  commit: 3231e33afdd39691c837cdd5c50546bb53903c33
+  path: Xcodes/Resources/Assets.xcassets/AppIcon.appiconset/xcodes.app-icon1024.png
+  license: MIT
+  credit: Robots and Pencils

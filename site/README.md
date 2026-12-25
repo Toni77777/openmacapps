@@ -17,9 +17,10 @@ npm test
 | `app` | Pages and global styles |
 | `components` | Interface parts |
 | `lib` | Reading app files, search, filters and formatting |
+| `public/icons` | Icons of the apps, each with its license. [How to add them](../CONTRIBUTING.md#add-an-icon) |
 | `public/screenshots` | Screenshots of the apps, each with its license. [How to add them](../CONTRIBUTING.md#add-screenshots) |
 
-App icons are drawn from [Lucide](https://lucide.dev) glyphs, not taken from the apps. `lib/glyphs.ts` picks the glyph for each app; an app without an entry gets the glyph of its category. The cover of an app page takes its colours from the same glyph entry. Categories, with their labels and glyphs, are listed in `lib/categories.ts`, and the panels on the home page in `lib/picks.ts`.
+An app whose data file has an `icon` section is shown with its own icon. The others get one drawn from a [Lucide](https://lucide.dev) glyph: `lib/glyphs.ts` picks it, and an app without an entry gets the glyph of its category. The cover of an app page takes its colours from the same glyph entry. Categories, with their labels and glyphs, are listed in `lib/categories.ts`, and the panels on the home page in `lib/picks.ts`.
 
 The build draws a preview picture for shared links of the home page and of every app in `app/previews`, and lists the pages for search engines in `sitemap.xml`. Both need the full address of the site, which is `SITE_URL` in `lib/site.ts`.
 

@@ -42,3 +42,8 @@ screenshots:
     - path: img/store/1-tidy-menu-bar.png
       width: 1400
       height: 875
+icon:
+  commit: fd21730f2559b974615c89110e91c253b0bfa082
+  path: docs/appstore/video/assets/icon.png
+  license: MIT
+  credit: Dwarves Foundation and Console Labs

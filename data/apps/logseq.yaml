@@ -30,3 +30,7 @@ github:
     published_at: "2026-12-04T15:04:03Z"
   archived: false
   status: active
+icon:
+  commit: 637288608264a4dcbea33530b8094e57f721fcb7
+  path: resources/icons/logseq_big_sur.icns
+  license: AGPL-3.0

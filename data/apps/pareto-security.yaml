@@ -20,3 +20,7 @@ github:
     published_at: "2026-12-18T13:15:40Z"
   archived: false
   status: active
+icon:
+  commit: bb2bc842d59af089fd5dff83bd050e19ae8e0575
+  path: Pareto/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: GPL-3.0

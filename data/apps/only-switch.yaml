@@ -42,3 +42,8 @@ screenshots:
     - path: doc/images/onlyswitch-controls.png
       width: 882
       height: 1400
+icon:
+  commit: d05a8adc6e08f2616fd95eb211ee02b1afe673f3
+  path: OnlySwitch/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: MIT
+  credit: jack

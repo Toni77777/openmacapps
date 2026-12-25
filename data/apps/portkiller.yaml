@@ -39,3 +39,8 @@ screenshots:
     - path: .github/assets/macos.png
       width: 1400
       height: 1104
+icon:
+  commit: 2209b0fded4f58b8498aaf855e218a2a2b08067f
+  path: platforms/macos/Resources/AppIcon.icns
+  license: MIT
+  credit: PortKiller Contributors

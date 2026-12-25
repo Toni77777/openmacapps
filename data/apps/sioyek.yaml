@@ -18,3 +18,7 @@ github:
     published_at: "2022-12-16T16:29:08Z"
   archived: false
   status: active
+icon:
+  commit: 2f4645da091c99f3decc7563e4fea6c495ea5aeb
+  path: resources/sioyek-icon-linux.png
+  license: GPL-3.0

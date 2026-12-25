@@ -18,3 +18,7 @@ github:
     published_at: "2020-07-04T12:35:12Z"
   archived: false
   status: active
+icon:
+  commit: 1fe6e87832bfc8fd207c6442345515dd048bb7ca
+  path: cmake/apple/icon.icns
+  license: GPL-2.0

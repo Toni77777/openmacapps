@@ -37,3 +37,7 @@ screenshots:
     - path: assets/preview-studio.png
       width: 1400
       height: 902
+icon:
+  commit: 01bff4022cfd67945d59bf0891dc6ef93c772801
+  path: macshot/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: GPL-3.0

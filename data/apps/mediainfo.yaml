@@ -19,3 +19,8 @@ github:
     published_at: "2026-12-17T19:11:07Z"
   archived: false
   status: active
+icon:
+  commit: a0e04b91df4f3fc7b9294c7063974696a5ffbfb4
+  path: Source/GUI/Cocoa/mediainfo.icns
+  license: BSD-2-Clause
+  credit: MediaArea.net SARL

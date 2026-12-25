@@ -17,3 +17,7 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 8a4651e14ca53022f6a318071d08bb132fc56ce9
+  path: imageoptim/ImageOptim.icns
+  license: GPL-2.0

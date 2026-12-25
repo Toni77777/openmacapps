@@ -31,3 +31,8 @@ screenshots:
     - path: Stuff/screenshot1.jpg
       width: 1400
       height: 875
+icon:
+  commit: e184b284886929b9401e2442629a57650d3231f4
+  path: Stuff/AppIcon.png
+  license: MIT
+  credit: Sindre Sorhus and Kornel Lesiński

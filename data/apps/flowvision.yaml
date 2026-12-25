@@ -19,3 +19,7 @@ github:
     published_at: "2026-09-08T06:04:17Z"
   archived: false
   status: active
+icon:
+  commit: f3daa97b63847defa23d4319936b9a356fbc801d
+  path: FlowVision/Resources/Assets.xcassets/AppIcon.appiconset/icon.png
+  license: GPL-3.0

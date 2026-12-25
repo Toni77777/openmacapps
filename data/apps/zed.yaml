@@ -27,3 +27,9 @@ screenshots:
     - path: assets/readme/screenshot.png
       width: 1400
       height: 878
+icon:
+  commit: 51241d4560e98778bbf56a645655652b45993e96
+  path: crates/zed/resources/app-icon.png
+  license: GPL-3.0
+  credit: Zed Industries, Inc.
+  terms_url: https://zed.dev/brand

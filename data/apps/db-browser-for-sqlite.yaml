@@ -26,3 +26,7 @@ screenshots:
     - path: images/sqlitebrowser.png
       width: 950
       height: 620
+icon:
+  commit: 07f6b3a3385bbcee1c80d21ab9de486560f345b1
+  path: src/macapp.icns
+  license: GPL-3.0

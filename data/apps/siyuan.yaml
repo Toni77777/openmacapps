@@ -30,3 +30,7 @@ github:
     published_at: "2026-12-24T16:55:38Z"
   archived: false
   status: active
+icon:
+  commit: 44355b20959fb68dae34639cb940563c0486c399
+  path: app/src/assets/icon.icns
+  license: AGPL-3.0

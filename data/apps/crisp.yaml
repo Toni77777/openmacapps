@@ -42,3 +42,8 @@ screenshots:
     - path: docs/screenshot.png
       width: 614
       height: 830
+icon:
+  commit: 40733cc3fc0aaabad641a8851976be61a82b262f
+  path: Crisp/Assets.xcassets/AppIcon.appiconset/icon_1024.png
+  license: MIT
+  credit: Didrik Galteland

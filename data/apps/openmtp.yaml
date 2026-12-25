@@ -30,3 +30,8 @@ screenshots:
     - path: blobs/images/file-transfer-bluebg.jpg
       width: 1200
       height: 964
+icon:
+  commit: 5da350b69c6d0d4aed67a063498ee89c7448400a
+  path: app/app.icns
+  license: MIT
+  credit: Ganesh Rathinavel

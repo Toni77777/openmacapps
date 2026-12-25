@@ -25,3 +25,7 @@ screenshots:
     - path: .github/screenshot_lighttable.jpg
       width: 1400
       height: 817
+icon:
+  commit: 45980b69bf45617097508ffc25bb575b0199b0e1
+  path: packaging/macosx/Icons.icns
+  license: GPL-3.0

@@ -19,3 +19,8 @@ github:
     published_at: "2026-12-10T21:46:10Z"
   archived: false
   status: active
+icon:
+  commit: f3406bac93c7c24368fe5e5553060b2fbd6b3c97
+  path: syncthing/Assets.xcassets/Syncthing.appiconset/icon_512x512@2x.png
+  license: MIT
+  credit: Jerry Jacobs

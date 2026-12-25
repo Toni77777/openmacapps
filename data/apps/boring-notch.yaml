@@ -19,3 +19,7 @@ github:
     published_at: "2025-11-24T08:07:43Z"
   archived: false
   status: active
+icon:
+  commit: b7611bbf32c627a3427408fc142486900d71a23f
+  path: boringNotch/Assets.xcassets/AppIcon.appiconset/notch-stage-icon2 10.png
+  license: GPL-3.0

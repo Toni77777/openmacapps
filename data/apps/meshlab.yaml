@@ -19,3 +19,7 @@ github:
     published_at: "2025-07-22T06:48:34Z"
   archived: false
   status: active
+icon:
+  commit: 71e7b0b53cd98f520f84cb17b31bac6f1ef947cc
+  path: resources/icons/meshlab.png
+  license: GPL-3.0

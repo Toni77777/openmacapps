@@ -17,3 +17,7 @@ github:
     published_at: "2026-09-15T08:42:26Z"
   archived: false
   status: active
+icon:
+  commit: 1e0c54381f7f8663e88b82bcdfad2bd7645bcf7f
+  path: src/renderer/assets/icons/icon.icns
+  license: GPL-3.0

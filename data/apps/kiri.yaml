@@ -28,3 +28,8 @@ github:
     published_at: "2026-12-24T19:33:25Z"
   archived: false
   status: active
+icon:
+  commit: b3b5ab48e6f32a729e770ea71c57acfc7fabf40b
+  path: src-tauri/icons/icon.icns
+  license: MIT
+  credit: yuxino

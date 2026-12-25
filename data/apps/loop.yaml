@@ -19,3 +19,7 @@ github:
     published_at: "2026-01-26T05:46:24Z"
   archived: false
   status: active
+icon:
+  commit: 0a9298d2f136cac4617c0e58fe7b7133bef2b896
+  path: Loop/Assets.xcassets/App Icons/AppIcon-Classic-Rendered.imageset/appicon_1024.png
+  license: GPL-3.0

@@ -26,3 +26,7 @@ screenshots:
     - path: docs/screenshots/diff.png
       width: 1400
       height: 769
+icon:
+  commit: 1095c13b02c541aa7b412909701a9b261103f725
+  path: logo/kitty.icns
+  license: GPL-3.0

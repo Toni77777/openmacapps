@@ -19,3 +19,7 @@ github:
     published_at: "2026-12-05T08:14:24Z"
   archived: false
   status: active
+icon:
+  commit: f66634611dc81739ab3d066622f120c2c58ba110
+  path: PeaZip.ShellEx/PeaZip.Package/Assets/AppList.targetsize-256.png
+  license: LGPL-3.0

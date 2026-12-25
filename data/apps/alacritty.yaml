@@ -26,3 +26,8 @@ screenshots:
     - path: extra/promo/alacritty-readme.png
       width: 1172
       height: 631
+icon:
+  commit: 407c3980a89f5e938d0bc3facfa2222fe0af2a79
+  path: extra/osx/Alacritty.app/Contents/Resources/alacritty.icns
+  license: Apache-2.0
+  credit: The Alacritty Project

@@ -19,3 +19,7 @@ github:
     published_at: "2026-10-21T21:57:23Z"
   archived: false
   status: active
+icon:
+  commit: 2413eacab4915fedc98ea90e58400374bcb70429
+  path: share/macosx/keepassxc.icns
+  license: GPL-3.0

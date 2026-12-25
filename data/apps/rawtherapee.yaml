@@ -19,3 +19,7 @@ github:
     published_at: "2026-07-26T18:07:26Z"
   archived: false
   status: active
+icon:
+  commit: ed85e6628fdc7a7ef305cb8c32c7075f70111abf
+  path: tools/osx/rawtherapee.icns
+  license: GPL-3.0

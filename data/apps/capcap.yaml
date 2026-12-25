@@ -41,3 +41,8 @@ screenshots:
     - path: images/image-hosting.png
       width: 1400
       height: 1016
+icon:
+  commit: e15e7b6693c13f2baf6e8c7af2a211eb01053385
+  path: Resources/AppIcon.icns
+  license: MIT
+  credit: realskyrin

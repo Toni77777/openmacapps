@@ -19,3 +19,8 @@ github:
     published_at: "2026-12-23T03:48:06Z"
   archived: false
   status: active
+icon:
+  commit: c96ed0e0d2d16d445268cef91838f86d7e0206ef
+  path: build/icon.icns
+  license: MIT
+  credit: Dr_rOot

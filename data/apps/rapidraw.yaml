@@ -19,3 +19,7 @@ github:
     published_at: "2026-12-17T20:12:14Z"
   archived: false
   status: active
+icon:
+  commit: 19faf536b1760fd032bd729ac77a2d4144c2bf4a
+  path: src-tauri/icons/icon.icns
+  license: AGPL-3.0

@@ -45,3 +45,8 @@ screenshots:
     - path: assets/screenshot-main.png
       width: 1276
       height: 1400
+icon:
+  commit: 2285279d36d3f8115c1c2d4aecd904f1bdf96a51
+  path: FineTune/Assets.xcassets/fineTuneIcon.appiconset/icon_512x512@2x.png
+  license: GPL-3.0
+  credit: Ronit Singh

@@ -19,3 +19,8 @@ github:
     published_at: "2026-11-30T04:17:07Z"
   archived: false
   status: active
+icon:
+  commit: 180651dc22f50aeb5d8cffe673b7a1885ec327aa
+  path: Pika/Assets/Assets.xcassets/AppIcon.appiconset/512x512@2x.png
+  license: MIT
+  credit: Charlie Gleason

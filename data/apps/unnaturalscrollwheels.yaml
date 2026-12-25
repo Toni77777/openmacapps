@@ -26,3 +26,7 @@ screenshots:
     - path: Screenshots/Screenshot.png
       width: 1388
       height: 818
+icon:
+  commit: 07a61a0ddc73f37ff2e14a10afe4cec50f69184d
+  path: UnnaturalScrollWheels/Assets.xcassets/AppIcon.appiconset/1024x1024.png
+  license: GPL-3.0

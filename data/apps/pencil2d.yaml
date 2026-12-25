@@ -18,3 +18,7 @@ github:
     published_at: "2026-03-13T01:14:21Z"
   archived: false
   status: active
+icon:
+  commit: 409de755aa59660d2fbe61e22a527e84bd421d10
+  path: app/data/pencil2d.icns
+  license: GPL-2.0

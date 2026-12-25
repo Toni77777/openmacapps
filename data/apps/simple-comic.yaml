@@ -19,3 +19,8 @@ github:
     published_at: "2026-12-09T21:06:10Z"
   archived: false
   status: active
+icon:
+  commit: ef133e0e30b787b41c5e46d957541a170242746d
+  path: Resources/Media.xcassets/AppIcon.appiconset/icon_1024x1024.png
+  license: MIT
+  credit: Dancing Tortoise Software

@@ -19,3 +19,7 @@ github:
     published_at: "2026-12-23T09:35:15Z"
   archived: false
   status: active
+icon:
+  commit: b3d918e84e2dce4bfe25fff319807313a273a2d1
+  path: desktop/build/icon.icns
+  license: AGPL-3.0

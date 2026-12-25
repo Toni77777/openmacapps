@@ -19,3 +19,7 @@ github:
     published_at: "2025-11-24T05:26:41Z"
   archived: false
   status: active
+icon:
+  commit: 0f84e2cffc4c08410d7d841715d93128fa1cb3f6
+  path: icons/SCcube.icns
+  license: GPL-3.0

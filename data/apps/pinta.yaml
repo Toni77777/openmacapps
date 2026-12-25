@@ -19,3 +19,8 @@ github:
     published_at: "2026-04-02T17:27:39Z"
   archived: false
   status: active
+icon:
+  commit: d879b184dd43fefc3d5c8f16a54766523f80e974
+  path: installer/macos/pinta.icns
+  license: MIT
+  credit: Jonathan Pobst

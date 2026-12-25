@@ -17,3 +17,7 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 15160d4b87ff1c4deb0d05f7d422b36c9a1fb1e3
+  path: src/app/qt/kid3.icns
+  license: GPL-2.0

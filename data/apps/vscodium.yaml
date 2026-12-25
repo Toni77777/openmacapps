@@ -19,3 +19,8 @@ github:
     published_at: "2026-10-28T08:54:31Z"
   archived: false
   status: active
+icon:
+  commit: 822731d026fbdad499a488542b56c96c08e9e68d
+  path: icons/stable/codium_cnl.svg
+  license: MIT
+  credit: The VSCodium contributors

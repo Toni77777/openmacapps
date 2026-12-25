@@ -31,3 +31,8 @@ github:
     published_at: "2026-08-11T14:12:07Z"
   archived: false
   status: active
+icon:
+  commit: 97f4f87dc90e668c7829f1ee4a6fb7988c47bc73
+  path: SwiftBar/Resources/Assets.xcassets/AppIcon.appiconset/mac_512@2x.png
+  license: MIT
+  credit: Ameba Labs

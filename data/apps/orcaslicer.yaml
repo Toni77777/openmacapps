@@ -19,3 +19,7 @@ github:
     published_at: "2026-12-14T19:49:04Z"
   archived: false
   status: active
+icon:
+  commit: db9ef4684b5d34dbcc57fb919138d56f69090a0b
+  path: resources/images/OrcaSlicer_192px.png
+  license: AGPL-3.0

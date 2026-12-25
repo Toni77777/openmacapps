@@ -28,3 +28,7 @@ screenshots:
     - path: packages/docs/.gitbook/assets/favorite-artists.png
       width: 1400
       height: 788
+icon:
+  commit: bbb8e529b18fe00d5a426da0a5bbaba814bcfa4d
+  path: packages/player/src-tauri/icons/icon.icns
+  license: AGPL-3.0

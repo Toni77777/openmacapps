@@ -30,3 +30,7 @@ github:
     published_at: "2024-10-01T12:59:01Z"
   archived: false
   status: active
+icon:
+  commit: 7f21f797276a14c99e33b68c7c3e4c4e24a3141b
+  path: src/images/notes_icon.icns
+  license: MPL-2.0

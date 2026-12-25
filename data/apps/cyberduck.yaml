@@ -19,3 +19,7 @@ github:
     published_at: "2026-12-17T15:17:33Z"
   archived: false
   status: active
+icon:
+  commit: b4ea1df2ffecdcb09b6a259b1ff446c558d386f0
+  path: cyberduck-application-rect.icns
+  license: GPL-3.0

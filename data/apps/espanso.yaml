@@ -19,3 +19,7 @@ github:
     published_at: "2026-09-02T17:17:57Z"
   archived: false
   status: active
+icon:
+  commit: 96b58d38b289b0803029ee0e2f372db5cd05ba81
+  path: espanso/src/res/macos/icon.icns
+  license: GPL-3.0

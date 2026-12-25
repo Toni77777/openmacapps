@@ -19,3 +19,7 @@ github:
     published_at: "2026-11-17T22:01:38Z"
   archived: false
   status: active
+icon:
+  commit: 3137ae2c5b648e402ad6bec38cc5ff8b7ce77fd7
+  path: build-cfg/ganttproject.svg
+  license: GPL-3.0

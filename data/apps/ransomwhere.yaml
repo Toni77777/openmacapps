@@ -19,3 +19,7 @@ github:
     published_at: "2026-08-05T18:41:02Z"
   archived: false
   status: active
+icon:
+  commit: 50773230392ee762b218beca68584e40ff125c3a
+  path: Application/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: GPL-3.0

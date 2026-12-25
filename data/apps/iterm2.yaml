@@ -17,3 +17,7 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 1928fc7fd980c03fbe75a3fe1ac0a49d85382cb5
+  path: images/AppIcon.png
+  license: GPL-2.0

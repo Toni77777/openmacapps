@@ -19,3 +19,7 @@ github:
     published_at: "2026-12-07T13:48:05Z"
   archived: false
   status: active
+icon:
+  commit: 3a3102c06f94fec04475baa7c0501fbc7527fc51
+  path: assets/icon.icns
+  license: Apache-2.0

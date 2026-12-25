@@ -18,3 +18,7 @@ github:
     published_at: "2026-12-24T19:59:48Z"
   archived: false
   status: active
+icon:
+  commit: a423f85fc6eac2907716615091979cdde6aa3d3e
+  path: dist/mac/qbittorrent_mac.icns
+  license: GPL-3.0

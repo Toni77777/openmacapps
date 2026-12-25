@@ -30,3 +30,8 @@ screenshots:
     - path: resources/sloth_screenshot2.jpg
       width: 1400
       height: 1072
+icon:
+  commit: c843830d793aa52874bd2219a739367274501f1c
+  path: resources/sloth.icns
+  license: BSD-3-Clause
+  credit: Sveinbjorn Thordarson

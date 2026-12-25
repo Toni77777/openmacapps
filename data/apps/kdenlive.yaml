@@ -17,3 +17,8 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 910b36245a2a2cc37c77730ecb4f5d1e8a8ed819
+  path: data/icons/1024-apps-kdenlive.png
+  license: LGPL-3.0
+  credit: Nara Oliveira and Farid Abdelnour

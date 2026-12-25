@@ -41,3 +41,7 @@ screenshots:
     - path: docs/images/reminder-menubar-dark.png
       width: 562
       height: 985
+icon:
+  commit: f5330cb5755932d0f1c5455f53c3cc02cb19257e
+  path: reminders-menubar/Resources/Assets.xcassets/AppIcon.appiconset/reminders-512x512@2x.png
+  license: GPL-3.0

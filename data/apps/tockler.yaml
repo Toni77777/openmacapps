@@ -41,3 +41,7 @@ screenshots:
     - path: screenshots/light/tockler-timeline.png
       width: 1400
       height: 887
+icon:
+  commit: a00e23379e007abf3fa8bcfbdfe817a4ab01fc3d
+  path: electron/build/icon.icns
+  license: GPL-2.0

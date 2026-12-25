@@ -19,3 +19,7 @@ github:
     published_at: "2026-11-27T03:02:43Z"
   archived: false
   status: active
+icon:
+  commit: e6ebfb9a26bd7bf64e2eda4eeccbd0d0da871025
+  path: LuLu/App/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: GPL-3.0

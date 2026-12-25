@@ -17,3 +17,7 @@ github:
     published_at: "2026-11-30T17:15:05Z"
   archived: false
   status: active
+icon:
+  commit: 9e6c7716ed875fdf4e397d1c21b913dd0974bf1e
+  path: setup/icons/novelwriter.svg
+  license: GPL-3.0

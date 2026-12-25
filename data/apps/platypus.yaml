@@ -26,3 +26,8 @@ screenshots:
     - path: Documentation/images/basic_interface.png
       width: 1328
       height: 1114
+icon:
+  commit: fda6025c28e4f6027be5ae757a144fedb629a537
+  path: Icons/PlatypusAppIcon.icns
+  license: BSD-3-Clause
+  credit: Sveinbjorn Thordarson

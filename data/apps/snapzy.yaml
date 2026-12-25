@@ -33,3 +33,8 @@ github:
     published_at: "2026-12-16T14:33:32Z"
   archived: false
   status: active
+icon:
+  commit: 9c3b0497b48b9bbd681ee17d18c173448690e508
+  path: Snapzy/Resources/Assets.xcassets/AppIcon.appiconset/SnapzyIcon-macOS-512x512@2x.png
+  license: BSD-3-Clause
+  credit: Trong Duong Duc

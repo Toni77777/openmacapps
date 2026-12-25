@@ -17,3 +17,8 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 44d45fd828674ec65077366c9aa725a7e4741c71
+  path: macos/Assets.xcassets/AppIconImage.imageset/macOS-AppIcon-1024px.png
+  license: MIT
+  credit: Mitchell Hashimoto, Ghostty contributors

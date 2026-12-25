@@ -19,3 +19,8 @@ github:
     published_at: "2026-12-01T13:11:15Z"
   archived: false
   status: active
+icon:
+  commit: 8443f5c741b59fcdaa5fdf64473baddc53453d75
+  path: picard.icns
+  license: GPL-2.0
+  credit: MetaBrainz Foundation

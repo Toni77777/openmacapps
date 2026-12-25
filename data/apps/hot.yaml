@@ -42,3 +42,8 @@ screenshots:
     - path: Assets/menu.png
       width: 538
       height: 825
+icon:
+  commit: 9405e2a9d7e5d07c50f5e17be81eaa290f2c442a
+  path: Hot/UI/Images/Icon.icns
+  license: MIT
+  credit: Jean-David Gadina

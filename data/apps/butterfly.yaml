@@ -41,3 +41,7 @@ screenshots:
     - path: docs/src/assets/img/showcase-tools.png
       width: 1400
       height: 788
+icon:
+  commit: 805a61555382ee8106277b7ba2e1597609ec2f61
+  path: app/images/logo.png
+  license: CC-BY-SA-4.0

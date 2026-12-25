@@ -29,3 +29,7 @@ screenshots:
     - path: assets/img/preview_shortcut.png
       width: 1400
       height: 1180
+icon:
+  commit: 3a0cdcd40c5f53584a2fd9cf9dde6007276b31ce
+  path: QLMarkdown/Assets.xcassets/AppIcon.appiconset/103432698-ca1e0300-4bf4-11eb-849f-b30e37b13cb8.png
+  license: GPL-3.0

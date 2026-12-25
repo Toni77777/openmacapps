@@ -17,3 +17,7 @@ github:
     published_at: "2026-10-05T16:46:49Z"
   archived: false
   status: active
+icon:
+  commit: 1b044215372baa2c601f7f4636f79b8c80f3c6bd
+  path: res/converseen.icns
+  license: GPL-3.0

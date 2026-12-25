@@ -30,3 +30,8 @@ github:
     published_at: "2026-12-06T09:32:53Z"
   archived: false
   status: active
+icon:
+  commit: 889e987ab6d6fbe31adf911155dab6adc09e7e6b
+  path: resources/icon.icns
+  license: MIT
+  credit: Robin Ahle

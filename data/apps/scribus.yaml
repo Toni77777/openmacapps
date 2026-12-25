@@ -17,3 +17,7 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 5aa8e710903e396cca7e3d6bd8326fe35d36c850
+  path: Scribus.app/Contents/Resources/Scribus.icns
+  license: GPL-2.0

@@ -19,3 +19,7 @@ github:
     published_at: "2026-11-18T09:03:04Z"
   archived: false
   status: active
+icon:
+  commit: 3d4b8d8cb1ce93a8b1a9610695c12487685f0c15
+  path: Platform/Assets.xcassets/AppIcon.appiconset/icon_512pt@2x.png
+  license: Apache-2.0

@@ -36,3 +36,8 @@ screenshots:
     - path: readme/main-mac.png
       width: 1280
       height: 800
+icon:
+  commit: 863a74c4980261b9744ebd6c4e2253ba9d4ac43e
+  path: ui/pixmaps/com.github.xournalpp.xournalpp.svg
+  license: CC-BY-SA-4.0
+  credit: Luya Tshimbalanga

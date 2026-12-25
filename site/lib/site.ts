@@ -10,6 +10,7 @@ const BASE_PATH = process.env.BASE_PATH ?? "";
 /** Full address without a slash at the end, for search engines and shared links. */
 export const SITE_URL = `https://toni77777.github.io${BASE_PATH}`;
 export const GLYPHS_URL = `${BASE_PATH}/glyphs.svg`;
+export const ICONS_URL = `${BASE_PATH}/icons`;
 export const SCREENSHOTS_URL = `${BASE_PATH}/screenshots`;
 
 /** Pixels. Large enough for a full-width card where a link is shared. */

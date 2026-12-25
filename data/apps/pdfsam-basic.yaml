@@ -19,3 +19,7 @@ github:
     published_at: "2026-11-19T14:47:11Z"
   archived: false
   status: active
+icon:
+  commit: bb49b8710d1605da8e6cdc3d723d967af485c1ef
+  path: pdfsam-basic/src/main/resources/images/basic/512x512.png
+  license: AGPL-3.0
