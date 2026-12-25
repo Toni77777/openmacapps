@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/laurent22/joplin/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
   stars: 57808
   language: TypeScript
-  last_commit_at: "2026-12-23T22:32:48Z"
+  last_commit_at: "2026-12-25T00:45:54Z"
   last_release:
     tag: v3.7.27
     published_at: "2026-12-20T20:51:45Z"

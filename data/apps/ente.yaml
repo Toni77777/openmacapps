@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://ente.io/
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: AGPL-3.0
-  stars: 31321
+  stars: 31330
   language: Dart
-  last_commit_at: "2026-12-24T15:07:36Z"
+  last_commit_at: "2026-12-25T03:22:56Z"
   last_release:
     tag: ente-cli-v0.4.10
     published_at: "2026-12-23T09:35:15Z"

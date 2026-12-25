@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/FreeTubeApp/FreeTube/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: AGPL-3.0
-  stars: 22792
+  stars: 22794
   language: Vue
   last_commit_at: "2026-12-24T00:03:53Z"
   last_release: null

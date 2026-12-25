@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/utmapp/UTM/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: Apache-2.0
-  stars: 37596
+  stars: 37608
   language: Swift
   last_commit_at: "2026-11-18T09:02:51Z"
   last_release:

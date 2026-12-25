@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/espanso/espanso/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: GPL-3.0
-  stars: 15010
+  stars: 15013
   language: Rust
-  last_commit_at: "2026-12-24T01:36:32Z"
+  last_commit_at: "2026-12-25T09:05:49Z"
   last_release:
     tag: v2.4.1
     published_at: "2026-09-02T17:17:57Z"

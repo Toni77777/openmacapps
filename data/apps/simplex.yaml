@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/simplex-chat/simplex-chat/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: AGPL-3.0
-  stars: 19949
+  stars: 19954
   language: Haskell
   last_commit_at: "2026-12-23T22:20:57Z"
   last_release:

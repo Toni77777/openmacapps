@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/transmission/transmission/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
-  stars: 15606
+  stars: 15608
   language: C++
   last_commit_at: "2026-12-04T04:20:05Z"
   last_release:

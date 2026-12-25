@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/agalwood/Motrix/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
-  stars: 60077
+  stars: 60100
   language: TypeScript
   last_commit_at: "2026-12-24T02:31:17Z"
   last_release:

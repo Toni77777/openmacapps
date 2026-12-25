@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/qutebrowser/qutebrowser/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: GPL-3.0
-  stars: 11812
+  stars: 11813
   language: Python
   last_commit_at: "2026-11-02T14:48:28Z"
   last_release:

@@ -8,7 +8,7 @@ install:
   - method: download
     url: https://sveinbjorn.org/platypus
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: BSD-3-Clause
   stars: 3471
   language: Objective-C

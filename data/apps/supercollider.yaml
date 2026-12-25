@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/supercollider/supercollider/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: GPL-3.0
-  stars: 6896
+  stars: 6897
   language: C++
   last_commit_at: "2026-12-24T01:44:50Z"
   last_release:

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/Ruben2776/PicView/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
-  stars: 4029
+  stars: 4030
   language: C#
   last_commit_at: "2026-12-24T21:47:52Z"
   last_release:

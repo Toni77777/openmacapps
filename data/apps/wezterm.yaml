@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/wezterm/wezterm/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
-  stars: 30070
+  stars: 30075
   language: Rust
   last_commit_at: "2026-12-23T23:15:46Z"
   last_release:

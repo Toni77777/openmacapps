@@ -9,9 +9,9 @@ install:
 alternative_to:
   - WinZip
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: LGPL-3.0
-  stars: 8330
+  stars: 8335
   language: Pascal
   last_commit_at: "2026-12-23T17:03:01Z"
   last_release:

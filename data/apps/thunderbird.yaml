@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://www.thunderbird.net/
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
   stars: 299
   language: JavaScript
-  last_commit_at: "2026-12-24T19:26:59Z"
+  last_commit_at: "2026-12-25T10:41:13Z"
   last_release: null
   archived: false
   status: active

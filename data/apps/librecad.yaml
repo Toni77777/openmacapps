@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/LibreCAD/LibreCAD/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
-  stars: 6750
+  stars: 6752
   language: C++
   last_commit_at: "2026-12-21T20:37:56Z"
   last_release:

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://www.mixxx.org/
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
-  stars: 7593
+  stars: 7599
   language: C++
   last_commit_at: "2026-12-24T13:30:13Z"
   last_release:

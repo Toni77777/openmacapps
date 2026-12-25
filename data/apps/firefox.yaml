@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://www.mozilla.org/firefox/
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
-  stars: 14232
+  stars: 14236
   language: JavaScript
-  last_commit_at: "2026-12-24T19:03:32Z"
+  last_commit_at: "2026-12-25T08:05:26Z"
   last_release: null
   archived: false
   status: active

@@ -20,11 +20,11 @@ bundle:
     - x86_64
   min_macos: "13.0"
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: MIT
-  stars: 24911
+  stars: 24927
   language: TypeScript
-  last_commit_at: "2026-12-24T22:38:08Z"
+  last_commit_at: "2026-12-25T04:45:06Z"
   last_release:
     tag: v20.4.0
     published_at: "2026-12-18T18:39:45Z"

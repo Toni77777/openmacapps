@@ -9,7 +9,7 @@ install:
   - method: download
     url: https://github.com/keeweb/keeweb/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
   stars: 13060
   language: HTML

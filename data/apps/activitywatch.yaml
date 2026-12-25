@@ -20,9 +20,9 @@ bundle:
     - x86_64
   min_macos: "12.0"
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: MPL-2.0
-  stars: 20192
+  stars: 20197
   language: Python
   last_commit_at: "2026-12-24T13:46:15Z"
   last_release:

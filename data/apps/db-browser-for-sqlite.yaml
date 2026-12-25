@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/sqlitebrowser/sqlitebrowser/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
-  stars: 24940
+  stars: 24941
   language: C++
   last_commit_at: "2026-12-24T01:51:38Z"
   last_release:

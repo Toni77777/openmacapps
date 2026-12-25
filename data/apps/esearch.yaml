@@ -18,9 +18,9 @@ bundle:
     - x86_64
   min_macos: "13.0"
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: GPL-3.0
-  stars: 7653
+  stars: 7655
   language: TypeScript
   last_commit_at: "2026-12-23T09:18:06Z"
   last_release:

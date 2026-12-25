@@ -20,9 +20,9 @@ bundle:
     - x86_64
   min_macos: "15.0"
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
-  stars: 9273
+  stars: 9307
   language: C++
   last_commit_at: "2026-12-24T20:05:42Z"
   last_release:

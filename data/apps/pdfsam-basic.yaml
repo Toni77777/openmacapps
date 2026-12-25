@@ -9,7 +9,7 @@ install:
   - method: download
     url: https://github.com/torakiki/pdfsam/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: AGPL-3.0
   stars: 4721
   language: Java

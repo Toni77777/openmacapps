@@ -10,9 +10,9 @@ install:
   - method: download
     url: https://github.com/exelban/stats/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: MIT
-  stars: 44221
+  stars: 44231
   language: Swift
   last_commit_at: "2026-12-24T15:07:05Z"
   last_release:

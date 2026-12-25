@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://iterm2.com/
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: GPL-2.0
   stars: 18404
   language: Swift
-  last_commit_at: "2026-12-24T20:04:42Z"
+  last_commit_at: "2026-12-25T04:27:21Z"
   last_release: null
   archived: false
   status: active

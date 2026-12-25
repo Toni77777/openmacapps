@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/musescore/MuseScore/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: null
-  stars: 15667
+  stars: 15670
   language: C++
-  last_commit_at: "2026-12-24T15:40:45Z"
+  last_commit_at: "2026-12-25T08:10:33Z"
   last_release:
     tag: v4.7.8
     published_at: "2026-12-03T11:06:36Z"

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://ghostty.org/
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: MIT
-  stars: 65456
+  stars: 65457
   language: Zig
   last_commit_at: "2026-12-24T18:05:35Z"
   last_release: null

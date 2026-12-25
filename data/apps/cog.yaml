@@ -9,7 +9,7 @@ install:
   - method: download
     url: https://cog.losno.co/
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: GPL-2.0
   stars: 1068
   language: C

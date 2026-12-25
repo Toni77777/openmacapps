@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/neovide/neovide/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: MIT
-  stars: 15376
+  stars: 15378
   language: Rust
   last_commit_at: "2026-12-11T20:54:59Z"
   last_release:

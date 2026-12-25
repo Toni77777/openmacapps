@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/ahrm/sioyek/releases/latest
 github:
-  checked_at: "2026-12-24T23:45:39Z"
+  checked_at: "2026-12-25T11:35:45Z"
   license: GPL-3.0
-  stars: 10102
+  stars: 10103
   language: C
   last_commit_at: "2026-12-21T09:42:24Z"
   last_release:
