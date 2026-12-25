@@ -263,7 +263,6 @@ const APP_GLYPHS: Record<string, AppGlyph> = {
   "sonic-pi": ["code", 5],
   spaceman: ["rocket", 8],
   spotube: ["headphones", 7],
-  "standard-notes": ["shield-check", 0],
   stats: ["chart-column", 1],
   stretchly: ["leaf", 7],
   subler: ["message-square-text", 4],
