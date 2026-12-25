@@ -35,3 +35,14 @@ icon:
   path: app/app.icns
   license: MIT
   credit: Ganesh Rathinavel
+bundle:
+  checked_at: "2026-12-25T01:07:36Z"
+  release_tag: v3.3.0
+  source_url: https://github.com/ganeshrvel/openmtp/releases/download/v3.3.0/openmtp-3.3.0-mac-arm64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 368150334
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: 10.11.0

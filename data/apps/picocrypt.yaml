@@ -21,3 +21,13 @@ icon:
   commit: 2b92b84b5d7b95a578330a76d5a2ea6c261f678f
   path: dist/macos/icon.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:08:16Z"
+  release_tag: "1.49"
+  source_url: https://github.com/Picocrypt/Picocrypt/releases/download/1.49/Picocrypt.dmg
+  runtime: other
+  framework: null
+  size_bytes: 7692539
+  architectures:
+    - arm64
+  min_macos: "15.0"

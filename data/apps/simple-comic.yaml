@@ -24,3 +24,14 @@ icon:
   path: Resources/Media.xcassets/AppIcon.appiconset/icon_1024x1024.png
   license: MIT
   credit: Dancing Tortoise Software
+bundle:
+  checked_at: "2026-12-25T01:09:53Z"
+  release_tag: App-Store-1.12.1
+  source_url: https://github.com/MaddTheSane/Simple-Comic/releases/download/App-Store-1.12.1/Simple.Comic.1.12.1.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 23380830
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "15.6"

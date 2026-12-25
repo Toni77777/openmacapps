@@ -25,3 +25,14 @@ icon:
   license: CC-BY-3.0
   license_url: https://creativecommons.org/licenses/by/3.0/
   credit: Dimi Kazak
+bundle:
+  checked_at: "2026-12-25T01:06:02Z"
+  release_tag: v3.70.2
+  source_url: https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-mac-arm64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 420566927
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

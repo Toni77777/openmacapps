@@ -23,3 +23,14 @@ icon:
   path: assets/graphics/icons/icon.icns
   license: MIT
   credit: Orama Interactive and contributors
+bundle:
+  checked_at: "2026-12-25T01:08:24Z"
+  release_tag: v1.2.5
+  source_url: https://github.com/Orama-Interactive/Pixelorama/releases/download/v1.2.5/Pixelorama-Mac.dmg
+  runtime: other
+  framework: null
+  size_bytes: 157770120
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.12"

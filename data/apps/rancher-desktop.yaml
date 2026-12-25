@@ -26,3 +26,14 @@ screenshots:
     - path: screenshots/extensions/logs-explorer-0.2.2.png
       width: 1400
       height: 788
+bundle:
+  checked_at: "2026-12-25T01:09:17Z"
+  release_tag: v1.25.0
+  source_url: https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.25.0/Rancher.Desktop-1.25.0.aarch64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 1569277444
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

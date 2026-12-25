@@ -35,3 +35,13 @@ icon:
   path: VirtualBuddyGuest/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x@2x.png
   license: BSD-2-Clause
   credit: Guilherme Rambo
+bundle:
+  checked_at: "2026-12-25T01:11:39Z"
+  release_tag: 2.2.1
+  source_url: https://github.com/insidegui/VirtualBuddy/releases/download/2.2.1/VirtualBuddy_v2.2.1-430.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 40051035
+  architectures:
+    - arm64
+  min_macos: "14.0"

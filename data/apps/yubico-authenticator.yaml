@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-14T10:24:38Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:11:56Z"
+  release_tag: 7.5.2
+  source_url: https://github.com/Yubico/yubioath-flutter/releases/download/7.5.2/yubico-authenticator-7.5.2-macos.dmg
+  runtime: other
+  framework: Flutter
+  size_bytes: 80201230
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

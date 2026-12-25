@@ -23,3 +23,14 @@ icon:
   commit: f3928953b584a91ed74d0402ddd6dfb2f9b97629
   path: Hammerspoon/Images.xcassets/AppIcon.appiconset/1024.png
   license: MIT
+bundle:
+  checked_at: "2026-12-25T01:04:48Z"
+  release_tag: 1.1.1
+  source_url: https://github.com/Hammerspoon/hammerspoon/releases/download/1.1.1/Hammerspoon-1.1.1.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 41421198
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

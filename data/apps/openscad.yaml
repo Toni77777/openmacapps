@@ -22,3 +22,13 @@ icon:
   commit: b668247d849a115c11e488eca402a65fe0e202c1
   path: resources/icons/icon.icns
   license: GPL-2.0
+bundle:
+  checked_at: "2026-12-25T01:07:38Z"
+  release_tag: openscad-2021.01
+  source_url: https://github.com/openscad/openscad/releases/download/openscad-2021.01/OpenSCAD-2021.01.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 64867354
+  architectures:
+    - x86_64
+  min_macos: "10.9"

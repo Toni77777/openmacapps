@@ -32,3 +32,14 @@ icon:
   path: Resources/Images.xcassets/AppIcon.appiconset/icon_512x512@2x.png
   license: MIT
   credit: Moballo, LLC
+bundle:
+  checked_at: "2026-12-25T01:09:33Z"
+  release_tag: production/6.1.0-20117
+  source_url: https://github.com/Sequel-Ace/Sequel-Ace/releases/download/production/6.1.0-20117/Sequel-Ace-6.1.0.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 59657555
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.5"

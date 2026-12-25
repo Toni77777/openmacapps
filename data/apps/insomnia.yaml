@@ -27,3 +27,14 @@ screenshots:
     - path: screenshots/main.png
       width: 1400
       height: 788
+bundle:
+  checked_at: "2026-12-25T01:05:07Z"
+  release_tag: core@13.5.0
+  source_url: https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 1215389355
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

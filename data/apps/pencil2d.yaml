@@ -22,3 +22,13 @@ icon:
   commit: 409de755aa59660d2fbe61e22a527e84bd421d10
   path: app/data/pencil2d.icns
   license: GPL-2.0
+bundle:
+  checked_at: "2026-12-25T01:08:15Z"
+  release_tag: v0.7.2
+  source_url: https://github.com/pencil2d/pencil/releases/download/v0.7.2/pencil2d-mac-v0.7.2.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 130769271
+  architectures:
+    - x86_64
+  min_macos: "10.13"

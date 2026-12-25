@@ -23,3 +23,14 @@ icon:
   commit: 9ca3dde30ee82c8b53844dd4791912369cb521f4
   path: GitUp/Application/Application.xcassets/AppIcon.appiconset/icon_512x512@2x.png
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:04:47Z"
+  release_tag: v1.6.0
+  source_url: https://github.com/git-up/GitUp/releases/download/v1.6.0/GitUp.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 11968236
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.4"

@@ -33,3 +33,14 @@ icon:
   license: GPL-3.0
   credit: Zed Industries, Inc.
   terms_url: https://zed.dev/brand
+bundle:
+  checked_at: "2026-12-25T01:12:01Z"
+  release_tag: v1.33.0
+  source_url: https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.dmg
+  runtime: other
+  framework: GPUI
+  size_bytes: 200708526
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

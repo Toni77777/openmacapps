@@ -35,3 +35,14 @@ icon:
   path: Xcodes/Resources/Assets.xcassets/AppIcon.appiconset/xcodes.app-icon1024.png
   license: MIT
   credit: Robots and Pencils
+bundle:
+  checked_at: "2026-12-25T01:11:53Z"
+  release_tag: v4.2.1b43
+  source_url: https://github.com/XcodesOrg/XcodesApp/releases/download/v4.2.1b43/Xcodes.zip
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 49685087
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.6"

@@ -23,3 +23,14 @@ icon:
   commit: 96b58d38b289b0803029ee0e2f372db5cd05ba81
   path: espanso/src/res/macos/icon.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:02:34Z"
+  release_tag: v2.4.1
+  source_url: https://github.com/espanso/espanso/releases/download/v2.4.1/Espanso-Mac-Universal.dmg
+  runtime: other
+  framework: wxWidgets
+  size_bytes: 39528058
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

@@ -24,3 +24,14 @@ icon:
   path: Rectangle/Assets.xcassets/AppIcon.appiconset/mac512pts2x.png
   license: MIT
   credit: Ryan Hanson
+bundle:
+  checked_at: "2026-12-25T01:09:24Z"
+  release_tag: v2.0.7
+  source_url: https://github.com/rxhanson/Rectangle/releases/download/v2.0.7/Rectangle2.0.7.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 12455009
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.0"

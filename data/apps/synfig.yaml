@@ -22,3 +22,13 @@ icon:
   commit: 714deeead952312e56aa57ca4f2020d620d788d0
   path: autobuild/osx/app-template/Contents/Resources/SynfigStudio.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:10:34Z"
+  release_tag: v1.5.5
+  source_url: https://github.com/synfig/synfig/releases/download/v1.5.5/SynfigStudio-1.5.5-20260315.dmg
+  runtime: other
+  framework: GTK
+  size_bytes: 254415827
+  architectures:
+    - x86_64
+  min_macos: "10.9"

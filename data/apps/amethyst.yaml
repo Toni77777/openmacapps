@@ -24,3 +24,14 @@ icon:
   path: Amethyst/Images.xcassets/AppIcon.appiconset/icon_512x512@2x.png
   license: MIT
   credit: Ian Ynda-Hummel
+bundle:
+  checked_at: "2026-12-25T01:00:39Z"
+  release_tag: v0.25.1
+  source_url: https://github.com/ianyh/Amethyst/releases/download/v0.25.1/Amethyst.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 21470235
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12"

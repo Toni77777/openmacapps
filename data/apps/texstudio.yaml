@@ -22,3 +22,14 @@ icon:
   commit: ad76689a38d5c99236a0539cceb6d361df729681
   path: texstudio.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:10:43Z"
+  release_tag: 4.9.10
+  source_url: https://github.com/texstudio-org/texstudio/releases/download/4.9.10/texstudio-4.9.10-osx-m1.zip
+  runtime: other
+  framework: Qt
+  size_bytes: 451503071
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.4"

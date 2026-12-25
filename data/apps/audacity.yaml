@@ -23,3 +23,14 @@ icon:
   commit: f29cf3d9220dcf8fd053c54064fdd70976bc57d9
   path: au3/mac/Resources/Audacity.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:00:45Z"
+  release_tag: Audacity-4.0.2
+  source_url: https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-universal.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 250421598
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

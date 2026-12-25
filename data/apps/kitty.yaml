@@ -30,3 +30,14 @@ icon:
   commit: 1095c13b02c541aa7b412909701a9b261103f725
   path: logo/kitty.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:05:32Z"
+  release_tag: v0.51.1
+  source_url: https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.dmg
+  runtime: other
+  framework: null
+  size_bytes: 257172482
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: 12.0.0

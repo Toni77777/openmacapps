@@ -21,3 +21,14 @@ icon:
   commit: 1e0c54381f7f8663e88b82bcdfad2bd7645bcf7f
   path: src/renderer/assets/icons/icon.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:02:57Z"
+  release_tag: v1.17.0
+  source_url: https://github.com/jeffvli/feishin/releases/download/v1.17.0/Feishin-1.17.0-mac-arm64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 588970706
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

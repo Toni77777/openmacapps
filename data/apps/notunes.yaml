@@ -24,3 +24,14 @@ icon:
   path: noTunes/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png
   license: MIT
   credit: Tom Taylor
+bundle:
+  checked_at: "2026-12-25T01:07:06Z"
+  release_tag: v3.5
+  source_url: https://github.com/tombonez/noTunes/releases/download/v3.5/noTunes-3.5.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 1289777
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: 10.14.6

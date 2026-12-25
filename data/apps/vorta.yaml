@@ -23,3 +23,14 @@ icon:
   commit: b1dd827b3692eaa092ba274fda0d4f0c19a217ac
   path: package/icon.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:11:42Z"
+  release_tag: v0.12.2
+  source_url: https://github.com/borgbase/vorta/releases/download/v0.12.2/Vorta-v0.12.2-arm.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 114426159
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.4"

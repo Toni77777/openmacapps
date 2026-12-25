@@ -23,3 +23,14 @@ icon:
   path: assets/Build/app-icon-dark-transparent.png
   license: MIT
   credit: Oliver Schwendener
+bundle:
+  checked_at: "2026-12-25T01:11:04Z"
+  release_tag: v9.29.2
+  source_url: https://github.com/oliverschwendener/ueli/releases/download/v9.29.2/Ueli-9.29.2-arm64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 579592719
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

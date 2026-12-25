@@ -35,3 +35,14 @@ icon:
   path: DeskPad/Assets.xcassets/AppIcon.appiconset/Icon-1024.png
   license: MIT
   credit: Bastian Andelefski
+bundle:
+  checked_at: "2026-12-25T01:02:24Z"
+  release_tag: v1.3.2
+  source_url: https://github.com/Stengo/DeskPad/releases/download/v1.3.2/DeskPad.app.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 1186263
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

@@ -23,3 +23,14 @@ icon:
   commit: 66737b60ac702e1b963ed111079b2e80b5f3500e
   path: Build/linux/icons/hicolor/256x256/apps/picview.png
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:08:19Z"
+  release_tag: 5.3.1
+  source_url: https://github.com/Ruben2776/PicView/releases/download/5.3.1/PicView-5.3.1-macOS-arm64.dmg
+  runtime: other
+  framework: Avalonia
+  size_bytes: 166357117
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.15"

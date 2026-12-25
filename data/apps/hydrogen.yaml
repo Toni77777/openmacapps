@@ -22,3 +22,13 @@ icon:
   commit: 37f04a83c27ea17f66bb5fbede012acb3dc74ba1
   path: data/img/gray/icon.icns
   license: GPL-2.0
+bundle:
+  checked_at: "2026-12-25T01:04:53Z"
+  release_tag: 1.2.7
+  source_url: https://github.com/hydrogen-music/hydrogen/releases/download/1.2.7/Hydrogen-1.2.7.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 132844141
+  architectures:
+    - x86_64
+  min_macos: "10.12"

@@ -24,3 +24,14 @@ icon:
   path: packages/osx_bundle/Contents/Resources/Aegisub.icns
   license: BSD-3-Clause
   credit: Aegisub Project
+bundle:
+  checked_at: "2026-12-25T01:00:37Z"
+  release_tag: v3.5.1
+  source_url: https://github.com/TypesettingTools/Aegisub/releases/download/v3.5.1/Aegisub-3.5.1-arm64.dmg
+  runtime: other
+  framework: wxWidgets
+  size_bytes: 75703333
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

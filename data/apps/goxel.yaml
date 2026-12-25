@@ -23,3 +23,14 @@ icon:
   commit: 33be5c8ed826105ab35746f893065e9ef00d3134
   path: osx/goxel/goxel/Assets.xcassets/AppIcon.appiconset/1024.png
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:04:47Z"
+  release_tag: v0.15.1
+  source_url: https://github.com/guillaumechereau/goxel/releases/download/v0.15.1/goxel-0.15.1-mac.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 7026551
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: 10.14.6

@@ -24,3 +24,14 @@ icon:
   path: resources/Assets.xcassets/AppIcon.appiconset/icon.png
   license: MIT
   credit: Nikita Bobko
+bundle:
+  checked_at: "2026-12-25T01:00:37Z"
+  release_tag: v0.23.0-Beta
+  source_url: https://github.com/nikitabobko/AeroSpace/releases/download/v0.23.0-Beta/AeroSpace-v0.23.0-Beta.zip
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 15007059
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

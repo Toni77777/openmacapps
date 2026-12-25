@@ -31,3 +31,14 @@ icon:
   path: Icons/PlatypusAppIcon.icns
   license: BSD-3-Clause
   credit: Sveinbjorn Thordarson
+bundle:
+  checked_at: "2026-12-25T01:08:24Z"
+  release_tag: v5.5.0
+  source_url: https://github.com/sveinbjornt/Platypus/releases/download/v5.5.0/platypus5.5.0.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 6554845
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.5"

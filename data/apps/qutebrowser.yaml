@@ -22,3 +22,14 @@ icon:
   commit: a2a9c9dd88e659107c70f2fa9a9968ea4a9e643c
   path: qutebrowser/icons/qutebrowser-512x512.png
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:08:47Z"
+  release_tag: v3.7.0
+  source_url: https://github.com/qutebrowser/qutebrowser/releases/download/v3.7.0/qutebrowser-3.7.0-arm64.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 509415515
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

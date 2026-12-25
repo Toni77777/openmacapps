@@ -23,3 +23,14 @@ icon:
   commit: db9ef4684b5d34dbcc57fb919138d56f69090a0b
   path: resources/images/OrcaSlicer_192px.png
   license: AGPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:07:54Z"
+  release_tag: v2.5.4
+  source_url: https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.4/OrcaSlicer_Mac_universal_V2.5.4.dmg
+  runtime: other
+  framework: wxWidgets
+  size_bytes: 766859940
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

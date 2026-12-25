@@ -23,3 +23,14 @@ icon:
   commit: 0a9298d2f136cac4617c0e58fe7b7133bef2b896
   path: Loop/Assets.xcassets/App Icons/AppIcon-Classic-Rendered.imageset/appicon_1024.png
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:05:56Z"
+  release_tag: 1.4.2
+  source_url: https://github.com/mrkai77/Loop/releases/download/1.4.2/Loop.zip
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 30193158
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

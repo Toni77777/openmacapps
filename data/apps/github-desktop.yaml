@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-17T09:22:05Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:04:46Z"
+  release_tag: release-4.0.1
+  source_url: https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHub.Desktop-arm64.zip
+  runtime: electron
+  framework: Electron
+  size_bytes: 1212660095
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

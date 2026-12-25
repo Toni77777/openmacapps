@@ -22,3 +22,14 @@ icon:
   commit: d81ca4b342ce1cd8442c9afeedb91dd3824541b6
   path: doublecmd.app/Contents/Resources/doublecmd.icns
   license: GPL-2.0
+bundle:
+  checked_at: "2026-12-25T01:02:25Z"
+  release_tag: v1.2.12
+  source_url: https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.cocoa.aarch64.dmg
+  runtime: native
+  framework: AppKit
+  size_bytes: 52620549
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

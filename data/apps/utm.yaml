@@ -23,3 +23,14 @@ icon:
   commit: 3d4b8d8cb1ce93a8b1a9610695c12487685f0c15
   path: Platform/Assets.xcassets/AppIcon.appiconset/icon_512pt@2x.png
   license: Apache-2.0
+bundle:
+  checked_at: "2026-12-25T01:11:38Z"
+  release_tag: v5.0.9-2
+  source_url: https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 1392733096
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

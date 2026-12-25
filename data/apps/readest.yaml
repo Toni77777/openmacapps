@@ -30,3 +30,14 @@ icon:
   commit: 422b04ef5a7464bccff9c6d296ef54a0a29caf34
   path: apps/readest-app/src-tauri/icons/icon.icns
   license: AGPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:09:23Z"
+  release_tag: v0.12.26
+  source_url: https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_universal.dmg
+  runtime: other
+  framework: Tauri
+  size_bytes: 129101998
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

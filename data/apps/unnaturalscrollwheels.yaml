@@ -30,3 +30,14 @@ icon:
   commit: 07a61a0ddc73f37ff2e14a10afe4cec50f69184d
   path: UnnaturalScrollWheels/Assets.xcassets/AppIcon.appiconset/1024x1024.png
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:11:22Z"
+  release_tag: 1.4.2
+  source_url: https://github.com/ther0n/UnnaturalScrollWheels/releases/download/1.4.2/UnnaturalScrollWheels-1.4.2.dmg
+  runtime: native
+  framework: AppKit
+  size_bytes: 11573769
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

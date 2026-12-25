@@ -23,3 +23,14 @@ icon:
   commit: add655c6c5a40b9ba03c0329b598f2817185f5a9
   path: NearDrop/Assets.xcassets/AppIcon.appiconset/1024.png
   license: Unlicense
+bundle:
+  checked_at: "2026-12-25T01:07:04Z"
+  release_tag: v2.2.2
+  source_url: https://github.com/grishka/NearDrop/releases/download/v2.2.2/NearDrop.app.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 17007634
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.15"

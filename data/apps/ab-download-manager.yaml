@@ -23,3 +23,14 @@ icon:
   commit: 7d7c936248930637f304193ccf2af14e39d4ee31
   path: desktop/app/icons/icon.icns
   license: Apache-2.0
+bundle:
+  checked_at: "2026-12-25T01:00:32Z"
+  release_tag: v1.12.0
+  source_url: https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_mac_arm64.dmg
+  runtime: other
+  framework: Java
+  size_bytes: 162565046
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

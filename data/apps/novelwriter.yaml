@@ -21,3 +21,13 @@ icon:
   commit: 9e6c7716ed875fdf4e397d1c21b913dd0974bf1e
   path: setup/icons/novelwriter.svg
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:07:07Z"
+  release_tag: v26.3
+  source_url: https://github.com/saga-soft/novelWriter/releases/download/v26.3/novelwriter-26.3-aarch64.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 79202007
+  architectures:
+    - arm64
+  min_macos: "15.0"

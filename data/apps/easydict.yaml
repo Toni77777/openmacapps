@@ -23,3 +23,14 @@ icon:
   commit: 9c6f051d84c5a2fbdc707cabba7975f90c641778
   path: Easydict/Resources/Assets.xcassets/white-black-icon.appiconset/icon_256x256@2x.png
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:02:33Z"
+  release_tag: 2.30.0
+  source_url: https://github.com/tisfeng/Easydict/releases/download/2.30.0/Easydict.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 96172021
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

@@ -24,3 +24,14 @@ icon:
   path: apps/finicky/assets/Resources/finicky.icns
   license: MIT
   credit: John Sterling
+bundle:
+  checked_at: "2026-12-25T01:03:05Z"
+  release_tag: v4.2.2
+  source_url: https://github.com/johnste/finicky/releases/download/v4.2.2/Finicky.dmg
+  runtime: other
+  framework: null
+  size_bytes: 58442603
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

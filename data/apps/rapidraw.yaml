@@ -23,3 +23,14 @@ icon:
   commit: 19faf536b1760fd032bd729ac77a2d4144c2bf4a
   path: src-tauri/icons/icon.icns
   license: AGPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:09:20Z"
+  release_tag: v1.7.4
+  source_url: https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.4/02_RapidRAW_v1.7.4_macos-15_aarch64.dmg
+  runtime: other
+  framework: Tauri
+  size_bytes: 131552785
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

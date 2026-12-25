@@ -23,3 +23,14 @@ icon:
   commit: c402ee39c0eabab68934c48f8b787ff37a1577b0
   path: src-tauri/icons/icon.icns
   license: AGPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:07:31Z"
+  release_tag: app-v3.2.1
+  source_url: https://github.com/jely2002/youtube-dl-gui/releases/download/app-v3.2.1/Open.Video.Downloader_3.2.1_aarch64.dmg
+  runtime: other
+  framework: Tauri
+  size_bytes: 15164170
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

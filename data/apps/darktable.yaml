@@ -29,3 +29,13 @@ icon:
   commit: 45980b69bf45617097508ffc25bb575b0199b0e1
   path: packaging/macosx/Icons.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:02:12Z"
+  release_tag: release-5.8.0
+  source_url: https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-arm64.dmg
+  runtime: other
+  framework: GTK
+  size_bytes: 396924810
+  architectures:
+    - arm64
+  min_macos: "15.0"

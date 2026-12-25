@@ -32,3 +32,14 @@ icon:
   commit: bbb8e529b18fe00d5a426da0a5bbaba814bcfa4d
   path: packages/player/src-tauri/icons/icon.icns
   license: AGPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:07:09Z"
+  release_tag: player@1.59.0
+  source_url: https://github.com/nukeop/nuclear/releases/download/player%401.59.0/Nuclear_1.59.0_aarch64.dmg
+  runtime: other
+  framework: Tauri
+  size_bytes: 62108352
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

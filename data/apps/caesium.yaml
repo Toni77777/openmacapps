@@ -21,3 +21,13 @@ icon:
   commit: 586552c9ec7566928ffdf05b2e58ebdabbbcc8c0
   path: resources/icons/icon.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:01:42Z"
+  release_tag: v2.8.5
+  source_url: https://github.com/Lymphatus/caesium-image-compressor/releases/download/v2.8.5/caesium-image-compressor-2.8.5-macos.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 66656140
+  architectures:
+    - x86_64
+  min_macos: "12.0"

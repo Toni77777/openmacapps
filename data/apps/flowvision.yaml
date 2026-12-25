@@ -23,3 +23,14 @@ icon:
   commit: f3daa97b63847defa23d4319936b9a356fbc801d
   path: FlowVision/Resources/Assets.xcassets/AppIcon.appiconset/icon.png
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:03:06Z"
+  release_tag: 1.7.6
+  source_url: https://github.com/netdcy/FlowVision/releases/download/1.7.6/FlowVision.1.7.6.Xcode26.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 44847724
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

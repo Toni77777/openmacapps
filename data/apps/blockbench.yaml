@@ -23,3 +23,14 @@ icon:
   commit: a9603c8f144de07ef2fad03102fe0ef648ff014e
   path: build/icon.png
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:00:52Z"
+  release_tag: v5.2.4
+  source_url: https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_arm64_5.2.4.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 322006094
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

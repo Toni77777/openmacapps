@@ -33,3 +33,14 @@ icon:
   commit: 3a0cdcd40c5f53584a2fd9cf9dde6007276b31ce
   path: QLMarkdown/Assets.xcassets/AppIcon.appiconset/103432698-ca1e0300-4bf4-11eb-849f-b30e37b13cb8.png
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:08:39Z"
+  release_tag: 1.5.7
+  source_url: https://github.com/sbarex/QLMarkdown/releases/download/1.5.7/QLMarkdown.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 63896352
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

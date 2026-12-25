@@ -23,3 +23,14 @@ icon:
   commit: 71e7b0b53cd98f520f84cb17b31bac6f1ef947cc
   path: resources/icons/meshlab.png
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:06:19Z"
+  release_tag: MeshLab-2025.07
+  source_url: https://github.com/cnr-isti-vclab/meshlab/releases/download/MeshLab-2025.07/MeshLab2025.07-macos_arm64.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 108997985
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

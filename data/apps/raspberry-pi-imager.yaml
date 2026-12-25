@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-14T14:00:19Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:09:21Z"
+  release_tag: v2.1.0
+  source_url: https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 93642860
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.4"

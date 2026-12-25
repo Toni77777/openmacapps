@@ -19,3 +19,14 @@ github:
     published_at: "2026-11-29T04:58:35Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:04:55Z"
+  release_tag: v1.5.2
+  source_url: https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 201337345
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12"
