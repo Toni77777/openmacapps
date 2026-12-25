@@ -3,15 +3,11 @@
 // Usage: node scripts/icons/add.mjs --license <SPDX id> [--credit <holder>] [--terms <address>]
 //          [--license-file <path> | --license-url <address>] <app id> <path in the repository>
 // Read the rules in CONTRIBUTING.md first: the project has to allow this use of its icon.
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import sharp from "sharp";
-import { findContent, openApp, openRepository } from "../repository.mjs";
-
-const imagesDirectory = fileURLToPath(new URL("../../site/public/icons", import.meta.url));
+import { findContent } from "../images/content.mjs";
+import { importImages } from "../images/import.mjs";
+import { isMainModule } from "../shared/cli.mjs";
 
 /** Twice the sizes at which the site shows them, for high resolution displays. */
 const LARGE = 512;
@@ -97,36 +93,31 @@ export async function convert(source) {
   return { large: await copy(LARGE), small: await copy(SMALL) };
 }
 
-async function addIcon(id, path, { license, credit, terms, licenseFile, licenseUrl }) {
-  const { app, save } = openApp(id);
-  const temporary = mkdtempSync(join(tmpdir(), "icon-"));
-  try {
-    const repository = openRepository(app.repository, join(temporary, "repository"));
-    const licenseText = licenseUrl ? null : repository.readLicense(licenseFile);
-    const { large, small } = await convert(repository.read(path));
-
-    // Checks the values, so it goes before the changes to the images.
-    save("icon", {
-      commit: repository.commit,
-      path,
-      license,
-      ...(licenseUrl && { license_url: licenseUrl }),
-      ...(credit && { credit }),
-      ...(terms && { terms_url: terms }),
-    });
-
-    const directory = join(imagesDirectory, id);
-    rmSync(directory, { recursive: true, force: true });
-    mkdirSync(directory, { recursive: true });
-    writeFileSync(join(directory, "large.webp"), large);
-    writeFileSync(join(directory, "small.webp"), small);
-    if (licenseText) writeFileSync(join(directory, "LICENSE.txt"), licenseText);
-  } finally {
-    rmSync(temporary, { recursive: true, force: true });
-  }
+function addIcon(id, path, { license, credit, terms, licenseFile, licenseUrl }) {
+  return importImages({
+    id,
+    section: "icon",
+    folder: "icons",
+    licenseFile,
+    licenseUrl,
+    async convert({ commit, read }) {
+      const { large, small } = await convert(read(path));
+      return {
+        value: {
+          commit,
+          path,
+          license,
+          ...(licenseUrl && { license_url: licenseUrl }),
+          ...(credit && { credit }),
+          ...(terms && { terms_url: terms }),
+        },
+        files: { "large.webp": large, "small.webp": small },
+      };
+    },
+  });
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isMainModule(import.meta.url)) {
   const { values, positionals } = parseArgs({
     options: {
       license: { type: "string" },

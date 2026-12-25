@@ -8,8 +8,9 @@ import { build, buildBinary } from "plist";
 import { analyseApp } from "../scripts/bundle/analyse.mjs";
 import { readMachO } from "../scripts/bundle/macho.mjs";
 import { fetchCask, fetchLatestMacRelease, fetchLatestRelease, namedArch, rankAssets, unpackApp } from "../scripts/bundle/release.mjs";
-import { analyseRelease, writeBundle } from "../scripts/bundle/sync.mjs";
-import { checkApp } from "../scripts/validate.mjs";
+import { analyseRelease } from "../scripts/bundle/sync.mjs";
+import { setSection } from "../scripts/shared/app-file.mjs";
+import { checkApp } from "../scripts/shared/check-app.mjs";
 
 const CPU = { arm64: 0x0100000c, x86_64: 0x01000007, i386: 7 };
 const APPKIT = "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit";
@@ -245,7 +246,7 @@ test("moves on when a file holds no app, and reports when none does", async () =
 test("writes a section that passes the schema and keeps the rest", async () => {
   const complete = readFileSync(new URL("fixtures/complete.yaml", import.meta.url), "utf8");
   const bundle = await analyseRelease("1.0", [asset("App.dmg")], async () => facts);
-  const text = writeBundle(complete, bundle);
+  const text = setSection(complete, "bundle", bundle);
   const { app, errors } = checkApp("example-app.yaml", text);
   assert.deepEqual(errors, []);
   assert.deepEqual(app.bundle, bundle);

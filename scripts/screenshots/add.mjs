@@ -3,15 +3,11 @@
 // Usage: node scripts/screenshots/add.mjs --license <SPDX id> [--credit <holder>]
 //          [--license-file <path>] <app id> <path in the repository> ...
 // Read the rules in CONTRIBUTING.md first: the license has to cover the images.
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import sharp from "sharp";
-import { findContent, openApp, openRepository } from "../repository.mjs";
-
-const imagesDirectory = fileURLToPath(new URL("../../site/public/screenshots", import.meta.url));
+import { findContent } from "../images/content.mjs";
+import { importImages } from "../images/import.mjs";
+import { isMainModule } from "../shared/cli.mjs";
 
 /** Twice the size at which the site shows them, for high resolution displays. */
 const MAX_SIDE = 1400;
@@ -36,35 +32,29 @@ export async function convert(source) {
   return { data, width: info.width, height: info.height };
 }
 
-async function addScreenshots(id, paths, { license, credit, licenseFile }) {
-  const { app, save } = openApp(id);
-  const temporary = mkdtempSync(join(tmpdir(), "screenshots-"));
-  try {
-    const repository = openRepository(app.repository, join(temporary, "repository"));
-    const licenseText = repository.readLicense(licenseFile);
-    const images = [];
-    for (const path of paths) images.push(await convert(repository.read(path)));
-
-    // Checks the values, so it goes before the changes to the images.
-    save("screenshots", {
-      commit: repository.commit,
-      license,
-      ...(credit && { credit }),
-      files: images.map(({ width, height }, index) => ({ path: paths[index], width, height })),
-    });
-
-    const directory = join(imagesDirectory, id);
-    rmSync(directory, { recursive: true, force: true });
-    mkdirSync(directory, { recursive: true });
-    images.forEach(({ data }, index) => writeFileSync(join(directory, `${index + 1}.webp`), data));
-    writeFileSync(join(directory, "LICENSE.txt"), licenseText);
-    return images.length;
-  } finally {
-    rmSync(temporary, { recursive: true, force: true });
-  }
+function addScreenshots(id, paths, { license, credit, licenseFile }) {
+  return importImages({
+    id,
+    section: "screenshots",
+    folder: "screenshots",
+    licenseFile,
+    async convert({ commit, read }) {
+      const images = [];
+      for (const path of paths) images.push({ path, ...(await convert(read(path))) });
+      return {
+        value: {
+          commit,
+          license,
+          ...(credit && { credit }),
+          files: images.map(({ path, width, height }) => ({ path, width, height })),
+        },
+        files: Object.fromEntries(images.map(({ data }, index) => [`${index + 1}.webp`, data])),
+      };
+    },
+  });
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isMainModule(import.meta.url)) {
   const { values, positionals } = parseArgs({
     options: {
       license: { type: "string" },
@@ -80,10 +70,10 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     );
     process.exit(1);
   }
-  const count = await addScreenshots(id, paths, {
+  await addScreenshots(id, paths, {
     license: values.license,
     credit: values.credit,
     licenseFile: values["license-file"],
   });
-  console.log(`${id}: ${count} screenshot(s) added.`);
+  console.log(`${id}: ${paths.length} screenshot(s) added.`);
 }

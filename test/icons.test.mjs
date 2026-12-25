@@ -5,8 +5,8 @@ import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 import { convert, readIcns } from "../scripts/icons/add.mjs";
-import { findContent } from "../scripts/repository.mjs";
-import { checkApp } from "../scripts/validate.mjs";
+import { findContent } from "../scripts/images/content.mjs";
+import { checkApp } from "../scripts/shared/check-app.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 

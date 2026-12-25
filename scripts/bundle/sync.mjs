@@ -1,29 +1,22 @@
 // Analyses the latest release of each app and writes the "bundle" section of its data file.
 // Usage: node scripts/bundle/sync.mjs [--force] [app id ...]
 // Set GITHUB_TOKEN to raise the GitHub API rate limit.
-import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { basename, join, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
+import { basename, join } from "node:path";
 import { parseArgs } from "node:util";
-import { parseDocument } from "yaml";
+import { listAppIds, openSection, toTimestamp } from "../shared/app-file.mjs";
+import { isMainModule } from "../shared/cli.mjs";
+import { withTemporaryDirectory } from "../shared/temporary.mjs";
 import { analyseApp } from "./analyse.mjs";
 import { download, fetchCask, fetchLatestMacRelease, fetchLatestRelease, namedArch, rankAssets, unpackApp } from "./release.mjs";
-import { checkApp } from "../validate.mjs";
-
-const appsDirectory = fileURLToPath(new URL("../../data/apps", import.meta.url));
 
 /** Downloads one release file and analyses the app in it. Returns null when it holds no app. */
-async function analyseAsset({ name, url }, appName) {
-  const directory = mkdtempSync(join(tmpdir(), "bundle-"));
-  try {
+function analyseAsset({ name, url }, appName) {
+  return withTemporaryDirectory("bundle-", async (directory) => {
     const archive = join(directory, basename(name));
     await download(url, archive);
     const app = unpackApp(archive, join(directory, "unpacked"), appName);
     return app && analyseApp(app);
-  } finally {
-    rmSync(directory, { recursive: true, force: true });
-  }
+  });
 }
 
 /**
@@ -46,7 +39,7 @@ export async function analyseRelease(tag, candidates, analyse = analyseAsset) {
     }
 
     return {
-      checked_at: new Date().toISOString().replace(/\.\d+Z$/, "Z"),
+      checked_at: toTimestamp(new Date()),
       release_tag: tag,
       source_url: asset.url,
       ...facts,
@@ -56,24 +49,13 @@ export async function analyseRelease(tag, candidates, analyse = analyseAsset) {
   return null;
 }
 
-/** Sets the "bundle" section and keeps the rest of the file, comments included. */
-export function writeBundle(text, bundle) {
-  const doc = parseDocument(text, { version: "1.1" });
-  doc.set("bundle", doc.createNode(bundle));
-  // Without these options long lines are folded and [a, b] turns into [ a, b ].
-  return doc.toString({ lineWidth: 0, flowCollectionPadding: false });
-}
-
 async function updateApp(id, force) {
-  const file = join(appsDirectory, `${id}.yaml`);
-  const text = readFileSync(file, "utf8");
-  const { app, errors } = checkApp(`${id}.yaml`, text);
-  if (errors.length > 0) throw new Error(errors.join("; "));
+  const { app, current, save } = openSection(id, "bundle");
 
   let bundle = null;
   if (app.install.some(({ method }) => method !== "source")) {
     const analyse = (file) => analyseAsset(file, app.name);
-    const isKnown = (tag) => !force && app.bundle?.release_tag === tag;
+    const isKnown = (tag) => !force && current?.release_tag === tag;
 
     const release = await fetchLatestRelease(app.repository, process.env.GITHUB_TOKEN);
     if (release && isKnown(release.tag)) return `unchanged: ${release.tag}`;
@@ -95,25 +77,20 @@ async function updateApp(id, force) {
       const files = release ? release.assets.map(({ name }) => name).join(", ") || "no files" : "no release";
       return `skipped: no Mac app found. GitHub: ${release?.tag ?? "-"} (${files}). Homebrew: ${token ?? "-"}`;
     }
-  } else if (app.bundle === null) {
+  } else if (current === null) {
     return "unchanged: built from source only";
   }
 
-  const updated = writeBundle(text, bundle);
-  const problems = checkApp(`${id}.yaml`, updated).errors;
-  if (problems.length > 0) throw new Error(problems.join("; "));
-  writeFileSync(file, updated);
+  save(bundle);
   return bundle ? `updated: ${JSON.stringify(bundle)}` : "updated: built from source only";
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isMainModule(import.meta.url)) {
   const { values, positionals } = parseArgs({
     options: { force: { type: "boolean", default: false } },
     allowPositionals: true,
   });
-  const ids = positionals.length > 0
-    ? positionals
-    : readdirSync(appsDirectory).filter((file) => file.endsWith(".yaml")).map((file) => basename(file, ".yaml")).sort();
+  const ids = positionals.length > 0 ? positionals : listAppIds();
 
   // One broken release must not stop the others.
   for (const id of ids) {
