@@ -5,6 +5,7 @@ import { PageHeading } from "@/components/page-heading";
 import { FACETS, valueLabel } from "@/lib/catalogue";
 import { CATEGORY_IDS } from "@/lib/categories";
 import { getEntries } from "@/lib/entries";
+import { pageMetadata } from "@/lib/metadata";
 import { getSubcategories } from "@/lib/subcategories";
 
 const OTHER_FACETS = FACETS.filter((facet) => facet !== "category");
@@ -18,8 +19,13 @@ export function generateStaticParams() {
 export async function generateMetadata({
   params,
 }: PageProps<"/categories/[category]">): Promise<Metadata> {
-  const label = valueLabel("category", (await params).category);
-  return { title: label, description: `Open source Mac apps in the category “${label}”.` };
+  const { category } = await params;
+  const label = valueLabel("category", category);
+  return pageMetadata({
+    title: label,
+    description: `Open source Mac apps in the category “${label}”.`,
+    path: `/categories/${category}/`,
+  });
 }
 
 export default async function CategoryPage({ params }: PageProps<"/categories/[category]">) {

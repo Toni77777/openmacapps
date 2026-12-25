@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { AppList } from "@/components/app-list";
 import { PageHeading } from "@/components/page-heading";
 import { getEntries } from "@/lib/entries";
+import { pageMetadata } from "@/lib/metadata";
 import { COLLECTIONS } from "@/lib/picks";
 
 export const dynamicParams = false;
@@ -17,7 +18,9 @@ export async function generateMetadata({
   params,
 }: PageProps<"/collections/[id]">): Promise<Metadata> {
   const collection = findCollection((await params).id);
-  return { title: collection?.title, description: collection?.description };
+  if (!collection) return {};
+  const { id, title, description } = collection;
+  return pageMetadata({ title, description, path: `/collections/${id}/` });
 }
 
 export default async function CollectionPage({ params }: PageProps<"/collections/[id]">) {

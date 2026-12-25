@@ -21,7 +21,6 @@ const onest = localFont({
 export const metadata: Metadata = {
   title: { default: `${SITE_NAME}: open source Mac apps`, template: `%s · ${SITE_NAME}` },
   description: SITE_DESCRIPTION,
-  openGraph: { siteName: SITE_NAME, type: "website" },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

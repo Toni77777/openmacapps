@@ -58,6 +58,12 @@ export function valueLabel(facet: Facet, value: string): string {
   return VALUE_LABELS[facet][value] ?? value;
 }
 
+/** The framework when it says more than the kind of app, as in "Tauri" instead of "Other". */
+export function builtWithLabel({ runtime, framework }: Entry): string {
+  const hasFramework = runtime !== "native" && runtime !== NO_BUILD;
+  return (hasFramework && framework) || valueLabel("runtime", runtime);
+}
+
 export function toEntry(app: App): Entry {
   const { github, bundle } = app;
   return {
