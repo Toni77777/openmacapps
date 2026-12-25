@@ -10,8 +10,8 @@
   --accent: light-dark(#3b34b8, #aeb0ff);
   --on-accent: light-dark(#ffffff, #14153a);
   --star: #ffc800;
-  --slow: light-dark(#a86400, #f0b14d);
-  --abandoned: light-dark(#b3261e, #ff8a80);
+  --caution: light-dark(#a86400, #f0b14d);
+  --inactive: light-dark(#b3261e, #ff8a80);
 
   /* Text is regular. Only headings and names are heavier, so that they are what the eye finds. */
   --weight-name: 500;

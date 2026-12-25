@@ -29,7 +29,7 @@ github:
     tag: v3.6.0
     published_at: "2022-10-27T18:41:50Z"
   archived: false
-  status: abandoned
+  status: inactive
 icon:
   commit: c42692fa63ac71ed192e01684beb78a1b864aa88
   path: build/icon.icns

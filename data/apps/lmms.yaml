@@ -17,7 +17,7 @@ github:
     tag: v1.2.2
     published_at: "2020-07-04T12:35:12Z"
   archived: false
-  status: active
+  status: old-release
 icon:
   commit: 1fe6e87832bfc8fd207c6442345515dd048bb7ca
   path: cmake/apple/icon.icns

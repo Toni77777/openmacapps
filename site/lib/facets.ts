@@ -20,7 +20,12 @@ export const FACET_LABELS: Record<Facet, string> = {
 const VALUE_LABELS: Record<Exclude<Facet, "license">, Record<string, string>> = {
   category: Object.fromEntries(CATEGORY_IDS.map((id) => [id, CATEGORIES[id].label])),
   runtime: { native: "Native", electron: "Electron", other: "Other", [NO_BUILD]: "No ready-made build" },
-  status: { active: "Active", slow: "Slow", abandoned: "Abandoned" },
+  status: {
+    active: "Active",
+    "old-release": "Old release",
+    quiet: "Quiet",
+    inactive: "Inactive",
+  },
 };
 
 export function valueLabel(facet: Facet, value: string): string {

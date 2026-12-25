@@ -31,13 +31,16 @@ An app without this section gets an icon that the site draws. [CONTRIBUTING.md](
 
 The [Update GitHub metadata](../.github/workflows/github-metadata.yml) workflow refreshes `github` in every file once a day. To run it on your machine, use `GITHUB_TOKEN=... npm run sync:github`.
 
-`status` depends on the last commit to the default branch or the last stable release, whichever is newer:
+`status` depends on the last commit to the default branch and the last stable release:
 
-| Status | Last activity |
+| Status | Meaning |
 |---|---|
-| `active` | up to 180 days ago |
-| `slow` | up to 730 days ago |
-| `abandoned` | more than 730 days ago, or the repository is archived |
+| `active` | a commit or a release in the last 180 days |
+| `old-release` | the same, but the last release is more than 730 days old |
+| `quiet` | no commit or release for more than 180 days |
+| `inactive` | no commit or release for more than 730 days, or the repository is archived |
+
+[METHODOLOGY.md](../METHODOLOGY.md#project-status) explains what it does and doesn't tell.
 
 ## Bundle data
 

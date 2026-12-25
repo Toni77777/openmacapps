@@ -30,7 +30,7 @@ github:
     tag: v1.6.3
     published_at: "2022-04-29T11:27:18Z"
   archived: false
-  status: abandoned
+  status: inactive
 icon:
   commit: c16b6a413dda7bc0b793b897522e0c4ee0ffc716
   path: LyricsX/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png

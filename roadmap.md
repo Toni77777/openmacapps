@@ -26,7 +26,7 @@ Positioning: open alternatives to paid Mac apps. Paid apps are not listed in the
 |---|---|---|
 | Name, category, link to the repository | by hand, through a pull request | required |
 | License, stars, language, last commit, last release | GitHub API, automatically | required |
-| Project status: active, slow, abandoned | calculated from the dates of commits and releases | required |
+| Project status: active, old release, quiet, inactive | calculated from the dates of commits and releases | required |
 | Native or Electron, framework | from the bundle of the latest release | required if there is a ready-made build |
 | Size, Apple Silicon, minimum macOS | from the bundle of the latest release | required if there is a ready-made build |
 | Install method: Homebrew, download, build from source only | by hand or automatically | required |

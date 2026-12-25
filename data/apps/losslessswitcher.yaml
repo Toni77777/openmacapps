@@ -30,7 +30,7 @@ github:
     tag: "2.0"
     published_at: "2026-02-28T16:24:25Z"
   archived: false
-  status: slow
+  status: quiet
 icon:
   commit: d35aeed60291e04c6ac0aea1c3b1e21168c59c44
   path: Quality/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x-1024.png

@@ -30,7 +30,7 @@ github:
     tag: v2.1.7-beta
     published_at: "2021-10-29T10:42:32Z"
   archived: false
-  status: abandoned
+  status: inactive
 screenshots:
   commit: d624239058997c80118eaebe2e7f8331b3c765e0
   license: MIT

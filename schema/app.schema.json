@@ -270,7 +270,7 @@
         },
         "status": {
           "description": "Computed by a script from the fields above.",
-          "enum": ["active", "slow", "abandoned"]
+          "enum": ["active", "old-release", "quiet", "inactive"]
         }
       }
     },

@@ -16,7 +16,7 @@ github:
     tag: "1.49"
     published_at: "2025-08-04T03:30:53Z"
   archived: true
-  status: abandoned
+  status: inactive
 icon:
   commit: 2b92b84b5d7b95a578330a76d5a2ea6c261f678f
   path: dist/macos/icon.icns

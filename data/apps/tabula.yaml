@@ -18,7 +18,7 @@ github:
     tag: v1.2.1
     published_at: "2018-06-04T15:29:12Z"
   archived: false
-  status: slow
+  status: quiet
 bundle:
   checked_at: "2026-12-25T01:10:37Z"
   release_tag: v1.2.1

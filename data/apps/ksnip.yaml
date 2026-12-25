@@ -28,7 +28,7 @@ github:
     tag: v1.10.1
     published_at: "2023-03-15T09:43:53Z"
   archived: false
-  status: active
+  status: old-release
 icon:
   commit: fbabbeaf888a779a2756485c027600f50b5bac7c
   path: desktop/ksnip.svg

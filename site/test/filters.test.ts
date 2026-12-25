@@ -14,7 +14,7 @@ import { makeEntry } from "../testing/make-entry.ts";
 const entries = [
   makeEntry("Alpha", { description: "Takes notes", alternativeTo: ["Notes Pro"] }),
   makeEntry("Beta", { runtime: "electron", license: "unknown" }),
-  makeEntry("Gamma", { category: "tasks", license: "GPL-3.0", status: "slow", runtime: "unchecked" }),
+  makeEntry("Gamma", { category: "tasks", license: "GPL-3.0", status: "quiet", runtime: "unchecked" }),
 ];
 const options = facetOptions(entries);
 const ids = (filters: Partial<typeof NO_FILTERS>) =>
@@ -46,7 +46,7 @@ test("offers choices for missing facts only when some are missing", () => {
   const values = (facet: keyof typeof options) => options[facet].map(({ value }) => value);
   assert.deepEqual(values("license"), ["GPL-3.0", "MIT", "unknown"]);
   assert.deepEqual(values("runtime"), ["native", "electron", "other", "unchecked"]);
-  assert.deepEqual(values("status"), ["active", "slow", "abandoned"]);
+  assert.deepEqual(values("status"), ["active", "old-release", "quiet", "inactive"]);
 });
 
 test("native and light needs a native app with a known size below the limit", () => {
@@ -65,7 +65,13 @@ test("native and light needs a native app with a known size below the limit", ()
 });
 
 test("filters survive a round trip through the URL", () => {
-  const filters = { ...NO_FILTERS, query: "a & b", light: true, runtime: ["native", "electron"], status: ["slow"] };
+  const filters = {
+    ...NO_FILTERS,
+    query: "a & b",
+    light: true,
+    runtime: ["native", "electron"],
+    status: ["old-release"],
+  };
   assert.deepEqual(parseFilters(serializeFilters(filters), options), filters);
   assert.equal(serializeFilters(NO_FILTERS), "");
 });

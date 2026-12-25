@@ -29,19 +29,19 @@ export function AppList({ entries }: { entries: readonly Entry[] }) {
 }
 
 /**
- * What it is built with, its size, and a warning when the project has slowed down or stopped.
+ * What it is built with, its size and whether the project is alive.
  * Facts that are not checked yet are left out; the app page says so.
  */
 function Facts({ entry }: { entry: Entry }) {
-  const isChecked = entry.runtime !== UNCHECKED;
-  const warning = entry.status === "slow" || entry.status === "abandoned";
-  if (!isChecked && !warning) return null;
+  const hasRuntime = entry.runtime !== UNCHECKED;
+  const hasStatus = entry.status !== UNCHECKED;
+  if (!hasRuntime && !hasStatus) return null;
 
   return (
     <p className={styles.facts}>
-      {isChecked && <span>{builtWithLabel(entry)}</span>}
+      {hasRuntime && <span>{builtWithLabel(entry)}</span>}
       {entry.sizeBytes !== null && <span>{formatSize(entry.sizeBytes)}</span>}
-      {warning && (
+      {hasStatus && (
         <span>
           <StatusMark status={entry.status} />
           {valueLabel("status", entry.status)}

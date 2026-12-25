@@ -4,7 +4,7 @@ import { formatDate, formatInteger, formatSize } from "@/lib/format";
 import type { App, BundleFacts, GitHubFacts } from "@/lib/types";
 import styles from "./fact-sheet.module.css";
 import { Glyph } from "./glyph";
-import { StatusMark } from "./status-mark";
+import { ProjectStatus } from "./project-status";
 
 /** Everything that was checked about an app, with the date and the source. */
 export function FactSheet({ app }: { app: App }) {
@@ -21,7 +21,10 @@ export function FactSheet({ app }: { app: App }) {
         </p>
       )}
       {github ? (
-        <GitHubGroup app={app} github={github} />
+        <>
+          <ProjectStatus github={github} />
+          <GitHubGroup app={app} github={github} />
+        </>
       ) : (
         <p className={styles.missing}>GitHub data is not checked yet.</p>
       )}
@@ -73,20 +76,8 @@ function processorDetail(architectures: BundleFacts["architectures"]) {
 }
 
 function GitHubGroup({ app, github }: { app: App; github: GitHubFacts }) {
-  const release = github.last_release;
   return (
     <dl className={styles.more}>
-      <Fact name="Activity">
-        <StatusMark status={github.status} />
-        {valueLabel("status", github.status)}
-        <Detail>
-          {github.archived ? "archived by its owner" : `commit ${formatDate(github.last_commit_at)}`}
-        </Detail>
-      </Fact>
-      <Fact name="Last release">
-        {release ? release.tag : "None"}
-        <Detail>{release && formatDate(release.published_at)}</Detail>
-      </Fact>
       <Fact name="License">
         {app.license ? (
           <a href={app.license_url}>{app.license}</a>

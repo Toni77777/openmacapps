@@ -44,15 +44,22 @@ If GitHub can't be read for an app, its file keeps the previous data and the pre
 
 ### Project status
 
-The status depends on the last commit or the last release, whichever is newer. The limits are set in [`status.mjs`](scripts/github/status.mjs):
+The status answers whether a project is still alive. It is calculated from `last_commit_at`, `last_release` and `archived`. The limits are set in [`status.mjs`](scripts/github/status.mjs):
 
-| Status | Last activity |
-|---|---|
-| `active` | Up to 180 days ago |
-| `slow` | More than 180 and up to 730 days ago |
-| `abandoned` | More than 730 days ago, or the repository is archived |
+| Status | On the site | Meaning |
+|---|---|---|
+| `active` | Active | A commit or a release in the last 180 days, and the last release is at most 730 days old |
+| `old-release` | Old release | A commit in the last 180 days, but the last release is more than 730 days old |
+| `quiet` | Quiet | The newer of the last commit and the last release is more than 180 and up to 730 days old |
+| `inactive` | Inactive | Both are more than 730 days old, or the owner archived the repository |
 
-The status only measures activity. A small, finished app can be `slow` and still work well, and a commit that only touches documentation counts as activity.
+A project without releases on GitHub is judged by its commits alone. Many large projects, such as Firefox and Blender, publish their releases elsewhere.
+
+What the status does not tell:
+
+- **Whether the app works.** A small, finished app can be `quiet` or `inactive` and still work well. That is why the site doesn't call a project abandoned.
+- **What changed.** A commit that only touches documentation counts as activity.
+- **Whether there are test builds.** Pre-releases don't count, so a project that has only published those for more than two years is `old-release`.
 
 ## Bundle data
 
