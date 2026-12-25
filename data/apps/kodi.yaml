@@ -19,14 +19,3 @@ github:
     published_at: "2025-10-31T17:21:33Z"
   archived: false
   status: active
-bundle:
-  checked_at: "2026-12-25T01:16:30Z"
-  release_tag: 21.3-Omega
-  source_url: https://mirrors.kodi.tv/releases/osx/arm64/kodi-21.3-Omega-arm64.dmg
-  runtime: native
-  framework: AppKit
-  size_bytes: 186786240
-  architectures:
-    - arm64
-    - x86_64
-  min_macos: "11.0"

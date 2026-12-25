@@ -20,11 +20,11 @@ github:
   archived: false
   status: active
 bundle:
-  checked_at: "2026-12-25T01:02:09Z"
+  checked_at: "2026-12-25T01:24:46Z"
   release_tag: release-9-7-0
   source_url: https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/Cyberduck-9.7.0.46636.zip
-  runtime: other
-  framework: Java
+  runtime: native
+  framework: AppKit
   size_bytes: 294965859
   architectures:
     - arm64

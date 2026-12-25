@@ -19,11 +19,11 @@ github:
   archived: false
   status: active
 bundle:
-  checked_at: "2026-12-25T01:02:32Z"
+  checked_at: "2026-12-25T01:24:45Z"
   release_tag: 4.3.1
   source_url: https://github.com/arsenetar/dupeguru/releases/download/4.3.1/dupeguru_macOS_Qt_4.3.1.zip
   runtime: other
-  framework: null
+  framework: Qt
   size_bytes: 162213265
   architectures:
     - arm64

@@ -1,13 +1,13 @@
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, renameSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
 import { build, buildBinary } from "plist";
 import { analyseApp } from "../scripts/bundle/analyse.mjs";
 import { readMachO } from "../scripts/bundle/macho.mjs";
-import { fetchCask, fetchLatestRelease, namedArch, rankAssets, unpackApp } from "../scripts/bundle/release.mjs";
+import { fetchCask, fetchLatestMacRelease, fetchLatestRelease, namedArch, rankAssets, unpackApp } from "../scripts/bundle/release.mjs";
 import { analyseRelease, writeBundle } from "../scripts/bundle/sync.mjs";
 import { checkApp } from "../scripts/validate.mjs";
 
@@ -75,9 +75,11 @@ function makeApp(directory, { executable = machO(COCOA_APP), info = {}, files = 
   const contents = {
     "MacOS/Example": executable,
     "Info.plist": plist({ CFBundleExecutable: "Example", ...info }),
+    "Resources/Base.lproj/MainMenu.nib": "",
     ...files,
   };
   for (const [path, data] of Object.entries(contents)) {
+    if (data === null) continue;
     const file = join(app, "Contents", path);
     mkdirSync(join(file, ".."), { recursive: true });
     writeFileSync(file, data);
@@ -124,6 +126,47 @@ for (const [framework, runtime, file] of bundled) {
   });
 }
 
+const otherEvidence = [
+  ["native", "AppKit", "Objective-C code without interface files", { files: { "Resources/Base.lproj/MainMenu.nib": null } }],
+  ["other", null, "C++ and Objective-C code without interface files", {
+    executable: machO({ ...COCOA_APP, libraries: [APPKIT, "/usr/lib/libc++.1.dylib"] }),
+    files: { "Resources/Base.lproj/MainMenu.nib": null },
+  }],
+  ["native", "AppKit", "a launcher with interface files", { executable: machO(), files: { "Resources/en.lproj/Player.nib": "" } }],
+  ["other", null, "a launcher with only a main menu", { executable: machO() }],
+  ["other", null, "interface files of a framework", {
+    executable: machO(), files: { "Frameworks/Sparkle.framework/Resources/Update.nib": "" },
+  }],
+  ["other", ".NET", "the .NET runtime", { files: { "MonoBundle/libcoreclr.dylib": "" } }],
+  ["other", "Java", "the Java runtime", { files: { "runtime/Contents/Home/lib/server/libjvm.dylib": "" } }],
+  ["native", "AppKit", "Java and its own interface files", {
+    files: { "PlugIns/Runtime.jre/libjvm.dylib": "", "Resources/en.lproj/Browser.nib": "" },
+  }],
+  ["other", "Dear ImGui", "Dear ImGui", { executable: machO({ ...COCOA_APP, text: "ImGui" }) }],
+  ["other", "Gecko", "Gecko", { files: { "MacOS/XUL": "" } }],
+  ["other", "Qt", "Qt next to CEF", {
+    files: { "Frameworks/QtCore.framework/QtCore": "", "Frameworks/Chromium Embedded Framework.framework/x": "" },
+  }],
+];
+for (const [runtime, framework, what, options] of otherEvidence) {
+  test(`detects ${framework ?? "an unknown framework"} (${runtime}) from ${what}`, () => {
+    const facts = analyse(options);
+    assert.deepEqual([facts.runtime, facts.framework], [runtime, framework]);
+  });
+}
+
+test("finds the main program like macOS does", () => {
+  assert.equal(analyse({ info: { CFBundleExecutable: "EXAMPLE" } }).framework, "AppKit");
+  assert.equal(analyse({ info: { CFBundleExecutable: "" } }).framework, "AppKit");
+  const files = { "MacOS/helper": machO({ arch: "x86_64" }), "MacOS/program": machO({ ...COCOA_APP, text: "larger" }) };
+  assert.equal(analyse({ executable: "#!/bin/sh\n", files }).framework, "AppKit");
+});
+
+test("reads an Info.plist with a malformed header", () => {
+  const plist = (value) => build(value).replaceAll(/<(\?xml|!DOCTYPE|plist)[^>]*>/g, (tag) => tag.replaceAll('"', ""));
+  assert.equal(analyse({ info: { LSMinimumSystemVersion: "14.0" }, plist }).min_macos, "14.0");
+});
+
 test("prefers the declared minimum macOS and falls back to the executable", () => {
   assert.equal(analyse({ info: { LSMinimumSystemVersion: "12" } }).min_macos, "12");
   assert.equal(analyse({ info: { LSMinimumSystemVersion: "" } }).min_macos, "13.0");
@@ -146,8 +189,7 @@ test("counts file sizes once, without following symlinks", () => {
 });
 
 test("rejects a bundle without a usable executable", () => {
-  assert.throws(() => analyse({ info: { CFBundleExecutable: "Missing" } }), /not found/);
-  assert.throws(() => analyse({ executable: "#!/bin/sh\n" }), /not a 64-bit Mach-O/);
+  assert.throws(() => analyse({ executable: "#!/bin/sh\n" }), /no 64-bit program in .*Example/);
 });
 
 test("ranks release files", () => {
@@ -216,6 +258,16 @@ test("reads the latest release from the GitHub API", async (t) => {
   assert.equal(mock.mock.calls[0].arguments[1].headers.authorization, "Bearer secret");
   assert.equal(await fetchLatestRelease(repository), null);
   await assert.rejects(fetchLatestRelease(repository), /403/);
+});
+
+test("finds the newest release with a Mac build", async (t) => {
+  const release = (tag_name, name, rest) => ({ tag_name, assets: [{ ...asset(name), browser_download_url: asset(name).url }], ...rest });
+  t.mock.method(globalThis, "fetch", async () => Response.json([
+    release("v4", "App.dmg", { draft: true }), release("windows/3", "App.exe"), release("cli-3", "tool.zip"),
+    release("v2-beta", "App-mac.zip", { prerelease: true }), release("v1", "App.dmg"),
+  ]));
+  const { tag, assets } = await fetchLatestMacRelease("https://github.com/example/example-app");
+  assert.deepEqual([tag, assets], ["v2-beta", [asset("App-mac.zip")]]);
 });
 
 test("reads the build that Homebrew installs", async (t) => {
@@ -294,5 +346,15 @@ test("prefers the app with the name from the data file", { skip: !sevenZip && "7
     const unpacked = (name) => unpackApp(join(directory, "app.zip"), join(directory, "out"), name);
     assert.equal(unpacked("MyApp"), join(directory, "out/My App.app"));
     assert.equal(unpacked("Other"), join(directory, "out/Tool.app"));
+
+    renameSync(join(directory, "Tool.app"), join(directory, "Tool Installer.app"));
+    spawnSync(sevenZip, ["a", "installer.zip", "Tool Installer.app"], { cwd: directory });
+    assert.equal(unpackApp(join(directory, "installer.zip"), join(directory, "out"), "Tool"), null);
+
+    const inside = "Tool Installer.app/Contents/Resources/Tool.app";
+    mkdirSync(join(directory, inside, "Contents"), { recursive: true });
+    writeFileSync(join(directory, inside, "Contents/Info.plist"), "");
+    spawnSync(sevenZip, ["a", "nested.zip", "Tool Installer.app"], { cwd: directory });
+    assert.equal(unpackApp(join(directory, "nested.zip"), join(directory, "out"), "Tool"), join(directory, "out", inside));
   });
 });

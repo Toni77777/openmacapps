@@ -17,14 +17,3 @@ github:
   last_release: null
   archived: false
   status: active
-bundle:
-  checked_at: "2026-12-25T01:20:04Z"
-  release_tag: "162.0"
-  source_url: https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/162.0/mac/en-US/Thunderbird%20162.0.dmg
-  runtime: other
-  framework: null
-  size_bytes: 581412536
-  architectures:
-    - arm64
-    - x86_64
-  min_macos: 10.15.0

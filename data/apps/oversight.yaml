@@ -10,12 +10,12 @@ install:
   - method: download
     url: https://github.com/objective-see/OverSight/releases/latest
 bundle:
-  checked_at: "2026-12-24T22:13:17Z"
+  checked_at: "2026-12-25T01:25:31Z"
   release_tag: v2.4.0
   source_url: https://github.com/objective-see/OverSight/releases/download/v2.4.0/OverSight_2.4.0.zip
   runtime: native
   framework: AppKit
-  size_bytes: 5155856
+  size_bytes: 3231614
   architectures:
     - arm64
     - x86_64

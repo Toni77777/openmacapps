@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { parseDocument } from "yaml";
 import { analyseApp } from "./analyse.mjs";
-import { download, fetchCask, fetchLatestRelease, namedArch, rankAssets, unpackApp } from "./release.mjs";
+import { download, fetchCask, fetchLatestMacRelease, fetchLatestRelease, namedArch, rankAssets, unpackApp } from "./release.mjs";
 import { checkApp } from "../validate.mjs";
 
 const appsDirectory = fileURLToPath(new URL("../../data/apps", import.meta.url));
@@ -85,6 +85,11 @@ async function updateApp(id, force) {
       if (cask && isKnown(cask.tag)) return `unchanged: ${cask.tag} from Homebrew`;
       bundle = cask && (await analyseRelease(cask.tag, cask.files, analyse));
     }
+    if (!bundle) {
+      const earlier = await fetchLatestMacRelease(app.repository, process.env.GITHUB_TOKEN);
+      if (earlier && isKnown(earlier.tag)) return `unchanged: ${earlier.tag}`;
+      bundle = earlier && (await analyseRelease(earlier.tag, rankAssets(earlier.assets), analyse));
+    }
     // The build may be published elsewhere, so this is not proof that there is none.
     if (!bundle) {
       const files = release ? release.assets.map(({ name }) => name).join(", ") || "no files" : "no release";
@@ -115,7 +120,8 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     try {
       console.log(`${id}: ${await updateApp(id, values.force)}`);
     } catch (error) {
-      console.error(`${id}: failed: ${error.message}`);
+      // fetch hides the reason of a network error in its cause.
+      console.error(`${id}: failed: ${[error.message, error.cause?.message].filter(Boolean).join(": ")}`);
       process.exitCode = 1;
     }
   }

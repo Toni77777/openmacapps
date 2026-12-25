@@ -1,23 +1,24 @@
 // Works out how an unpacked .app was built. Nothing in the bundle is executed.
-import { existsSync, lstatSync, readFileSync, readdirSync } from "node:fs";
-import { basename, join } from "node:path";
+import { lstatSync, readFileSync, readdirSync } from "node:fs";
+import { basename, join, relative } from "node:path";
 import { parse, parseBinary } from "plist";
 import { readMachO } from "./macho.mjs";
 
 const VERSION = /^\d+(\.\d+){0,2}$/;
 
 // Toolkits that ship as separate files in the bundle, matched against file names.
-// Order matters: Electron and NW.js also contain Chromium.
+// Order matters: Electron and NW.js also contain Chromium, and Qt apps can embed CEF.
 const BUNDLED_TOOLKITS = [
   ["Electron", /^Electron Framework\.framework$/],
   ["NW.js", /^nwjs Framework\.framework$/],
-  ["CEF", /^Chromium Embedded Framework\.framework$/],
+  ["Chromium", /^(Chromium|.+ Browser) Framework\.framework$/],
+  ["Gecko", /^XUL$/],
   ["Flutter", /^FlutterMacOS\.framework$/],
-  ["Qt", /^(QtCore\.framework|libQt\d*Core\..*dylib)$/],
+  ["Qt", /^(lib)?Qt\d*Core(\.framework|(\.\d+)*\.dylib)?$/],
+  ["CEF", /^Chromium Embedded Framework\.framework$/],
   ["GTK", /^libgtk-.*\.dylib$/],
   ["wxWidgets", /^libwx_.*\.dylib$/],
   ["Avalonia", /^libAvaloniaNative\.dylib$/],
-  ["Java", /^libjvm\.dylib$/],
 ];
 
 // Toolkits linked into the main executable, matched against its bytes.
@@ -28,6 +29,14 @@ const LINKED_TOOLKITS = [
   ["GPUI", "crates/gpui"],
   ["React Native", "RCTRootView"],
   ["wxWidgets", "wxEvtHandler"],
+  ["Lazarus", "TCocoaW"],
+  ["Qt", "QGuiApplication"],
+];
+
+// Language runtimes. An app that ships one usually draws its UI with a toolkit made for it.
+const RUNTIMES = [
+  ["Java", /^(libjvm\.dylib|JavaApplicationStub)$/],
+  [".NET", /^libcoreclr\.dylib$/],
 ];
 
 // Mangled name of SwiftUI.App.main(), the entry point of an app with the SwiftUI life cycle.
@@ -35,9 +44,14 @@ const SWIFTUI_APP_MAIN = "$s7SwiftUI3AppPAAE4mainyyFZ";
 
 export function readPlist(file) {
   const data = readFileSync(file);
-  return data.subarray(0, 6).toString("latin1") === "bplist"
-    ? parseBinary(data)
-    : parse(data.toString("utf8"));
+  if (data.subarray(0, 6).toString("latin1") === "bplist") return parseBinary(data);
+  const text = data.toString("utf8");
+  try {
+    return parse(text);
+  } catch {
+    // macOS also accepts a header that is not valid XML.
+    return parse(`<plist version="1.0">${text.slice(text.indexOf("<dict"))}`);
+  }
 }
 
 /** Lists real files and folders below a directory, without following symlinks. */
@@ -49,48 +63,77 @@ function* walk(directory) {
   }
 }
 
-function detectFramework(names, executable, slice) {
-  for (const [framework, pattern] of BUNDLED_TOOLKITS) {
-    if (names.some((name) => pattern.test(name))) {
-      return { runtime: framework === "Electron" ? "electron" : "other", framework };
-    }
-  }
-  for (const [framework, marker] of LINKED_TOOLKITS) {
-    if (executable.includes(marker)) return { runtime: "other", framework };
-  }
+const findByFile = (list, names) => list.find(([, pattern]) => names.some((name) => pattern.test(name)))?.[0];
+
+function detectFramework(app, entries, executable, slice) {
+  const names = entries.map(({ name }) => name);
+  const bundled = findByFile(BUNDLED_TOOLKITS, names);
+  if (bundled) return { runtime: bundled === "Electron" ? "electron" : "other", framework: bundled };
+  const linked = LINKED_TOOLKITS.find(([, marker]) => executable.includes(marker))?.[0];
+  if (linked) return { runtime: "other", framework: linked };
 
   const links = (name) => slice.libraries.some((library) => library.includes(`/${name}.framework/`));
   const has = (section) => slice.sections.has(section);
-  // Rust and Go programs that draw their own UI also link AppKit, so linking it proves nothing there.
+  // Ghostty has a debug panel made with Dear ImGui, but its own UI is SwiftUI.
+  if (executable.includes("ImGui") && !links("SwiftUI")) return { runtime: "other", framework: "Dear ImGui" };
+
+  // Interface files made with Xcode. Apps that draw their own UI have at most a main menu.
+  const interfaces = entries
+    .filter(({ path }) => /^Contents[/\\]Resources[/\\][^.]*(\.lproj[/\\])?[^/\\]+\.(nib|storyboardc)$/.test(relative(app, path)))
+    .map(({ name }) => name);
+  const hasOwnInterface = interfaces.some((name) => !/^MainMenu\./.test(name));
+
+  const runtime = findByFile(RUNTIMES, names);
+  if (runtime && !hasOwnInterface) return { runtime: "other", framework: runtime };
+
+  // Linking AppKit or having Objective-C classes proves nothing on its own: Rust, Go and C++
+  // programs that draw their own UI do so too.
   const isSwift = has("__swift5_types");
   const isRustOrGo = has("__gopclntab") || executable.includes("/rustc/");
-  if (!isSwift && (isRustOrGo || !has("__objc_classlist"))) return { runtime: "other", framework: null };
+  const isCpp = slice.libraries.some((library) => library.endsWith("/libc++.1.dylib"));
+  const isCocoa = has("__objc_classlist") && !isRustOrGo && (interfaces.length > 0 || !isCpp);
+  if (!isSwift && !hasOwnInterface && !isCocoa) return { runtime: "other", framework: null };
 
   if (slice.libraries.some((library) => library.startsWith("/System/iOSSupport/"))) {
     return { runtime: "native", framework: "Mac Catalyst" };
   }
   if (links("SwiftUI") && executable.includes(SWIFTUI_APP_MAIN)) return { runtime: "native", framework: "SwiftUI" };
-  if (links("AppKit") || links("Cocoa")) {
+  // The main executable can be a small launcher that does not link AppKit itself.
+  if (links("AppKit") || links("Cocoa") || hasOwnInterface) {
     return { runtime: "native", framework: links("SwiftUI") ? "AppKit + SwiftUI" : "AppKit" };
   }
   return { runtime: "native", framework: links("SwiftUI") ? "SwiftUI" : null };
 }
 
+/**
+ * Finds the program that the app starts and its Mach-O slices. macOS ignores case in file names and
+ * uses the name of the bundle if none is declared. If a script starts the app, takes the largest
+ * program next to it.
+ */
+function findExecutable(app, info) {
+  const directory = join(app, "Contents/MacOS");
+  const files = readdirSync(directory, { withFileTypes: true }).filter((entry) => entry.isFile());
+  const wanted = basename(String(info.CFBundleExecutable || basename(app, ".app"))).toLowerCase();
+  const size = ({ name }) => lstatSync(join(directory, name)).size;
+  const isMain = ({ name }) => name.toLowerCase() === wanted;
+  for (const { name } of files.sort((a, b) => isMain(b) - isMain(a) || size(b) - size(a))) {
+    const executable = readFileSync(join(directory, name));
+    const slices = readMachO(executable);
+    if (slices.length > 0) return { executable, slices };
+  }
+  throw new Error(`no 64-bit program in Contents/MacOS (${files.map(({ name }) => name).join(", ")})`);
+}
+
 /** Returns the measured fields of the "bundle" section for one .app directory. */
 export function analyseApp(app) {
   const info = readPlist(join(app, "Contents/Info.plist"));
-  const executablePath = join(app, "Contents/MacOS", basename(String(info.CFBundleExecutable ?? "")));
-  if (!info.CFBundleExecutable || !existsSync(executablePath)) throw new Error("main executable not found");
-
-  const executable = readFileSync(executablePath);
-  const slices = readMachO(executable);
-  if (slices.length === 0) throw new Error("main executable is not a 64-bit Mach-O file");
+  const { executable, slices } = findExecutable(app, info);
   const slice = slices.find(({ arch }) => arch === "arm64") ?? slices[0];
 
   const entries = [...walk(app)];
   const declared = String(info.LSMinimumSystemVersion ?? "").trim();
   return {
-    ...detectFramework(entries.map(({ name }) => name), executable, slice),
+    ...detectFramework(app, entries, executable, slice),
     size_bytes: entries.reduce((sum, { path, isFile }) => (isFile ? sum + lstatSync(path).size : sum), 0),
     architectures: [...new Set(slices.map(({ arch }) => arch))].sort(),
     min_macos: VERSION.test(declared) ? declared : slice.minMacos,

@@ -17,14 +17,3 @@ github:
   last_release: null
   archived: false
   status: active
-bundle:
-  checked_at: "2026-12-25T01:20:23Z"
-  release_tag: 3.0.24
-  source_url: https://get.videolan.org/vlc/3.0.24/macosx/vlc-3.0.24-arm64.dmg
-  runtime: other
-  framework: null
-  size_bytes: 150870307
-  architectures:
-    - arm64
-    - x86_64
-  min_macos: 10.7.5

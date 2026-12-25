@@ -20,11 +20,11 @@ github:
   archived: false
   status: active
 bundle:
-  checked_at: "2026-12-25T01:17:26Z"
+  checked_at: "2026-12-25T01:24:52Z"
   release_tag: v8.6.1
   source_url: https://github.com/cyanfish/naps2/releases/download/v8.6.1/naps2-8.6.1-mac-arm64.pkg
-  runtime: native
-  framework: AppKit
+  runtime: other
+  framework: .NET
   size_bytes: 76873074
   architectures:
     - arm64
