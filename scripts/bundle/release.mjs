@@ -39,7 +39,9 @@ export function rankAssets(assets) {
     const isMac = isDmg || MAC.test(name);
     // Tar files that do not mention macOS are source code or Linux builds.
     if (format === -1 || (!isDmg && NOT_MAC_APP.test(name)) || (format === 2 && !isMac)) continue;
-    ranked.push({ asset, score: (isMac ? 0 : 100) + 10 * ARCH_ORDER.indexOf(namedArch(name)) + format });
+    // Extra builds for old Macs come last.
+    const isLegacy = /(?<![a-z])legacy(?![a-z])/i.test(name);
+    ranked.push({ asset, score: (isMac ? 0 : 100) + (isLegacy ? 50 : 0) + 10 * ARCH_ORDER.indexOf(namedArch(name)) + format });
   }
   return ranked
     .sort((a, b) => a.score - b.score || a.asset.name.localeCompare(b.asset.name))
