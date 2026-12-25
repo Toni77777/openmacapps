@@ -11,6 +11,8 @@ An app belongs in the catalogue if:
 - its ready-made builds have no closed source parts, such as paid features or a private component that is missing from the repository;
 - it fits one of the [categories](#categories).
 
+The license has to be clear. If it is not certain which license applies, or whether a build has closed source parts, the app stays out until the project or another reliable source confirms it.
+
 An app without a ready-made build also qualifies. Use `source` as its install method.
 
 A closed source server that the app connects to does not rule it out, and neither do the frameworks that come with macOS. Closed source apps, and apps whose license restricts who can use them or for what, are not listed. Closed source products are only named in `alternative_to`.
