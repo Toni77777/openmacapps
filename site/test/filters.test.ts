@@ -4,6 +4,7 @@ import { facetOptions } from "../lib/facets.ts";
 import {
   countValues,
   filterEntries,
+  LIGHT_BYTES,
   NO_FILTERS,
   parseFilters,
   serializeFilters,
@@ -48,8 +49,23 @@ test("offers choices for missing facts only when some are missing", () => {
   assert.deepEqual(values("status"), ["active", "slow", "abandoned"]);
 });
 
+test("native and light needs a native app with a known size below the limit", () => {
+  const apps = [
+    makeEntry("light", { sizeBytes: LIGHT_BYTES - 1 }),
+    makeEntry("at the limit", { sizeBytes: LIGHT_BYTES }),
+    makeEntry("unknown size", { sizeBytes: null }),
+    makeEntry("electron", { sizeBytes: 1, runtime: "electron" }),
+    makeEntry("other", { sizeBytes: 1, runtime: "other" }),
+    makeEntry("unchecked", { runtime: "unchecked" }),
+    makeEntry("no build", { runtime: "no-build" }),
+  ];
+  const filters = { ...NO_FILTERS, light: true };
+  assert.deepEqual(filterEntries(apps, filters).map(({ id }) => id), ["light"]);
+  assert.deepEqual(Object.fromEntries(countValues(apps, filters, "runtime")), { native: 1 });
+});
+
 test("filters survive a round trip through the URL", () => {
-  const filters = { ...NO_FILTERS, query: "a & b", runtime: ["native", "electron"], status: ["slow"] };
+  const filters = { ...NO_FILTERS, query: "a & b", light: true, runtime: ["native", "electron"], status: ["slow"] };
   assert.deepEqual(parseFilters(serializeFilters(filters), options), filters);
   assert.equal(serializeFilters(NO_FILTERS), "");
 });
