@@ -22,3 +22,13 @@ icon:
   commit: 1fe6e87832bfc8fd207c6442345515dd048bb7ca
   path: cmake/apple/icon.icns
   license: GPL-2.0
+bundle:
+  checked_at: "2026-12-25T01:34:44Z"
+  release_tag: v1.2.2
+  source_url: https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-mac10.13.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 87474061
+  architectures:
+    - x86_64
+  min_macos: "10.13"

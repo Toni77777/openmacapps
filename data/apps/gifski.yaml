@@ -36,3 +36,14 @@ icon:
   path: Stuff/AppIcon.png
   license: MIT
   credit: Sindre Sorhus and Kornel Lesiński
+bundle:
+  checked_at: "2026-12-25T01:33:36Z"
+  release_tag: v2.23.0
+  source_url: https://github.com/sindresorhus/Gifski/releases/download/v2.23.0/Gifski.2.23.0.-.macOS.13.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 6934588
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.3"

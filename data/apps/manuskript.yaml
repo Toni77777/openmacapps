@@ -22,3 +22,13 @@ icon:
   commit: 4cf83364f071910898c420d9ec4027e4d192252c
   path: icons/Manuskript/Manuskript.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:34:53Z"
+  release_tag: 0.16.1
+  source_url: https://github.com/olivierkes/manuskript/releases/download/0.16.1/manuskript-0.16.1-osx.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 176182712
+  architectures:
+    - x86_64
+  min_macos: "10.13"

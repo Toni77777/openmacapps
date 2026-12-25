@@ -18,3 +18,13 @@ github:
     published_at: "2026-10-11T22:06:22Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:32:33Z"
+  release_tag: v4.5
+  source_url: https://github.com/whoozle/android-file-transfer-linux/releases/download/v4.5/AndroidFileTransferForLinux.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 54228346
+  architectures:
+    - x86_64
+  min_macos: 10.12.0

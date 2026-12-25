@@ -20,3 +20,14 @@ icon:
   commit: 454d26474aebf653daf393ef2f5bdc9c94e3bf8b
   path: _icons/iconMac.icns
   license: AGPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:33:33Z"
+  release_tag: v0.26.1-beta
+  source_url: https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-mac-arm64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 326149389
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

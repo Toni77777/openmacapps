@@ -23,3 +23,13 @@ icon:
   commit: 48a66d7a8d5611584d97bac8729efb2cf2957843
   path: installer/openshot.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:35:34Z"
+  release_tag: v4.3.0
+  source_url: https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 748142724
+  architectures:
+    - x86_64
+  min_macos: 10.15.0

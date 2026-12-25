@@ -30,3 +30,14 @@ icon:
   commit: 07f6b3a3385bbcee1c80d21ab9de486560f345b1
   path: src/macapp.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:33:09Z"
+  release_tag: v3.13.1
+  source_url: https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 109151339
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

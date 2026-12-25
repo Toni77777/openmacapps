@@ -24,3 +24,14 @@ icon:
   path: tools/darwin/packaging/media/osx/kodi.icns
   license: GPL-2.0
   terms_url: https://kodi.wiki/view/Official:Trademark_Policy
+bundle:
+  checked_at: "2026-12-25T01:34:16Z"
+  release_tag: 21.3-Omega
+  source_url: https://mirrors.kodi.tv/releases/osx/arm64/kodi-21.3-Omega-arm64.dmg
+  runtime: other
+  framework: null
+  size_bytes: 186786240
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

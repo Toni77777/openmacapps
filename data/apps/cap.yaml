@@ -37,3 +37,14 @@ icon:
   path: apps/desktop-gpui/icons/macos/icon.icns
   license: AGPL-3.0
   credit: Cap Software, Inc.
+bundle:
+  checked_at: "2026-12-25T01:33:05Z"
+  release_tag: 0.7.1
+  source_url: https://cdn.crabnebula.app/asset/01M9QZT5708FF35KMFS34QKJ8V
+  runtime: other
+  framework: GPUI
+  size_bytes: 240742519
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.3"
