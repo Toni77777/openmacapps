@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { RateLimitError, createClient, parseRepoUrl } from "../scripts/github/client.mjs";
+import { fetchMetadata } from "../scripts/github/metadata.mjs";
+import { describeError } from "../scripts/shared/cli.mjs";
 
 const REPO = {
   full_name: "acme/notes",
@@ -24,7 +26,8 @@ function setup(routes) {
     const [status, body, headers] = answers.length > 1 ? answers.shift() : answers[0];
     return Response.json(body ?? {}, { status, headers });
   };
-  return { calls, fetchMetadata: createClient({ fetch, sleep: async () => {} }) };
+  const client = createClient({ fetch, sleep: async () => {} });
+  return { calls, fetchMetadata: (url) => fetchMetadata(client, url) };
 }
 
 const routes = (overrides = {}) => ({
@@ -93,4 +96,24 @@ test("a spent quota is a RateLimitError, a plain 403 is not", async () => {
     forbidden.fetchMetadata("https://github.com/acme/notes"),
     (error) => !(error instanceof RateLimitError) && /HTTP 403/.test(error.message),
   );
+});
+
+test("an answer that breaks off is retried", async () => {
+  const brokenBody = new ReadableStream({ start: (stream) => stream.error(new Error("terminated")) });
+  const answers = [new Response(brokenBody), Response.json({ ok: true })];
+  const client = createClient({ fetch: async () => answers.shift(), sleep: async () => {} });
+  assert.deepEqual(await client.request("/rate_limit"), { ok: true });
+});
+
+test("a network error is retried twice and names its reason", async () => {
+  const waits = [];
+  const fetch = async () => {
+    throw new TypeError("fetch failed", { cause: new Error("connect ECONNREFUSED") });
+  };
+  const client = createClient({ fetch, sleep: async (ms) => waits.push(ms) });
+  await assert.rejects(client.request("/rate_limit"), (error) => {
+    assert.equal(describeError(error), "GET /rate_limit: fetch failed: connect ECONNREFUSED");
+    return true;
+  });
+  assert.deepEqual(waits, [1000, 4000]);
 });
