@@ -29,3 +29,10 @@ github:
     published_at: "2026-09-26T06:23:53Z"
   archived: false
   status: active
+screenshots:
+  commit: 863a74c4980261b9744ebd6c4e2253ba9d4ac43e
+  license: GPL-2.0
+  files:
+    - path: readme/main-mac.png
+      width: 1280
+      height: 800

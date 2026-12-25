@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AppCover } from "@/components/app-cover";
 import { AppFacts } from "@/components/app-facts";
-import { AppIcon } from "@/components/app-icon";
 import { AppList } from "@/components/app-list";
+import { SizeComparison } from "@/components/size-comparison";
 import { getApp, getAppIds } from "@/lib/apps";
 import { type Entry, valueLabel } from "@/lib/catalogue";
 import { getEntries } from "@/lib/entries";
-import { REPOSITORY_URL } from "@/lib/site";
+import { METHODOLOGY_URL, REPOSITORY_URL } from "@/lib/site";
+import { compareSizes } from "@/lib/sizes";
 import type { InstallMethod } from "@/lib/types";
 import styles from "./page.module.css";
 
@@ -31,7 +33,9 @@ export default async function AppPage({ params }: PageProps<"/apps/[id]">) {
   const app = getApp((await params).id);
   const category = valueLabel("category", app.category);
   const categoryUrl = `/categories/${app.category}/`;
-  const others = getEntries().filter(
+  const entries = getEntries();
+  const sizes = compareSizes(app.id, entries);
+  const others = entries.filter(
     (entry) => entry.category === app.category && entry.id !== app.id,
   );
   // Closest first: the same subcategory, then the rest of the category.
@@ -47,37 +51,32 @@ export default async function AppPage({ params }: PageProps<"/apps/[id]">) {
         Back to {category}
       </Link>
 
-      <div className={styles.header}>
-        <AppIcon id={app.id} category={app.category} />
-        <div>
-          <h1>{app.name}</h1>
-          <p>{app.description}</p>
-          <MainLink install={app.install} repository={app.repository} />
-        </div>
-      </div>
+      <AppCover app={app}>
+        <MainLink install={app.install} repository={app.repository} />
+      </AppCover>
 
       <AppFacts app={app} />
 
-      <div className={styles.columns}>
-        <section>
-          <h2>Source</h2>
-          <p>
-            <a href={app.repository}>{app.repository.replace("https://", "")}</a>
-          </p>
-          <p>
-            <a href={`${REPOSITORY_URL}/blob/main/data/apps/${app.id}.yaml`}>
-              Correct the data on this page
-            </a>
-          </p>
-        </section>
+      {sizes.length > 0 && <SizeComparison id={app.id} apps={sizes} />}
 
-        {app.alternative_to && (
-          <section>
-            <h2>Alternative to</h2>
-            <p>{new Intl.ListFormat("en").format(app.alternative_to)}</p>
-          </section>
-        )}
-      </div>
+      {app.alternative_to && (
+        <p className={styles.alternatives}>
+          Alternative to {new Intl.ListFormat("en").format(app.alternative_to)}
+        </p>
+      )}
+      <ul className={styles.links}>
+        <li>
+          <a href={app.repository}>{app.repository.replace("https://", "")}</a>
+        </li>
+        <li>
+          <a href={`${REPOSITORY_URL}/blob/main/data/apps/${app.id}.yaml`}>
+            Correct the data on this page
+          </a>
+        </li>
+        <li>
+          <a href={METHODOLOGY_URL}>How the facts are checked</a>
+        </li>
+      </ul>
 
       {related.length > 0 && (
         <section className={styles.related}>

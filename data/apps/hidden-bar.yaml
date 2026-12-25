@@ -31,3 +31,14 @@ github:
     published_at: "2026-12-17T22:17:08Z"
   archived: false
   status: active
+screenshots:
+  commit: fd21730f2559b974615c89110e91c253b0bfa082
+  license: MIT
+  credit: Dwarves Foundation and Console Labs
+  files:
+    - path: img/store/3-settings.png
+      width: 1400
+      height: 875
+    - path: img/store/1-tidy-menu-bar.png
+      width: 1400
+      height: 875

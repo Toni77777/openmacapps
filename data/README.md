@@ -4,6 +4,7 @@ Each app is one file: `data/apps/<id>.yaml`. The file name is the app id, in low
 
 - People write `name`, `description`, `category`, `subcategory`, `repository`, `install` and, optionally, `menu_bar` and `alternative_to`.
 - Scripts write `github` and `bundle`. Leave them out of a new file. A missing section means "not checked yet".
+- A script that a person runs writes `screenshots`. See [Screenshots](#screenshots).
 - `bundle: null` means the project publishes no ready-made build.
 
 Put versions and dates in quotes (`"13.0"`), otherwise YAML reads them as numbers and dates.
@@ -13,6 +14,12 @@ Put versions and dates in quotes (`"13.0"`), otherwise YAML reads them as number
 Every field is described in [`schema/app.schema.json`](../schema/app.schema.json). [`test/fixtures/complete.yaml`](../test/fixtures/complete.yaml) is a made-up app with every field filled in.
 
 Check your changes with `npm ci` and `npm run validate`.
+
+## Screenshots
+
+`screenshots` lists images copied from the app's repository: the commit they come from, the license that covers them and, if the license names one, the copyright holder. The images themselves are in [`site/public/screenshots`](../site/public/screenshots) with the text of the license. They are not part of the public domain data in this folder.
+
+[CONTRIBUTING.md](../CONTRIBUTING.md#add-screenshots) explains which images qualify and how to add them.
 
 ## GitHub data and project status
 

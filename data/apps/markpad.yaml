@@ -30,3 +30,11 @@ github:
     published_at: "2026-12-04T11:30:09Z"
   archived: false
   status: active
+screenshots:
+  commit: d8b3dad727e79614def653d1cf26b13a0067b302
+  license: BSD-3-Clause
+  credit: Alec Ames
+  files:
+    - path: pics/2.7.0/editor-toolbar.png
+      width: 1400
+      height: 1002

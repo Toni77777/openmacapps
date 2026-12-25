@@ -7,7 +7,7 @@ import { Glyph } from "./glyph";
 export function AppIcon({ id, category }: { id: string; category: Category }) {
   const [glyph, tone] = appGlyph(id, category);
   return (
-    <span className={styles.icon} data-tone={tone} aria-hidden="true">
+    <span className={`${styles.icon} ${styles.tone}`} data-tone={tone} aria-hidden="true">
       <Glyph name={glyph} />
     </span>
   );

@@ -29,3 +29,14 @@ github:
     published_at: "2026-05-11T16:59:27Z"
   archived: false
   status: active
+screenshots:
+  commit: dda06e6bf412bebe5ef8668a4357c52d974dc874
+  license: MIT
+  credit: Christopher Murphy
+  files:
+    - path: .github/images/pomotroid-screens.png
+      width: 996
+      height: 536
+    - path: .github/images/pomotroid-stats.png
+      width: 996
+      height: 1253

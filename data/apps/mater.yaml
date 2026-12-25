@@ -31,3 +31,11 @@ github:
     published_at: "2026-11-30T13:51:44Z"
   archived: false
   status: active
+screenshots:
+  commit: 87eb79d21ef672d32b4d4474ff52fd3d71f51608
+  license: MIT
+  credit: Jason Long
+  files:
+    - path: screenshot.png
+      width: 1288
+      height: 1126

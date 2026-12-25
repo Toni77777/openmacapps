@@ -29,3 +29,10 @@ github:
     published_at: "2026-12-24T23:03:59Z"
   archived: false
   status: active
+screenshots:
+  commit: 5c362a7ab6bd2be2a81291fa81af2546b90009fb
+  license: MPL-2.0
+  files:
+    - path: docs/images/main-window-hide-bar.png
+      width: 1400
+      height: 1000

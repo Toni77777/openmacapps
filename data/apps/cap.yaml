@@ -21,3 +21,14 @@ github:
     published_at: "2026-12-13T16:36:44Z"
   archived: false
   status: active
+screenshots:
+  commit: 9cdfc970003669670b1c85788297622fcbf2c30e
+  license: AGPL-3.0
+  credit: Cap Software, Inc.
+  files:
+    - path: apps/chrome-extension/store-assets/screenshot-2-modes.png
+      width: 1280
+      height: 800
+    - path: apps/chrome-extension/store-assets/screenshot-5-share.png
+      width: 1280
+      height: 800

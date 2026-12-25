@@ -18,3 +18,11 @@ github:
     published_at: "2026-04-06T19:24:18Z"
   archived: false
   status: active
+screenshots:
+  commit: 407c3980a89f5e938d0bc3facfa2222fe0af2a79
+  license: MIT
+  credit: The Alacritty Project
+  files:
+    - path: extra/promo/alacritty-readme.png
+      width: 1172
+      height: 631

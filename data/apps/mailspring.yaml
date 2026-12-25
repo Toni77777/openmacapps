@@ -19,3 +19,16 @@ github:
     published_at: "2026-12-24T00:21:41Z"
   archived: false
   status: active
+screenshots:
+  commit: c1b76cb4f8e04be963a77c6249ce17207964c2d7
+  license: GPL-3.0
+  files:
+    - path: screenshots/mail.webp
+      width: 1400
+      height: 856
+    - path: screenshots/themes/nightfall.webp
+      width: 960
+      height: 600
+    - path: screenshots/calendar.webp
+      width: 1400
+      height: 875

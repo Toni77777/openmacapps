@@ -1,28 +1,28 @@
 import type { ReactNode } from "react";
 import { valueLabel } from "@/lib/catalogue";
 import { formatDate, formatInteger, formatSize } from "@/lib/format";
-import { METHODOLOGY_URL } from "@/lib/site";
 import type { App, BundleFacts, GitHubFacts } from "@/lib/types";
 import styles from "./app-facts.module.css";
+import { Glyph } from "./glyph";
 import { StatusMark } from "./status-mark";
 
 /** Everything that was checked about an app, with the date and the source. */
 export function AppFacts({ app: { bundle, github, repository } }: { app: App }) {
   return (
-    <section className={styles.facts} aria-label="Facts">
+    <section aria-label="Facts">
       {bundle ? (
         <BundleGroup bundle={bundle} />
       ) : (
         <p className={styles.missing}>
           {bundle === null
             ? "The project publishes no ready-made build, so there is nothing to inspect."
-            : "The latest release has not been inspected yet, so what the app is built with and its size are not known."}
+            : "What the app is built with and its size are not checked yet."}
         </p>
       )}
       {github ? (
         <GitHubGroup github={github} />
       ) : (
-        <p className={styles.missing}>GitHub data has not been checked yet.</p>
+        <p className={styles.missing}>GitHub data is not checked yet.</p>
       )}
       <p className={styles.source}>
         {bundle && (
@@ -36,7 +36,7 @@ export function AppFacts({ app: { bundle, github, repository } }: { app: App }) 
             <a href={repository}>GitHub</a> read on {formatDate(github.checked_at)}.{" "}
           </>
         )}
-        <a href={METHODOLOGY_URL}>How the facts are checked</a>
+        Idle memory is not measured yet.
       </p>
     </section>
   );
@@ -45,16 +45,22 @@ export function AppFacts({ app: { bundle, github, repository } }: { app: App }) 
 function BundleGroup({ bundle }: { bundle: BundleFacts }) {
   const runtime = valueLabel("runtime", bundle.runtime);
   return (
-    <dl className={styles.main}>
-      <Fact name="Built with" detail={bundle.framework !== runtime && bundle.framework}>
+    <dl className={styles.tiles}>
+      <Fact name="Built with" glyph="app-window-mac">
         {runtime}
+        <Detail>{bundle.framework !== runtime && bundle.framework}</Detail>
       </Fact>
-      <Fact name="Size on disk">{formatSize(bundle.size_bytes)}</Fact>
-      <Fact name="Runs on" detail={bundle.min_macos && "or later"}>
-        {bundle.min_macos ? `macOS ${bundle.min_macos.replace(/(\.0)+$/, "")}` : "Not declared"}
+      <Fact name="Size" glyph="hard-drive">
+        {formatSize(bundle.size_bytes)}
+        <Detail>on disk</Detail>
       </Fact>
-      <Fact name="Processor" detail={processorDetail(bundle.architectures)}>
+      <Fact name="Runs on" glyph="laptop">
+        {bundle.min_macos ? `macOS ${bundle.min_macos.replace(/(\.0)+$/, "")}` : "macOS"}
+        <Detail>{bundle.min_macos ? "or later" : "version not declared"}</Detail>
+      </Fact>
+      <Fact name="Processor" glyph="cpu">
         {bundle.architectures.includes("arm64") ? "Apple Silicon" : "Intel only"}
+        <Detail>{processorDetail(bundle.architectures)}</Detail>
       </Fact>
     </dl>
   );
@@ -69,38 +75,43 @@ function GitHubGroup({ github }: { github: GitHubFacts }) {
   const release = github.last_release;
   return (
     <dl className={styles.more}>
-      <Fact name="Activity" detail={github.archived && "Archived by its owner"}>
+      <Fact name="Activity">
         <StatusMark status={github.status} />
         {valueLabel("status", github.status)}
+        <Detail>
+          {github.archived ? "archived by its owner" : `commit ${formatDate(github.last_commit_at)}`}
+        </Detail>
+      </Fact>
+      <Fact name="Last release">
+        {release ? release.tag : "None"}
+        <Detail>{release && formatDate(release.published_at)}</Detail>
       </Fact>
       <Fact name="License">{github.license ?? "Unknown to GitHub"}</Fact>
       <Fact name="Stars">{formatInteger(github.stars)}</Fact>
-      <Fact name="Last commit">{formatDate(github.last_commit_at)}</Fact>
-      <Fact name="Last release" detail={release?.tag}>
-        {release ? formatDate(release.published_at) : "None"}
-      </Fact>
       <Fact name="Main language">{github.language ?? "None reported"}</Fact>
-      <Fact name="Idle memory">Not measured yet</Fact>
     </dl>
   );
 }
 
-function Fact({
-  name,
-  detail,
-  children,
-}: {
-  name: string;
-  detail?: ReactNode;
-  children: ReactNode;
-}) {
+/** With a glyph, the icon replaces the name on screen. Screen readers still get the name. */
+function Fact({ name, glyph, children }: { name: string; glyph?: string; children: ReactNode }) {
   return (
     <div>
-      <dt>{name}</dt>
-      <dd>
-        {children}
-        {detail && <small>{detail}</small>}
-      </dd>
+      <dt>
+        {glyph ? (
+          <>
+            <Glyph name={glyph} />
+            <span className="visually-hidden">{name}</span>
+          </>
+        ) : (
+          name
+        )}
+      </dt>
+      <dd>{children}</dd>
     </div>
   );
+}
+
+function Detail({ children }: { children: ReactNode }) {
+  return children ? <small>{children}</small> : null;
 }

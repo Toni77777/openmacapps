@@ -19,3 +19,14 @@ github:
     published_at: "2026-11-24T15:04:53Z"
   archived: false
   status: active
+screenshots:
+  commit: 3231e33afdd39691c837cdd5c50546bb53903c33
+  license: MIT
+  credit: Robots and Pencils
+  files:
+    - path: screenshot_light.png
+      width: 1400
+      height: 890
+    - path: screenshot_dark.png
+      width: 1400
+      height: 891

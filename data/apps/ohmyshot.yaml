@@ -29,3 +29,13 @@ github:
     published_at: "2026-12-23T11:43:26Z"
   archived: false
   status: active
+screenshots:
+  commit: 494a31ec05ea270772baf8d0dd32f99f68354882
+  license: GPL-3.0
+  files:
+    - path: Docs/assets/capture-launcher-light.png
+      width: 840
+      height: 862
+    - path: Docs/assets/capture-launcher-dark.png
+      width: 840
+      height: 862

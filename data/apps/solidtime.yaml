@@ -30,3 +30,17 @@ github:
     published_at: "2026-12-17T03:05:28Z"
   archived: false
   status: active
+screenshots:
+  commit: 2f20e8243ca46c0bb901e00d9f1b0ba84964abc1
+  license: AGPL-3.0
+  credit: Gregor Vostrak and Constantin Graf
+  files:
+    - path: build/flatpak/screenshots/2-calendar.png
+      width: 1280
+      height: 960
+    - path: build/flatpak/screenshots/1-time-entries.png
+      width: 1280
+      height: 960
+    - path: build/flatpak/screenshots/3-statistics.png
+      width: 1280
+      height: 960

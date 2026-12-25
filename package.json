@@ -9,12 +9,14 @@
     "validate": "node scripts/validate.mjs",
     "test": "node --test",
     "sync:github": "node scripts/github/sync.mjs",
-    "sync:bundles": "node scripts/bundle/sync.mjs"
+    "sync:bundles": "node scripts/bundle/sync.mjs",
+    "add:screenshots": "node scripts/screenshots/add.mjs"
   },
   "devDependencies": {
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "plist": "^6.0.2",
+    "sharp": "^0.35.6",
     "yaml": "^2.9.1"
   }
 }

@@ -28,3 +28,16 @@ github:
     published_at: "2026-12-22T14:16:54Z"
   archived: false
   status: active
+screenshots:
+  commit: 805a61555382ee8106277b7ba2e1597609ec2f61
+  license: CC-BY-SA-4.0
+  files:
+    - path: docs/src/assets/img/showcase-canvas.png
+      width: 1400
+      height: 788
+    - path: docs/src/assets/img/showcase-templates.png
+      width: 1400
+      height: 788
+    - path: docs/src/assets/img/showcase-tools.png
+      width: 1400
+      height: 788

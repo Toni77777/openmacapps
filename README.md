@@ -30,6 +30,7 @@ npm test           # run the tests
 | [`data/apps`](data/apps) | The catalogue, one YAML file per app |
 | [`schema/app.schema.json`](schema/app.schema.json) | Every field of an app file |
 | [`scripts`](scripts) | Validation and data collection |
+| [`site/public/screenshots`](site/public/screenshots) | Screenshots of the apps, each with its license |
 | [`site`](site) | The website, with [its own instructions](site/README.md) |
 | [`test`](test) | Tests |
 | [`roadmap.md`](roadmap.md) | Plans for the project, in Russian |
@@ -43,3 +44,5 @@ If you own a product named here and something about it is wrong, [open an issue]
 ## License
 
 The code is under the [MIT License](LICENSE). Everything in [`data`](data) is dedicated to the public domain under [CC0 1.0](data/LICENSE), so you can reuse it without asking or giving credit. The apps themselves keep their own licenses.
+
+The screenshots in [`site/public/screenshots`](site/public/screenshots) are not covered by either. They come from the repositories of the apps and stay under the license of each app, which is stored next to them. If you own one and want it changed or removed, [open an issue](https://github.com/Toni77777/openmacapps/issues/new/choose).

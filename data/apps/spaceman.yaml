@@ -31,3 +31,14 @@ github:
     published_at: "2021-12-26T04:27:59Z"
   archived: false
   status: slow
+screenshots:
+  commit: a7d74a2947e9e72008cd5547a0fadd85efd4d924
+  license: MIT
+  credit: Sasindu Jayasinghe
+  files:
+    - path: Images/Preferences.png
+      width: 1008
+      height: 846
+    - path: Images/Spaceman_Example.png
+      width: 1400
+      height: 486

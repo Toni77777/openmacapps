@@ -18,3 +18,14 @@ github:
     published_at: "2026-11-10T10:11:15Z"
   archived: false
   status: active
+screenshots:
+  commit: cb145f5f6af33282485e45b4ed6abaf175b567c9
+  license: MIT
+  credit: szTheory
+  files:
+    - path: static/screenshot.png
+      width: 1400
+      height: 1036
+    - path: static/screenshot-dark.png
+      width: 1400
+      height: 1036

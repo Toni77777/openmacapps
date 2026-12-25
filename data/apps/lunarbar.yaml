@@ -31,3 +31,14 @@ github:
     published_at: "2026-12-18T13:36:41Z"
   archived: false
   status: active
+screenshots:
+  commit: ef090dfe3a2ca4144906275efe29204061bf0f6f
+  license: MIT
+  credit: LunarBar.app
+  files:
+    - path: Screenshots/01.png
+      width: 846
+      height: 846
+    - path: Screenshots/02.png
+      width: 846
+      height: 846

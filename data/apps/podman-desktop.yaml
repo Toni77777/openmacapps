@@ -19,3 +19,10 @@ github:
     published_at: "2026-11-18T23:51:18Z"
   archived: false
   status: active
+screenshots:
+  commit: 897c856b6498b4538c9038c32e12885330d0c080
+  license: Apache-2.0
+  files:
+    - path: website/static/img/features/homepage.webp
+      width: 1400
+      height: 515

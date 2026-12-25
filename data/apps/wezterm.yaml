@@ -19,3 +19,11 @@ github:
     published_at: "2024-02-03T18:32:26Z"
   archived: false
   status: active
+screenshots:
+  commit: 5bd1a6af071cb65279e1bd0bd2aa2b455adb0050
+  license: MIT
+  credit: Wez Furlong
+  files:
+    - path: docs/screenshots/two.png
+      width: 1362
+      height: 838

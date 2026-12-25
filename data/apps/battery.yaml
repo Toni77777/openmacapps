@@ -30,3 +30,11 @@ github:
     published_at: "2026-02-25T11:20:10Z"
   archived: false
   status: slow
+screenshots:
+  commit: 8288167d8bcfd396120a005ad3528a1e73904f2a
+  license: MIT
+  credit: Mentor Palokaj
+  files:
+    - path: screenshots/tray.png
+      width: 566
+      height: 432

@@ -20,3 +20,10 @@ github:
     published_at: "2026-06-10T08:45:52Z"
   archived: false
   status: slow
+screenshots:
+  commit: 8c25450e9b0d3867417c4872018b03fb30c0c85c
+  license: GPL-2.0
+  files:
+    - path: Images/README/Screenshot.png
+      width: 602
+      height: 782

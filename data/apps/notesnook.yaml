@@ -32,3 +32,10 @@ github:
     published_at: "2026-12-12T07:43:22Z"
   archived: false
   status: active
+screenshots:
+  commit: 193d9549f2df3d1a05d803c7d1e4c6724bf3cb60
+  license: GPL-3.0
+  files:
+    - path: resources/screenshots/web.jpg
+      width: 1200
+      height: 780

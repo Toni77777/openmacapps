@@ -18,85 +18,86 @@
   height: 54%;
 }
 
-.icon[data-tone="0"] {
+/* The colour pairs of lib/glyphs.ts. The cover of an app page uses them too. */
+.tone[data-tone="0"] {
   --from: #4aa3ff;
   --to: #0a5be0;
   --drawing: #fff;
 }
 
-.icon[data-tone="1"] {
+.tone[data-tone="1"] {
   --from: #fff;
   --to: #dfe7f3;
   --drawing: #1d5fe0;
 }
 
-.icon[data-tone="2"] {
+.tone[data-tone="2"] {
   --from: #ff8a5c;
   --to: #e5301f;
   --drawing: #fff;
 }
 
-.icon[data-tone="3"] {
+.tone[data-tone="3"] {
   --from: #8f7bff;
   --to: #4a2fd6;
   --drawing: #fff;
 }
 
-.icon[data-tone="4"] {
+.tone[data-tone="4"] {
   --from: #fff;
   --to: #ece6ff;
   --drawing: #7a35e0;
 }
 
-.icon[data-tone="5"] {
+.tone[data-tone="5"] {
   --from: #ff7fb4;
   --to: #d61f6f;
   --drawing: #fff;
 }
 
-.icon[data-tone="6"] {
+.tone[data-tone="6"] {
   --from: #ffcf4a;
   --to: #f59300;
   --drawing: #4a2500;
 }
 
-.icon[data-tone="7"] {
+.tone[data-tone="7"] {
   --from: #4fd6a2;
   --to: #0b8f68;
   --drawing: #fff;
 }
 
-.icon[data-tone="8"] {
+.tone[data-tone="8"] {
   --from: #3d4a63;
   --to: #141a28;
   --drawing: #ffd35c;
 }
 
-.icon[data-tone="9"] {
+.tone[data-tone="9"] {
   --from: #fff;
   --to: #ffe3e0;
   --drawing: #e0332a;
 }
 
-.icon[data-tone="10"] {
+.tone[data-tone="10"] {
   --from: #fff;
   --to: #e6e6ea;
   --drawing: #1a1c22;
 }
 
-.icon[data-tone="11"] {
+.tone[data-tone="11"] {
   --from: #454850;
   --to: #17181c;
   --drawing: #fff;
 }
 
-.icon[data-tone="12"] {
+.tone[data-tone="12"] {
   --from: #b9f0ff;
   --to: #5cc3ee;
   --drawing: #083b5c;
 }
 
-.icon[data-tone="13"] {
+.tone[data-tone="13"] {
   --from: #fff2a8;
   --to: #ffd83d;
   --drawing: #5a3d00;

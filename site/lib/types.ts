@@ -32,6 +32,17 @@ export interface BundleFacts {
   min_macos: string | null;
 }
 
+export interface Screenshots {
+  /** Commit that the images were copied from. */
+  commit: string;
+  /** SPDX id of the license that covers the images. */
+  license: string;
+  /** Copyright holder. Missing: the license names nobody. */
+  credit?: string;
+  /** Best first. The copies are public/screenshots/<app id>/1.webp, 2.webp and so on. */
+  files: { path: string; width: number; height: number }[];
+}
+
 export interface App {
   id: string;
   name: string;
@@ -44,6 +55,7 @@ export interface App {
   repository: string;
   install: InstallMethod[];
   alternative_to?: string[];
+  screenshots?: Screenshots;
   /** Missing: not fetched yet. */
   github?: GitHubFacts;
   /** Missing: not analysed yet. null: the project publishes no ready-made build. */

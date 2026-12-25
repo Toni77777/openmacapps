@@ -2,19 +2,24 @@
 
 This page explains where each fact in the catalogue comes from and what it does and doesn't tell you.
 
-## Three sources
+## Where the data comes from
 
 | Section of an app file | Written by | Contents |
 |---|---|---|
 | Top-level fields | People, through pull requests | Name, description, category, subcategory, whether it is a menu bar app, repository, install methods, products it is an alternative to |
+| `screenshots` | A script that a person runs after checking the license | Images copied from the app's repository, with their license |
 | `github` | A script that reads the GitHub API | License, stars, language, last commit, last release, project status |
 | `bundle` | A script that reads the app's latest release | Native or Electron, framework, size, Apple Silicon support, minimum macOS |
 
-Both scripted sections have a `checked_at` time in UTC. A missing section means that there is no data yet. An empty value (`null`) means that the app was checked but the fact doesn't exist or couldn't be determined, for example the last release of a project that has none.
+`github` and `bundle` have a `checked_at` time in UTC. A missing section means that there is no data yet. An empty value (`null`) means that the app was checked but the fact doesn't exist or couldn't be determined, for example the last release of a project that has none.
 
 ## Alternatives
 
 `alternative_to` names closed source products that do a similar job. A person decides this from what both projects say about themselves. It does not mean that the features are the same, that the app works with the product's files, or that the owner of the product has anything to do with the app or with this catalogue.
+
+## Screenshots
+
+`screenshots` lists images from the app's own repository. A person picks them and checks that the license covers them, and a script copies them, cuts off window shadows and makes them smaller. `commit` shows which version of the repository they come from, so they can be older than the latest release. An app has no screenshots if its repository has none that qualify under [the rules](CONTRIBUTING.md#add-screenshots).
 
 ## GitHub data
 

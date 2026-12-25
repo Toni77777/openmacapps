@@ -31,3 +31,11 @@ github:
     published_at: "2026-10-15T07:38:52Z"
   archived: false
   status: active
+screenshots:
+  commit: 2209b0fded4f58b8498aaf855e218a2a2b08067f
+  license: MIT
+  credit: PortKiller Contributors
+  files:
+    - path: .github/assets/macos.png
+      width: 1400
+      height: 1104

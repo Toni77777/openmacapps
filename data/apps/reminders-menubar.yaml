@@ -31,3 +31,13 @@ github:
     published_at: "2026-09-08T22:11:20Z"
   archived: false
   status: active
+screenshots:
+  commit: f5330cb5755932d0f1c5455f53c3cc02cb19257e
+  license: GPL-3.0
+  files:
+    - path: docs/images/reminder-menubar-light.png
+      width: 560
+      height: 985
+    - path: docs/images/reminder-menubar-dark.png
+      width: 562
+      height: 985

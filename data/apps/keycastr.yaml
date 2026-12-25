@@ -19,3 +19,11 @@ github:
     published_at: "2026-09-07T02:02:43Z"
   archived: false
   status: active
+screenshots:
+  commit: 1e552a150afdf8f73fa4a12ba3cca1bbf09eb6ab
+  license: BSD-3-Clause
+  credit: Stephen Deken
+  files:
+    - path: assets/mouse-click-visualizer.gif
+      width: 482
+      height: 665

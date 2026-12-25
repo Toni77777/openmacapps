@@ -30,3 +30,20 @@ github:
     published_at: "2026-12-10T01:52:38Z"
   archived: false
   status: active
+screenshots:
+  commit: 9b4b60d554254a7de843747175d81f91423e27ac
+  license: MIT
+  credit: MarkEdit.app
+  files:
+    - path: Screenshots/01.png
+      width: 1400
+      height: 907
+    - path: Screenshots/02.png
+      width: 1400
+      height: 907
+    - path: Screenshots/04.png
+      width: 1400
+      height: 907
+    - path: Screenshots/extensions.png
+      width: 1400
+      height: 1029

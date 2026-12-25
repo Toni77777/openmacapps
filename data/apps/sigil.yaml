@@ -19,3 +19,10 @@ github:
     published_at: "2026-12-18T14:43:14Z"
   archived: false
   status: active
+screenshots:
+  commit: 92229b6f44ceaf5e97fe9d5f3eb0131b62cf372a
+  license: GPL-3.0
+  files:
+    - path: docs/screencaps/sigil.png
+      width: 1400
+      height: 975

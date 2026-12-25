@@ -31,3 +31,11 @@ github:
     published_at: "2025-09-12T11:27:32Z"
   archived: false
   status: active
+screenshots:
+  commit: 6907d6a2de19b788a96f50cca5232d87835a73c0
+  license: MIT
+  credit: Marcel Dierkes
+  files:
+    - path: Extras/Screenshot@2x.jpg
+      width: 1000
+      height: 600

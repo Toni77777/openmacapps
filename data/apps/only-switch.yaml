@@ -31,3 +31,14 @@ github:
     published_at: "2026-12-19T20:48:42Z"
   archived: false
   status: active
+screenshots:
+  commit: d05a8adc6e08f2616fd95eb211ee02b1afe673f3
+  license: MIT
+  credit: jack
+  files:
+    - path: doc/images/shortcuts-gallery.jpg
+      width: 1400
+      height: 859
+    - path: doc/images/onlyswitch-controls.png
+      width: 882
+      height: 1400

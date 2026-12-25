@@ -30,3 +30,10 @@ github:
     published_at: "2026-11-01T16:41:35Z"
   archived: false
   status: active
+screenshots:
+  commit: 01bff4022cfd67945d59bf0891dc6ef93c772801
+  license: GPL-3.0
+  files:
+    - path: assets/preview-studio.png
+      width: 1400
+      height: 902

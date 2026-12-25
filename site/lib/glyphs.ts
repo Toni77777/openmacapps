@@ -6,7 +6,16 @@ export type AppGlyph = readonly [glyph: string, tone: number];
 const TONES = 14;
 
 /** Other icons of the interface. */
-const INTERFACE_GLYPHS = ["house", "layout-grid", "search", "chevron-down"];
+const INTERFACE_GLYPHS = [
+  "house",
+  "layout-grid",
+  "search",
+  "chevron-down",
+  "app-window-mac",
+  "hard-drive",
+  "laptop",
+  "cpu",
+];
 
 /**
  * Stand-ins until the catalogue has the real icons of the apps.

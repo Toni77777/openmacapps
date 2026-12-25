@@ -30,3 +30,11 @@ github:
     published_at: "2026-12-12T20:27:02Z"
   archived: false
   status: active
+screenshots:
+  commit: c6b567ee838203f3bc7585df75bfa342ab0e9d45
+  license: MIT
+  credit: Nick Ustinov
+  files:
+    - path: itsypad-screenshot-v2.png
+      width: 1368
+      height: 1006

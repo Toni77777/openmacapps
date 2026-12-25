@@ -19,3 +19,11 @@ github:
     published_at: "2026-12-23T13:32:09Z"
   archived: false
   status: active
+screenshots:
+  commit: c1d24b0847976561c74850327ae8de137b091e4d
+  license: GPL-3.0
+  credit: Tutao GmbH
+  files:
+    - path: integrations/nextcloud/tutamail/screenshots/screenshot-2.png
+      width: 1400
+      height: 788

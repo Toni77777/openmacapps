@@ -19,3 +19,10 @@ github:
     published_at: "2026-12-13T18:26:53Z"
   archived: false
   status: active
+screenshots:
+  commit: 9976b8dd2bcb49aa0e77aad082a91d6943751920
+  license: Apache-2.0
+  files:
+    - path: screenshot.png
+      width: 480
+      height: 600

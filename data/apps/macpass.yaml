@@ -19,3 +19,11 @@ github:
     published_at: "2026-09-04T10:22:26Z"
   archived: false
   status: active
+screenshots:
+  commit: 98cc411ac524bbb6f171775e06ca55c9e577f4cc
+  license: GPL-3.0
+  credit: Michael Starke and all MacPass contributors
+  files:
+    - path: Assets/Screenshots/MacPass.png
+      width: 904
+      height: 761

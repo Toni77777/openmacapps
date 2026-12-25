@@ -106,6 +106,25 @@ Each category has subcategories. [`data/categories.yaml`](data/categories.yaml) 
 
 Leave out `github` and `bundle`. Scripts write them, as described in [METHODOLOGY.md](METHODOLOGY.md).
 
+## Add screenshots
+
+Screenshots come only from the app's own repository. Check all of this first:
+
+- The repository's license covers the image. Read the license file, the README and any license, brand or trademark file near the image. If any of them sets other terms for images, follow those, and skip the image if they forbid changes or commercial use, or ask for permission. If it stays unclear, skip it.
+- The image is stored in the repository. An image that the README loads from another site is not covered.
+- It shows the app on a Mac. Skip logos, banners and instructions.
+- It doesn't show somebody else's work or personal data as its main content, such as film posters, album covers, book pages, photos of people or real conversations.
+
+Then run the script with one to four paths, the best image first:
+
+```sh
+npm run add:screenshots -- --license MIT --credit "Example Authors" my-notes docs/main.png docs/dark.png
+```
+
+`--license` is the SPDX id of the license that covers the images. `--credit` is the copyright holder as the license names them; leave it out if it names nobody. The script takes the license text from the root of the repository. Use `--license-file` if it is somewhere else. It needs [Git](https://git-scm.com).
+
+The script replaces the screenshots that the app already has. To remove them, delete the `screenshots` section and the folder `site/public/screenshots/<id>`.
+
 ## Correct an app
 
 - **A field from the table above:** edit the file and open a pull request.
@@ -117,4 +136,4 @@ Run `npm test` and `npm run validate` before you open a pull request. Write code
 
 ## License of your contribution
 
-By contributing, you agree that your changes in [`data`](data) are released under [CC0 1.0](data/LICENSE) and all other changes under the [MIT License](LICENSE).
+By contributing, you agree that your changes in [`data`](data) are released under [CC0 1.0](data/LICENSE) and all other changes under the [MIT License](LICENSE). Screenshots keep the license of the app they come from.

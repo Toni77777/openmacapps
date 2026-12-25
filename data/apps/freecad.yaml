@@ -19,3 +19,10 @@ github:
     published_at: "2026-12-03T15:07:52Z"
   archived: false
   status: active
+screenshots:
+  commit: f1fb305943948d8ca463593315b803bf82970846
+  license: LGPL-2.1
+  files:
+    - path: .github/images/partdesign.jpg
+      width: 1400
+      height: 862

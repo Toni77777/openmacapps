@@ -30,3 +30,14 @@ github:
     published_at: "2026-10-11T13:55:34Z"
   archived: false
   status: active
+screenshots:
+  commit: 0e005e9ce4bcf0c35f6672367e659039bbb85f90
+  license: BSD-3-Clause
+  credit: Kartik Labhshetwar
+  files:
+    - path: bettershot-landing/public/features/screenshot-editor-dark.webp
+      width: 1400
+      height: 867
+    - path: bettershot-landing/public/features/video-editor-dark.webp
+      width: 1400
+      height: 875

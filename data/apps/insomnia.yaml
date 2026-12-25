@@ -19,3 +19,11 @@ github:
     published_at: "2026-11-25T08:35:45Z"
   archived: false
   status: active
+screenshots:
+  commit: 4b31dc089c426610262c1e53fc97c29d627a4946
+  license: Apache-2.0
+  credit: Kong Inc.
+  files:
+    - path: screenshots/main.png
+      width: 1400
+      height: 788

@@ -30,3 +30,11 @@ github:
     published_at: "2026-12-17T03:41:48Z"
   archived: false
   status: active
+screenshots:
+  commit: b89ef4d5235b23d83f184b584c67fce094852425
+  license: MIT
+  credit: Daniel Storm
+  files:
+    - path: readme-assets/fanny-screenshot.jpg
+      width: 1200
+      height: 872

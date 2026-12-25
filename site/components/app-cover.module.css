@@ -1,0 +1,168 @@
+.cover {
+  display: grid;
+  margin-top: 1.5rem;
+  border-radius: 1.75rem;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    light-dark(
+      color-mix(in oklab, var(--from) 32%, var(--tint)),
+      color-mix(in oklab, var(--from) 18%, var(--tint))
+    ),
+    light-dark(
+      color-mix(in oklab, var(--to) 32%, var(--tint)),
+      color-mix(in oklab, var(--to) 18%, var(--tint))
+    )
+  );
+}
+
+.text {
+  --icon-size: 5rem;
+  align-self: center;
+  min-width: 0;
+  padding: 1.75rem 1.5rem;
+}
+
+.text h1 {
+  font-size: var(--text-title);
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+
+.text > * + h1 {
+  margin-top: 1.25rem;
+}
+
+.text p {
+  max-width: 30em;
+  margin-top: 0.625rem;
+  font-size: var(--text-lead);
+}
+
+.icon {
+  --icon-size: 8rem;
+  display: grid;
+  place-items: center;
+  padding: 0.5rem 1.5rem 2.25rem;
+}
+
+.icon > * {
+  rotate: -6deg;
+}
+
+.window,
+.whole {
+  display: block;
+  min-width: 0;
+}
+
+.window img,
+.whole img {
+  display: block;
+}
+
+/* The rounded parents would cut off an outline outside of the image. */
+.window:focus-visible,
+.whole:focus-visible {
+  outline-offset: -3px;
+}
+
+.cover .window {
+  height: 15rem;
+  margin-left: 1.5rem;
+  border-top-left-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 0.75rem 2.5rem rgb(20 20 70 / 28%);
+}
+
+.window img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.whole {
+  display: grid;
+  place-items: center;
+}
+
+.cover .whole {
+  height: 20rem;
+  padding: 0 1.5rem 1.75rem;
+}
+
+.whole img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  min-height: 0;
+  border-radius: 0.75rem;
+}
+
+.more {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.875rem;
+  margin-top: 0.875rem;
+}
+
+.more a {
+  height: 7.5rem;
+  border-radius: 1.125rem;
+  overflow: hidden;
+  background: var(--tint);
+}
+
+.more .whole {
+  padding: 0.75rem;
+}
+
+.credit {
+  margin-top: 0.75rem;
+  color: var(--muted);
+  font-size: var(--text-small);
+}
+
+@media (min-width: 45rem) {
+  .more {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .more a {
+    height: 11.5rem;
+  }
+}
+
+@media (min-width: 60rem) {
+  .cover {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+    min-height: 26rem;
+  }
+
+  .cover:has(> .icon) {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    min-height: 21rem;
+  }
+
+  .text {
+    padding: 2.5rem 1.5rem 2.5rem 2.5rem;
+  }
+
+  .icon {
+    --icon-size: 14rem;
+    padding: 0;
+  }
+
+  .cover .window {
+    align-self: end;
+    height: 24rem;
+    margin-left: 0;
+  }
+
+  .cover .whole {
+    height: 26rem;
+    padding: 2rem;
+  }
+}

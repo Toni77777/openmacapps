@@ -30,3 +30,14 @@ github:
     published_at: "2026-12-23T08:49:49Z"
   archived: false
   status: active
+screenshots:
+  commit: 4b3b35caec6ddcf2e503d8828e1e1184c1243adf
+  license: GPL-3.0
+  credit: Jordan Baird and Toni Förster
+  files:
+    - path: docs/images/readme-hero-light.jpeg
+      width: 1400
+      height: 801
+    - path: docs/images/readme-hero-dark.jpeg
+      width: 1400
+      height: 801
