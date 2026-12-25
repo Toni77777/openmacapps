@@ -7,7 +7,7 @@ import { test } from "node:test";
 import { build, buildBinary } from "plist";
 import { analyseApp } from "../scripts/bundle/analyse.mjs";
 import { readMachO } from "../scripts/bundle/macho.mjs";
-import { fetchLatestRelease, namedArch, rankAssets, unpackApp } from "../scripts/bundle/release.mjs";
+import { fetchCask, fetchLatestRelease, namedArch, rankAssets, unpackApp } from "../scripts/bundle/release.mjs";
 import { analyseRelease, writeBundle } from "../scripts/bundle/sync.mjs";
 import { checkApp } from "../scripts/validate.mjs";
 
@@ -159,6 +159,10 @@ test("ranks release files", () => {
     "App-1.0-universal.dmg", "App-1.0-arm64.dmg", "App-1.0-arm64-mac.zip", "App-darwin.zip", "App-1.0-x64.dmg", "extra.zip",
   ]);
   assert.equal(rankAssets([{ name: "WindowManager.zip" }]).length, 1);
+  const others = ["App.pkg", "App-macos.tar.gz", "App-1.0.tar.gz", "App-linux.tar.xz", "App-mac.zip", "App.exe"];
+  assert.deepEqual(rankAssets(others.map((name) => ({ name }))).map(({ name }) => name), [
+    "App-mac.zip", "App-macos.tar.gz", "App.pkg",
+  ]);
 });
 
 test("reads the architecture from a file name", () => {
@@ -173,8 +177,8 @@ const asset = (name) => ({ name, url: `https://example.com/${name}` });
 
 for (const intel of ["App-x64.dmg", "App.dmg"]) {
   test(`combines the architectures of App-arm64.dmg and ${intel}`, async () => {
-    const release = { tag: "v1", assets: [asset(intel), asset("App-arm64.dmg")] };
-    const bundle = await analyseRelease(release, async ({ name }) => ({
+    const files = rankAssets([asset(intel), asset("App-arm64.dmg")]);
+    const bundle = await analyseRelease("v1", files, async ({ name }) => ({
       ...facts, architectures: [name === intel ? "x86_64" : "arm64"],
     }));
     assert.equal(bundle.source_url, "https://example.com/App-arm64.dmg");
@@ -183,15 +187,15 @@ for (const intel of ["App-x64.dmg", "App.dmg"]) {
 }
 
 test("moves on when a file holds no app, and reports when none does", async () => {
-  const release = { tag: "v1", assets: [asset("cli-macos.zip"), asset("tool.zip")] };
-  const bundle = await analyseRelease(release, async ({ name }) => (name === "tool.zip" ? facts : null));
+  const files = [asset("cli-macos.zip"), asset("tool.zip")];
+  const bundle = await analyseRelease("v1", files, async ({ name }) => (name === "tool.zip" ? facts : null));
   assert.equal(bundle.source_url, "https://example.com/tool.zip");
-  assert.equal(await analyseRelease(release, async () => null), null);
+  assert.equal(await analyseRelease("v1", files, async () => null), null);
 });
 
 test("writes a section that passes the schema and keeps the rest", async () => {
   const complete = readFileSync(new URL("fixtures/complete.yaml", import.meta.url), "utf8");
-  const bundle = await analyseRelease({ tag: "1.0", assets: [asset("App.dmg")] }, async () => facts);
+  const bundle = await analyseRelease("1.0", [asset("App.dmg")], async () => facts);
   const text = writeBundle(complete, bundle);
   const { app, errors } = checkApp("example-app.yaml", text);
   assert.deepEqual(errors, []);
@@ -212,6 +216,25 @@ test("reads the latest release from the GitHub API", async (t) => {
   assert.equal(mock.mock.calls[0].arguments[1].headers.authorization, "Bearer secret");
   assert.equal(await fetchLatestRelease(repository), null);
   await assert.rejects(fetchLatestRelease(repository), /403/);
+});
+
+test("reads the build that Homebrew installs", async (t) => {
+  const cask = {
+    version: "3.0,abc",
+    url: "https://example.com/App-3.0-arm64.dmg",
+    variations: {
+      arm64_sonoma: { url: "https://example.com/App-2.0-arm64.dmg" },
+      sonoma: { url: "https://example.com/App-3.0-intel64.dmg" },
+    },
+  };
+  const answers = [Response.json(cask), new Response("", { status: 404 }), new Response("", { status: 500 })];
+  t.mock.method(globalThis, "fetch", async () => answers.shift());
+  const { tag, files } = await fetchCask("app");
+  assert.equal(tag, "3.0");
+  assert.deepEqual(files, [asset("App-3.0-arm64.dmg"), { ...asset("App-3.0-intel64.dmg"), arch: "x86_64" }]);
+  assert.equal(await fetchCask("missing"), null);
+  assert.equal(await fetchCask("someone/tap/app"), null);
+  await assert.rejects(fetchCask("app"), /500/);
 });
 
 const sevenZip = ["7zz", "7z"].find((command) => !spawnSync(command).error);
@@ -243,5 +266,33 @@ test("unpacks frameworks, whose links pass through another link", { skip: !seven
     const archive = join(directory, "app.zip");
     assert.equal(spawnSync(sevenZip, ["a", "-snl", archive, "Example.app"], { cwd: directory }).status, 0);
     assert.deepEqual(analyseApp(unpackApp(archive, join(directory, "out"))), analyseApp(app));
+  });
+});
+
+test("unpacks an app from a tar and from an archive in an archive", { skip: !sevenZip && "7-Zip is not installed" }, () => {
+  inTemporaryDirectory((directory) => {
+    const expected = analyseApp(makeApp(directory));
+    const run = (command, ...args) => assert.equal(spawnSync(command, args, { cwd: directory }).status, 0);
+    run("tar", "-czf", "app.tar.gz", "Example.app");
+    run("tar", "-cJf", "app.tar.xz", "Example.app");
+    run(sevenZip, "a", "inner.zip", "Example.app");
+    run(sevenZip, "a", "outer.zip", "inner.zip");
+    for (const name of ["app.tar.gz", "app.tar.xz", "outer.zip"]) {
+      const app = unpackApp(join(directory, name), join(directory, `out-${name}`));
+      assert.deepEqual(analyseApp(app), expected, name);
+    }
+  });
+});
+
+test("prefers the app with the name from the data file", { skip: !sevenZip && "7-Zip is not installed" }, () => {
+  inTemporaryDirectory((directory) => {
+    for (const name of ["My App", "Tool"]) {
+      mkdirSync(join(directory, `${name}.app/Contents`), { recursive: true });
+      writeFileSync(join(directory, `${name}.app/Contents/Info.plist`), "");
+    }
+    spawnSync(sevenZip, ["a", "app.zip", "My App.app", "Tool.app"], { cwd: directory });
+    const unpacked = (name) => unpackApp(join(directory, "app.zip"), join(directory, "out"), name);
+    assert.equal(unpacked("MyApp"), join(directory, "out/My App.app"));
+    assert.equal(unpacked("Other"), join(directory, "out/Tool.app"));
   });
 });
