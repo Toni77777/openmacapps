@@ -22,3 +22,13 @@ icon:
   commit: eeab715407695a209804c3916bc9c443ff83f9f1
   path: osx/FontForge.app/Contents/Resources/FontForge.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:46:19Z"
+  release_tag: "20251009"
+  source_url: https://github.com/fontforge/fontforge/releases/download/20251009/FontForge-2025-10-09-MacOS.app.dmg
+  runtime: other
+  framework: GTK
+  size_bytes: 127747565
+  architectures:
+    - x86_64
+  min_macos: "13.0"
