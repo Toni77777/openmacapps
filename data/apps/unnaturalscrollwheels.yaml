@@ -26,3 +26,14 @@ screenshots:
     - path: Screenshots/Screenshot.png
       width: 1388
       height: 818
+bundle:
+  checked_at: "2026-12-25T01:11:22Z"
+  release_tag: 1.4.2
+  source_url: https://github.com/ther0n/UnnaturalScrollWheels/releases/download/1.4.2/UnnaturalScrollWheels-1.4.2.dmg
+  runtime: native
+  framework: AppKit
+  size_bytes: 11573769
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

@@ -17,3 +17,13 @@ github:
     published_at: "2025-05-17T12:01:31Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:01:42Z"
+  release_tag: v2.8.5
+  source_url: https://github.com/Lymphatus/caesium-image-compressor/releases/download/v2.8.5/caesium-image-compressor-2.8.5-macos.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 66656140
+  architectures:
+    - x86_64
+  min_macos: "12.0"

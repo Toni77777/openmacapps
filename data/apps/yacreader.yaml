@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-16T10:28:57Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:11:55Z"
+  release_tag: 10.6.0
+  source_url: https://github.com/YACReader/yacreader/releases/download/10.6.0/YACReader-10.6.0.261216547.MacOSX-U.Qt6-legacy.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 117258758
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

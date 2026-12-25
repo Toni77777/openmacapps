@@ -18,3 +18,13 @@ github:
     published_at: "2021-02-07T00:14:34Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:07:38Z"
+  release_tag: openscad-2021.01
+  source_url: https://github.com/openscad/openscad/releases/download/openscad-2021.01/OpenSCAD-2021.01.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 64867354
+  architectures:
+    - x86_64
+  min_macos: "10.9"

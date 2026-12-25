@@ -19,3 +19,14 @@ github:
     published_at: "2024-12-25T13:44:34Z"
   archived: false
   status: slow
+bundle:
+  checked_at: "2026-12-25T01:11:29Z"
+  release_tag: v2.15.0
+  source_url: https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 798072815
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: 12.0.0

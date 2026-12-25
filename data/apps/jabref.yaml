@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-14T22:45:46Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:05:13Z"
+  release_tag: v6.0
+  source_url: https://github.com/JabRef/jabref/releases/download/v6.0/JabRef-6.0_silicon.dmg
+  runtime: other
+  framework: Java
+  size_bytes: 355292898
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.11"

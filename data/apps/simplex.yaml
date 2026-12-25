@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-18T15:20:36Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:10:02Z"
+  release_tag: v7.1.10
+  source_url: https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-macos-aarch64.dmg
+  runtime: other
+  framework: Java
+  size_bytes: 516858604
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

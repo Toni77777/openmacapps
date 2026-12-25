@@ -26,3 +26,14 @@ screenshots:
     - path: README_ASSETS/desktop.png
       width: 1400
       height: 1023
+bundle:
+  checked_at: "2026-12-25T01:02:23Z"
+  release_tag: v2.73.1
+  source_url: https://github.com/deltachat/deltachat-desktop/releases/download/v2.73.1/DeltaChat-2.73.1-universal.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 578984639
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

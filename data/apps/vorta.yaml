@@ -19,3 +19,14 @@ github:
     published_at: "2026-11-15T16:59:32Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:11:42Z"
+  release_tag: v0.12.2
+  source_url: https://github.com/borgbase/vorta/releases/download/v0.12.2/Vorta-v0.12.2-arm.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 114426159
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.4"

@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-10T15:10:29Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:08:38Z"
+  release_tag: version_2.9.8
+  source_url: https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.9.8/PrusaSlicer-2.9.8.dmg
+  runtime: other
+  framework: wxWidgets
+  size_bytes: 360595558
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

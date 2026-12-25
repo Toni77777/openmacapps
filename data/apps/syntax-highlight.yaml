@@ -29,3 +29,14 @@ screenshots:
     - path: assets/settings_format.png
       width: 1400
       height: 862
+bundle:
+  checked_at: "2026-12-25T01:10:35Z"
+  release_tag: 2.1.32
+  source_url: https://github.com/sbarex/SourceCodeSyntaxHighlight/releases/download/2.1.32/Syntax.Highlight.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 33868129
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

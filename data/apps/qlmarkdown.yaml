@@ -29,3 +29,14 @@ screenshots:
     - path: assets/img/preview_shortcut.png
       width: 1400
       height: 1180
+bundle:
+  checked_at: "2026-12-25T01:08:39Z"
+  release_tag: 1.5.7
+  source_url: https://github.com/sbarex/QLMarkdown/releases/download/1.5.7/QLMarkdown.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 63896352
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

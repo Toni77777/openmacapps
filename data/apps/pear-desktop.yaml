@@ -19,3 +19,14 @@ github:
     published_at: "2026-11-15T07:44:26Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:08:12Z"
+  release_tag: v3.12.1
+  source_url: https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/YouTube-Music-3.12.1-arm64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 315964776
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

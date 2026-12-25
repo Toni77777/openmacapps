@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-16T10:25:49Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:06:17Z"
+  release_tag: v6.4.3
+  source_url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-universal.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 516936439
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

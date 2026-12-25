@@ -19,3 +19,14 @@ github:
     published_at: "2026-11-19T14:47:11Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:07:58Z"
+  release_tag: v6.0.11
+  source_url: https://github.com/torakiki/pdfsam/releases/download/v6.0.11/pdfsam-basic-6.0.11-macos-arm64.dmg
+  runtime: other
+  framework: Java
+  size_bytes: 122416811
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.9"

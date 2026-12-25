@@ -19,3 +19,14 @@ github:
     published_at: "2025-11-24T05:26:41Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:10:25Z"
+  release_tag: Version-3.14.1
+  source_url: https://github.com/supercollider/supercollider/releases/download/Version-3.14.1/SuperCollider-3.14.1-macOS-universal.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 578230002
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11"

@@ -27,3 +27,14 @@ screenshots:
     - path: docs/screenshots/two.png
       width: 1362
       height: 838
+bundle:
+  checked_at: "2026-12-25T01:11:52Z"
+  release_tag: 20240203-110809-5046fc22
+  source_url: https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-macos-20240203-110809-5046fc22.zip
+  runtime: other
+  framework: null
+  size_bytes: 266056365
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

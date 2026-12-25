@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-15T08:37:27Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:00:38Z"
+  release_tag: v11.12.0
+  source_url: https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/AltTab-11.12.0.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 12090852
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

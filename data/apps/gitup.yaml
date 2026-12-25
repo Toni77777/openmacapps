@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-07T18:04:43Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:04:47Z"
+  release_tag: v1.6.0
+  source_url: https://github.com/git-up/GitUp/releases/download/v1.6.0/GitUp.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 11968236
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.4"

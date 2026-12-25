@@ -19,3 +19,14 @@ github:
     published_at: "2026-10-13T10:18:58Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:07:30Z"
+  release_tag: v10.0.0
+  source_url: https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v10.0.0/ONLYOFFICE-arm.dmg
+  runtime: other
+  framework: CEF
+  size_bytes: 975813302
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

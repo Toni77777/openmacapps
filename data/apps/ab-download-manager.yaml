@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-11T10:10:45Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:00:32Z"
+  release_tag: v1.12.0
+  source_url: https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_mac_arm64.dmg
+  runtime: other
+  framework: Java
+  size_bytes: 162565046
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

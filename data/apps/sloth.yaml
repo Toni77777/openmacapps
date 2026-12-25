@@ -30,3 +30,14 @@ screenshots:
     - path: resources/sloth_screenshot2.jpg
       width: 1400
       height: 1072
+bundle:
+  checked_at: "2026-12-25T01:10:03Z"
+  release_tag: "3.6"
+  source_url: https://github.com/sveinbjornt/Sloth/releases/download/3.6/sloth-3.6.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 3275249
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.5"

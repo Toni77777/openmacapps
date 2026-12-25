@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-08T03:28:41Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:10:08Z"
+  release_tag: v6.2.0
+  source_url: https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-macos-apple-silicon.dmg
+  runtime: other
+  framework: Java
+  size_bytes: 218778771
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

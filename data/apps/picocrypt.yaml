@@ -17,3 +17,13 @@ github:
     published_at: "2025-08-04T03:30:53Z"
   archived: true
   status: abandoned
+bundle:
+  checked_at: "2026-12-25T01:08:16Z"
+  release_tag: "1.49"
+  source_url: https://github.com/Picocrypt/Picocrypt/releases/download/1.49/Picocrypt.dmg
+  runtime: other
+  framework: null
+  size_bytes: 7692539
+  architectures:
+    - arm64
+  min_macos: "15.0"

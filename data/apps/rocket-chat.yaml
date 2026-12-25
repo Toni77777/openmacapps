@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-14T02:02:38Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:09:29Z"
+  release_tag: 4.20.0
+  source_url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-mac.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 633883208
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

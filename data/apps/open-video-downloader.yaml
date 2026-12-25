@@ -19,3 +19,14 @@ github:
     published_at: "2026-07-05T12:06:40Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:07:31Z"
+  release_tag: app-v3.2.1
+  source_url: https://github.com/jely2002/youtube-dl-gui/releases/download/app-v3.2.1/Open.Video.Downloader_3.2.1_aarch64.dmg
+  runtime: other
+  framework: Tauri
+  size_bytes: 15164170
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

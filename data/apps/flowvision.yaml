@@ -19,3 +19,14 @@ github:
     published_at: "2026-09-08T06:04:17Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:03:06Z"
+  release_tag: 1.7.6
+  source_url: https://github.com/netdcy/FlowVision/releases/download/1.7.6/FlowVision.1.7.6.Xcode26.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 44847724
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

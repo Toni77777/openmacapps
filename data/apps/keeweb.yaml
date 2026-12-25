@@ -27,3 +27,14 @@ screenshots:
     - path: img/screenshot.png
       width: 1400
       height: 849
+bundle:
+  checked_at: "2026-12-25T01:05:28Z"
+  release_tag: v1.18.7
+  source_url: https://github.com/keeweb/keeweb/releases/download/v1.18.7/KeeWeb-1.18.7.mac.arm64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 201476663
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: 10.11.0

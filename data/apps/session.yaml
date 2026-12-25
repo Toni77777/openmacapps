@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-18T06:48:08Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:09:40Z"
+  release_tag: v1.19.2
+  source_url: https://github.com/session-foundation/session-desktop/releases/download/v1.19.2/session-desktop-mac-arm64-1.19.2.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 433081520
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: 13.0.0

@@ -18,3 +18,13 @@ github:
     published_at: "2026-10-02T13:08:22Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:04:53Z"
+  release_tag: 1.2.7
+  source_url: https://github.com/hydrogen-music/hydrogen/releases/download/1.2.7/Hydrogen-1.2.7.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 132844141
+  architectures:
+    - x86_64
+  min_macos: "10.12"

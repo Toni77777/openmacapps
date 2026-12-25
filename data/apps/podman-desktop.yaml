@@ -26,3 +26,14 @@ screenshots:
     - path: website/static/img/features/homepage.webp
       width: 1400
       height: 515
+bundle:
+  checked_at: "2026-12-25T01:08:34Z"
+  release_tag: v1.31.0
+  source_url: https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-universal.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 840138180
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

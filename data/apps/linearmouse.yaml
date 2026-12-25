@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-19T10:21:09Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:05:52Z"
+  release_tag: v0.14.0
+  source_url: https://github.com/linearmouse/linearmouse/releases/download/v0.14.0/LinearMouse.dmg
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 17108178
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.15"

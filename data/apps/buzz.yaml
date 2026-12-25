@@ -19,3 +19,14 @@ github:
     published_at: "2026-08-23T08:28:36Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:01:41Z"
+  release_tag: v1.4.5
+  source_url: https://github.com/chidiwilliams/buzz/releases/download/v1.4.5/Buzz-1.4.5-mac-ARM64.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 1315834828
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

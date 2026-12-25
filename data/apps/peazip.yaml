@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-05T08:14:24Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:08:14Z"
+  release_tag: 11.5.0
+  source_url: https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.DARWIN.aarch64.dmg
+  runtime: native
+  framework: AppKit
+  size_bytes: 64520226
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

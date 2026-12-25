@@ -26,3 +26,14 @@ screenshots:
     - path: extra/promo/alacritty-readme.png
       width: 1172
       height: 631
+bundle:
+  checked_at: "2026-12-25T01:00:38Z"
+  release_tag: v0.17.0
+  source_url: https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0.dmg
+  runtime: other
+  framework: null
+  size_bytes: 14643059
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "11.0"

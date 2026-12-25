@@ -19,3 +19,14 @@ github:
     published_at: "2026-11-04T11:43:51Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:09:32Z"
+  release_tag: v2.1.1
+  source_url: https://github.com/pilotmoon/Scroll-Reverser/releases/download/v2.1.1/ScrollReverser-2.1.1.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 3861552
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.5"

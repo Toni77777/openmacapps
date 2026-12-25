@@ -29,3 +29,14 @@ screenshots:
     - path: static/screenshot-dark.png
       width: 1400
       height: 1036
+bundle:
+  checked_at: "2026-12-25T01:02:48Z"
+  release_tag: v4.8.0
+  source_url: https://github.com/szTheory/exifcleaner/releases/download/v4.8.0/ExifCleaner-4.8.0-arm64.dmg
+  runtime: electron
+  framework: Electron
+  size_bytes: 379464049
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"
