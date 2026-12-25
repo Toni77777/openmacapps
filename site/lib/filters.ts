@@ -1,9 +1,23 @@
-import type { Entry } from "./entry.ts";
+import { type Entry, isNativeUnder } from "./entry.ts";
 import { type Facet, FACETS, facetValues, type Option, valueLabel } from "./facets.ts";
 
-export type Filters = { query: string } & Record<Facet, string[]>;
+export type Filters = {
+  query: string;
+  /** Only native apps smaller than LIGHT_BYTES. */
+  light: boolean;
+} & Record<Facet, string[]>;
 
-export const NO_FILTERS: Filters = { query: "", category: [], runtime: [], license: [], status: [] };
+export const NO_FILTERS: Filters = {
+  query: "",
+  light: false,
+  category: [],
+  runtime: [],
+  license: [],
+  status: [],
+};
+
+/** A quarter of the smallest Electron app in the catalogue when this was chosen. */
+export const LIGHT_BYTES = 50e6;
 
 function matchesQuery(entry: Entry, query: string): boolean {
   const text = [
@@ -26,6 +40,7 @@ export function filterEntries(entries: readonly Entry[], filters: Filters): Entr
   return entries.filter(
     (entry) =>
       matchesQuery(entry, filters.query) &&
+      (!filters.light || isNativeUnder(entry, LIGHT_BYTES)) &&
       FACETS.every(
         (facet) =>
           filters[facet].length === 0 ||
@@ -57,6 +72,7 @@ export function parseFilters(
   };
   return {
     query: params.get("q") ?? "",
+    light: params.get("light") === "1",
     category: read("category"),
     runtime: read("runtime"),
     license: read("license"),
@@ -69,6 +85,7 @@ export function serializeFilters(filters: Filters): string {
   const params = new URLSearchParams();
   const query = filters.query.trim();
   if (query) params.set("q", query);
+  if (filters.light) params.set("light", "1");
   for (const facet of FACETS) {
     for (const value of filters[facet]) params.append(facet, value);
   }
