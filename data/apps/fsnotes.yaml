@@ -38,3 +38,8 @@ screenshots:
     - path: Resources/Screens/fsnotes-macos.png
       width: 1318
       height: 857
+icon:
+  commit: e91d3190e6f34575205c2eb1b91fc2ef03dfa716
+  path: FSNotes/Images.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: MIT
+  credit: Oleksandr Glushchenko

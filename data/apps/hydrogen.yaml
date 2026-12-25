@@ -18,6 +18,10 @@ github:
     published_at: "2026-10-02T13:08:22Z"
   archived: false
   status: active
+icon:
+  commit: 37f04a83c27ea17f66bb5fbede012acb3dc74ba1
+  path: data/img/gray/icon.icns
+  license: GPL-2.0
 bundle:
   checked_at: "2026-12-25T01:04:53Z"
   release_tag: 1.2.7

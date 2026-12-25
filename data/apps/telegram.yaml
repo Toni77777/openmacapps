@@ -17,6 +17,11 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 46a3378ec05122a2adddd6ba32e0419f6c770a26
+  path: Telegram-Mac/Assets.xcassets/AppIcon.appiconset/Logo_1024.png
+  license: GPL-2.0
+  terms_url: https://telegram.org/tour/screenshots
 bundle:
   checked_at: "2026-12-25T01:19:57Z"
   release_tag: 13.5.0

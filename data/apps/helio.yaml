@@ -25,6 +25,12 @@ screenshots:
     - path: Docs/images/screen-v3.png
       width: 1024
       height: 650
+icon:
+  commit: 1afdf5a57ec004887e2f107ef270513e3d0d6ee2
+  path: Projects/macOS/Icon.icns
+  license: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  credit: Valery Davletbaev
 bundle:
   checked_at: "2026-12-25T01:15:46Z"
   release_tag: "3.18"

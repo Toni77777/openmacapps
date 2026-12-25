@@ -19,6 +19,10 @@ github:
     published_at: "2026-11-19T09:18:50Z"
   archived: false
   status: active
+icon:
+  commit: cf85610f8b902c3ee65fb49493ea0b72140353ec
+  path: uis/src/com/biglybt/ui/icons/a128.png
+  license: GPL-2.0
 bundle:
   checked_at: "2026-12-25T01:00:47Z"
   release_tag: v4.2.0.0

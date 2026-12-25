@@ -31,3 +31,8 @@ github:
     published_at: "2026-10-26T15:19:27Z"
   archived: false
   status: active
+icon:
+  commit: 4f63376667ef8f104f3e211d615551b1983df0ef
+  path: Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon (Big Sur)-1024w.png
+  license: MIT
+  credit: Alex Rodionov

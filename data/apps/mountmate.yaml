@@ -42,3 +42,8 @@ screenshots:
     - path: docs/screenshots/dark-full.png
       width: 964
       height: 616
+icon:
+  commit: 24125d8d7f9de1e3dfdbd2573d1ba644b0e8b114
+  path: docs/assets/icon.icns
+  license: MIT
+  credit: HomieLab

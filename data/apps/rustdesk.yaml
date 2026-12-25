@@ -21,6 +21,10 @@ github:
     published_at: "2026-12-08T11:40:02Z"
   archived: false
   status: active
+icon:
+  commit: c73b624d422036047cab7e3b6b0b67e624806423
+  path: flutter/macos/Runner/AppIcon.icns
+  license: AGPL-3.0
 bundle:
   checked_at: "2026-12-25T01:09:31Z"
   release_tag: 1.5.5

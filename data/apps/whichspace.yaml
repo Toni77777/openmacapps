@@ -31,3 +31,8 @@ github:
     published_at: "2026-12-24T02:49:54Z"
   archived: false
   status: active
+icon:
+  commit: a749ebe8adfaee947a0c37bc4f39e055c25db1ef
+  path: WhichSpace/Assets.xcassets/AppIcon.appiconset/WhiceSpace_1024px.png
+  license: MIT
+  credit: George Christou

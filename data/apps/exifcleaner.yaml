@@ -29,6 +29,11 @@ screenshots:
     - path: static/screenshot-dark.png
       width: 1400
       height: 1036
+icon:
+  commit: cb145f5f6af33282485e45b4ed6abaf175b567c9
+  path: build/icon.icns
+  license: MIT
+  credit: szTheory
 bundle:
   checked_at: "2026-12-25T01:02:48Z"
   release_tag: v4.8.0

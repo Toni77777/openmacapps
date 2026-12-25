@@ -19,6 +19,11 @@ github:
     published_at: "2026-12-22T20:50:50Z"
   archived: false
   status: active
+icon:
+  commit: 79a922da41a8ecb19c5844591e19cdd90a9fb67c
+  path: Rectangle/Assets.xcassets/AppIcon.appiconset/mac512pts2x.png
+  license: MIT
+  credit: Ryan Hanson
 bundle:
   checked_at: "2026-12-25T01:09:24Z"
   release_tag: v2.0.7

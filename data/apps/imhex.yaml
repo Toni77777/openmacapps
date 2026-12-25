@@ -18,6 +18,10 @@ github:
     published_at: "2025-12-21T18:57:18Z"
   archived: false
   status: active
+icon:
+  commit: d07e366506766f095d0313b354ee2645e8c9dd53
+  path: resources/dist/macos/AppIcon.icns
+  license: GPL-2.0
 bundle:
   checked_at: "2026-12-25T01:04:58Z"
   release_tag: v1.38.1

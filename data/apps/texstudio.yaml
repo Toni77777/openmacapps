@@ -18,6 +18,10 @@ github:
     published_at: "2026-11-20T09:37:14Z"
   archived: false
   status: active
+icon:
+  commit: ad76689a38d5c99236a0539cceb6d361df729681
+  path: texstudio.icns
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:10:43Z"
   release_tag: 4.9.10

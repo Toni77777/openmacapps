@@ -37,3 +37,8 @@ screenshots:
     - path: docs/assets/marktext.png
       width: 1400
       height: 917
+icon:
+  commit: b35418715b83cc1f83b66014a1d12c52886966fb
+  path: packages/desktop/build/icons/512x512/marktext.png
+  license: MIT
+  credit: Luo Ran and MarkText Contributors

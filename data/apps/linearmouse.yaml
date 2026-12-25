@@ -19,6 +19,11 @@ github:
     published_at: "2026-12-19T10:21:09Z"
   archived: false
   status: active
+icon:
+  commit: e3f820e6a27a3eb32a2e0910653672ecbb5650ba
+  path: LinearMouse/Assets.xcassets/AppIcon.appiconset/Icon-1024.png
+  license: MIT
+  credit: LinearMouse
 bundle:
   checked_at: "2026-12-25T01:05:52Z"
   release_tag: v0.14.0

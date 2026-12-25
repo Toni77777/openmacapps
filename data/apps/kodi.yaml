@@ -19,6 +19,11 @@ github:
     published_at: "2025-10-31T17:21:33Z"
   archived: false
   status: active
+icon:
+  commit: 5fb884c66c44cacd00c66eaee0be01b7b051728b
+  path: tools/darwin/packaging/media/osx/kodi.icns
+  license: GPL-2.0
+  terms_url: https://kodi.wiki/view/Official:Trademark_Policy
 bundle:
   checked_at: "2026-12-25T01:16:30Z"
   release_tag: 21.3-Omega

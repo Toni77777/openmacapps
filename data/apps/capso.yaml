@@ -43,3 +43,8 @@ screenshots:
     - path: .github/assets/magnifier.jpg
       width: 1400
       height: 875
+icon:
+  commit: 7db2d72e86d93d633ffa25f9cde0a3c1959f5b83
+  path: App/Resources/Assets.xcassets/AppIcon.appiconset/icon_1024.png
+  license: MIT
+  credit: lzhgus

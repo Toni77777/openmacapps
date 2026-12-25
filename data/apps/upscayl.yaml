@@ -19,6 +19,10 @@ github:
     published_at: "2024-12-25T13:44:34Z"
   archived: false
   status: slow
+icon:
+  commit: a00d55fee90e0f9435d5eaa86e76700df8199af8
+  path: build/icon.icns
+  license: AGPL-3.0
 bundle:
   checked_at: "2026-12-25T01:11:29Z"
   release_tag: v2.15.0

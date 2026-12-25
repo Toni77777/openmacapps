@@ -19,6 +19,11 @@ github:
     published_at: "2026-08-23T08:28:36Z"
   archived: false
   status: active
+icon:
+  commit: 67db33ed190537f41e1db987a568ab95c96467b6
+  path: buzz/assets/buzz.icns
+  license: MIT
+  credit: Chidi Williams
 bundle:
   checked_at: "2026-12-25T01:01:41Z"
   release_tag: v1.4.5

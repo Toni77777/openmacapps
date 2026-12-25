@@ -69,6 +69,7 @@
       "uniqueItems": true,
       "items": { "type": "string", "minLength": 1 }
     },
+    "icon": { "$ref": "#/$defs/icon" },
     "screenshots": { "$ref": "#/$defs/screenshots" },
     "github": { "$ref": "#/$defs/github" },
     "bundle": {
@@ -90,6 +91,46 @@
     }
   },
   "$defs": {
+    "icon": {
+      "description": "The app's own icon, copied from its repository. Written by a script that a person runs after checking the license and the project's rules for its logo. The copies are in site/public/icons/<id>. Missing: the site draws an icon.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["commit", "path", "license"],
+      "properties": {
+        "commit": {
+          "description": "Commit that the image was copied from.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "path": {
+          "description": "Path in the repository.",
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "description": "SPDX id of the license that covers the image.",
+          "type": "string",
+          "minLength": 1
+        },
+        "license_url": {
+          "description": "Address of the license text. Only when the repository has no copy of it.",
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "credit": {
+          "description": "Copyright holder or author as the project names them. Missing: it names nobody.",
+          "type": "string",
+          "minLength": 1
+        },
+        "terms_url": {
+          "description": "Address of the project's rules that allow others to show its logo. Missing: it has none.",
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
     "screenshots": {
       "description": "Screenshots copied from the app's repository. Written by a script that a person runs after checking the license. The images are in site/public/screenshots/<id>, numbered in the order of files.",
       "type": "object",

@@ -31,3 +31,7 @@ github:
     published_at: "2021-10-25T13:59:11Z"
   archived: false
   status: abandoned
+icon:
+  commit: 4db8efea467b7a1d25873856486791f0b7612d6f
+  path: Shifty/Assets.xcassets/AppIcon.appiconset/Shifty Icon 1024.png
+  license: GPL-3.0

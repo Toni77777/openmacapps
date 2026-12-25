@@ -30,3 +30,7 @@ github:
     published_at: "2026-12-22T05:52:07Z"
   archived: false
   status: active
+icon:
+  commit: c82488b50206c8dc7fa2061dea81276990f9011b
+  path: resources/images/app-icon.icns
+  license: GPL-2.0

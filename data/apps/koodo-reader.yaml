@@ -18,6 +18,10 @@ github:
     published_at: "2026-12-23T06:10:32Z"
   archived: false
   status: active
+icon:
+  commit: 14011fb37626f96a184bb35a9a672e881bacf3e0
+  path: assets/icons/icon.icns
+  license: AGPL-3.0
 bundle:
   checked_at: "2026-12-25T01:05:39Z"
   release_tag: v2.5.1

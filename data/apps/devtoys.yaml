@@ -19,6 +19,10 @@ github:
     published_at: "2023-07-25T14:23:58Z"
   archived: false
   status: active
+icon:
+  commit: 2dbbc8aa594978d11165a0e8112243c96a277dbc
+  path: assets/logo/MacOS/Stable/1024-mac.png
+  license: MIT
 bundle:
   checked_at: "2026-12-25T01:13:05Z"
   release_tag: 2.0.9.0

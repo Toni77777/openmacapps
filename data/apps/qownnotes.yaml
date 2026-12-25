@@ -29,3 +29,7 @@ github:
     published_at: "2026-12-17T19:23:09Z"
   archived: false
   status: active
+icon:
+  commit: 88de14dfa62dde33cf70f5c825277c4e2d0a11ae
+  path: src/QOwnNotes.icns
+  license: GPL-2.0

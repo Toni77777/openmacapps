@@ -18,6 +18,7 @@ function entry(id: string, values: Partial<Entry> = {}): Entry {
     id,
     name: id,
     description: "",
+    hasIcon: false,
     alternativeTo: [],
     stars: 0,
     sizeBytes: null,
@@ -55,6 +56,7 @@ test("tells apart facts that are missing, unknown and not applicable", () => {
   assert.equal(toEntry(app).runtime, "unchecked");
   assert.equal(toEntry({ ...app, bundle: null }).runtime, "no-build");
   assert.equal(toEntry(app).license, "unchecked");
+  assert.equal(toEntry(app).hasIcon, false);
   const github = {
     checked_at: "2026-01-31T12:00:00Z",
     license: null,

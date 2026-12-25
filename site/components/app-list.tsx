@@ -10,7 +10,7 @@ export function AppList({ entries }: { entries: Entry[] }) {
     <ul className={styles.list}>
       {entries.map((entry) => (
         <li key={entry.id} className={styles.row}>
-          <AppIcon id={entry.id} category={entry.category} />
+          <AppIcon app={entry} />
           <div className={styles.about}>
             <h3>
               <Link href={`/apps/${entry.id}/`} prefetch={false}>

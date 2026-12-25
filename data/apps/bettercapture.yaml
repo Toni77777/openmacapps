@@ -39,3 +39,8 @@ screenshots:
     - path: website/public/screenshot-basic.png
       width: 595
       height: 1400
+icon:
+  commit: ef11d1ef62e34aba142b460c17e69f5e425a10ec
+  path: website/public/bettercapture-logo.png
+  license: MIT
+  credit: Joshua Sattler

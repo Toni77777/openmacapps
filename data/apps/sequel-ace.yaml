@@ -27,6 +27,11 @@ screenshots:
     - path: docs/images/githubScreenshot.png
       width: 1400
       height: 875
+icon:
+  commit: d29a46b7d9483fcfbc4ee3989a71a063119bcd3a
+  path: Resources/Images.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: MIT
+  credit: Moballo, LLC
 bundle:
   checked_at: "2026-12-25T01:09:33Z"
   release_tag: production/6.1.0-20117

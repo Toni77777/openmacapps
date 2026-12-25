@@ -19,6 +19,11 @@ github:
     published_at: "2025-10-14T09:05:09Z"
   archived: false
   status: slow
+icon:
+  commit: 0b7c8dd195025031f39a2c6e6eec4c211d0bbf5c
+  path: src-tauri/icons/icon.icns
+  license: MIT
+  credit: Eduard Müller / taktik
 bundle:
   checked_at: "2026-12-25T01:18:30Z"
   release_tag: v0.3.3

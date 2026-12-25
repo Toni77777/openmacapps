@@ -19,6 +19,11 @@ github:
     published_at: "2026-11-25T16:50:02Z"
   archived: false
   status: active
+icon:
+  commit: 4a5471e967047fd30325a1f4c865710af7287629
+  path: build/icon-macos.png
+  license: Apache-2.0
+  terms_url: https://zulip.com/help/linking-to-zulip-website
 bundle:
   checked_at: "2026-12-25T01:12:11Z"
   release_tag: v5.14.3

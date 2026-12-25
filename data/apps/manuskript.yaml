@@ -18,3 +18,7 @@ github:
     published_at: "2025-06-30T19:13:12Z"
   archived: false
   status: active
+icon:
+  commit: 4cf83364f071910898c420d9ec4027e4d192252c
+  path: icons/Manuskript/Manuskript.icns
+  license: GPL-3.0

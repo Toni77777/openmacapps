@@ -19,6 +19,10 @@ github:
     published_at: "2026-09-19T20:41:49Z"
   archived: false
   status: active
+icon:
+  commit: add655c6c5a40b9ba03c0329b598f2817185f5a9
+  path: NearDrop/Assets.xcassets/AppIcon.appiconset/1024.png
+  license: Unlicense
 bundle:
   checked_at: "2026-12-25T01:07:04Z"
   release_tag: v2.2.2

@@ -19,6 +19,10 @@ github:
     published_at: "2026-11-26T23:02:09Z"
   archived: false
   status: active
+icon:
+  commit: 61287503e9104994ab1f79327a3993ff0e824adc
+  path: files/icons/v13/KarabinerElements/karabiner.svg
+  license: Unlicense
 bundle:
   checked_at: "2026-12-25T01:15:57Z"
   release_tag: v17.0.0

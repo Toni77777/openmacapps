@@ -28,3 +28,7 @@ github:
     published_at: "2026-12-23T11:28:39Z"
   archived: false
   status: active
+icon:
+  commit: 18ec3eb34d5b4cce908416a3b74279a170921b1d
+  path: src-tauri/icons/icon.icns
+  license: GPL-3.0

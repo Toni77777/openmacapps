@@ -29,3 +29,8 @@ github:
     published_at: "2025-06-08T16:32:50Z"
   archived: false
   status: active
+icon:
+  commit: 8acc771d50389aadd411052c731dba5c3efc5415
+  path: src-tauri/resources/icons/icon.icns
+  license: MIT
+  credit: Konstantin Azizov

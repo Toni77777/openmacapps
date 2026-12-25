@@ -17,6 +17,10 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 1928fc7fd980c03fbe75a3fe1ac0a49d85382cb5
+  path: images/AppIcon.png
+  license: GPL-2.0
 bundle:
   checked_at: "2026-12-25T01:15:53Z"
   release_tag: 3.7.10

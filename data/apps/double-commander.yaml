@@ -18,6 +18,10 @@ github:
     published_at: "2026-12-12T09:37:10Z"
   archived: false
   status: active
+icon:
+  commit: d81ca4b342ce1cd8442c9afeedb91dd3824541b6
+  path: doublecmd.app/Contents/Resources/doublecmd.icns
+  license: GPL-2.0
 bundle:
   checked_at: "2026-12-25T01:02:25Z"
   release_tag: v1.2.12

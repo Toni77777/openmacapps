@@ -41,3 +41,8 @@ screenshots:
     - path: bettershot-landing/public/features/video-editor-dark.webp
       width: 1400
       height: 875
+icon:
+  commit: 0e005e9ce4bcf0c35f6672367e659039bbb85f90
+  path: Resources/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png
+  license: BSD-3-Clause
+  credit: Kartik Labhshetwar

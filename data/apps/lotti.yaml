@@ -28,3 +28,7 @@ github:
     published_at: "2026-11-29T00:43:39Z"
   archived: false
   status: active
+icon:
+  commit: 4d1888c6b88c0c46932a575cd30e99472d06e4b6
+  path: macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png
+  license: GPL-3.0

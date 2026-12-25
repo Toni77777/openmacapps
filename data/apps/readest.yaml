@@ -26,6 +26,10 @@ screenshots:
     - path: data/screenshots/theming_dark_mode.png
       width: 1400
       height: 848
+icon:
+  commit: 422b04ef5a7464bccff9c6d296ef54a0a29caf34
+  path: apps/readest-app/src-tauri/icons/icon.icns
+  license: AGPL-3.0
 bundle:
   checked_at: "2026-12-25T01:09:23Z"
   release_tag: v0.12.26

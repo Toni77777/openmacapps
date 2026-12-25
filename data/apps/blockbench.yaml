@@ -19,6 +19,10 @@ github:
     published_at: "2026-11-30T12:13:53Z"
   archived: false
   status: active
+icon:
+  commit: a9603c8f144de07ef2fad03102fe0ef648ff014e
+  path: build/icon.png
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:00:52Z"
   release_tag: v5.2.4

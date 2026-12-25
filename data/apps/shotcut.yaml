@@ -19,6 +19,10 @@ github:
     published_at: "2026-11-16T21:01:18Z"
   archived: false
   status: active
+icon:
+  commit: 0aa8d786f0e5e5b3f705603b0735385b9494a55a
+  path: packaging/macos/shotcut.icns
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:09:52Z"
   release_tag: v26.11.15

@@ -19,6 +19,12 @@ github:
     published_at: "2026-10-28T06:48:01Z"
   archived: false
   status: active
+icon:
+  commit: 89a3d70d40ef6deaae8b7e72c283917b2289374e
+  path: src/renderer/src/icon-mac.svg
+  license: CC-BY-3.0
+  license_url: https://creativecommons.org/licenses/by/3.0/
+  credit: Dimi Kazak
 bundle:
   checked_at: "2026-12-25T01:06:02Z"
   release_tag: v3.70.2

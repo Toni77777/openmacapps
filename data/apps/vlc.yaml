@@ -17,6 +17,12 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 2701b87b6960671e36888705c8753b7154657672
+  path: modules/gui/macosx/Resources/App-Icons/VLC.icns
+  license: GPL-2.0
+  credit: VideoLAN
+  terms_url: https://wiki.videolan.org/Frequently_Asked_Questions
 bundle:
   checked_at: "2026-12-25T01:20:23Z"
   release_tag: 3.0.24

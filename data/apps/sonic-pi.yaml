@@ -19,6 +19,10 @@ github:
     published_at: "2026-12-20T11:58:51Z"
   archived: false
   status: active
+icon:
+  commit: 68a38d07b8bd7e261e05649228f365635641b55c
+  path: app/gui/images/app.icns
+  license: AGPL-3.0
 bundle:
   checked_at: "2026-12-25T01:19:45Z"
   release_tag: 5.1.0

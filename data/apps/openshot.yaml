@@ -19,3 +19,7 @@ github:
     published_at: "2026-12-07T23:07:56Z"
   archived: false
   status: active
+icon:
+  commit: 48a66d7a8d5611584d97bac8729efb2cf2957843
+  path: installer/openshot.icns
+  license: GPL-3.0

@@ -31,3 +31,7 @@ github:
     published_at: "2026-10-28T01:19:20Z"
   archived: false
   status: active
+icon:
+  commit: 3b8d75fd4990b3dc2cb400452917f031b3393505
+  path: MenuMetersApp/MenuMeters.icns
+  license: GPL-2.0

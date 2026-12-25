@@ -109,6 +109,25 @@ Each category has subcategories. [`data/categories.yaml`](data/categories.yaml) 
 
 Leave out `github` and `bundle`. Scripts write them, as described in [METHODOLOGY.md](METHODOLOGY.md).
 
+## Add an icon
+
+An icon is a logo, so a license for the code is not always enough. An app keeps the icon that the site draws unless all of this is true:
+
+- The icon is stored in the app's own repository, and it is the icon that the app has on a Mac or the same drawing.
+- The repository's license covers it. Read the license file, the README and any license, brand or trademark file. If one of them excludes the logo or sets other terms for it, follow those.
+- The project has no logo or trademark rules, or its rules allow others to show the logo to refer to the app. Look on the project's website too. If the rules ask for permission, or it stays unclear, skip the icon.
+- It doesn't contain somebody else's logo, such as Apple's, or an image from an icon site whose terms are not clear.
+
+Then run the script:
+
+```sh
+npm run add:icon -- --license MIT --credit "Example Authors" my-notes build/icon.icns
+```
+
+It takes `.icns`, `.png` and `.svg` files. The options are the same as for [screenshots](#add-screenshots), and two more: `--terms` is the address of the project's rules for its logo, and `--license-url` is the address of the license text when the repository has no copy of it.
+
+The script only changes the size and the empty margin of the icon. Don't recolour, crop or redraw it. If a project asks to have its icon removed, delete the `icon` section and the folder `site/public/icons/<id>`.
+
 ## Add screenshots
 
 Screenshots come only from the app's own repository. Check all of this first:
@@ -139,4 +158,4 @@ Run `npm test` and `npm run validate` before you open a pull request. Write code
 
 ## License of your contribution
 
-By contributing, you agree that your changes in [`data`](data) are released under [CC0 1.0](data/LICENSE) and all other changes under the [MIT License](LICENSE). Screenshots keep the license of the app they come from.
+By contributing, you agree that your changes in [`data`](data) are released under [CC0 1.0](data/LICENSE) and all other changes under the [MIT License](LICENSE). Icons and screenshots keep the license of the app they come from.

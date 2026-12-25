@@ -30,3 +30,7 @@ github:
     published_at: "2026-12-11T18:55:01Z"
   archived: false
   status: active
+icon:
+  commit: bb5c4bf21b34e988012846cc86e19b2c9aa3fa55
+  path: apps/desktop/electron-forge/app-icon/icon.icns
+  license: AGPL-3.0

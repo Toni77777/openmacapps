@@ -18,6 +18,10 @@ github:
     published_at: "2022-07-09T00:31:52Z"
   archived: false
   status: active
+icon:
+  commit: 7466154c23b823e51cd678eae2f94cf87356dc26
+  path: images/dgse_logo_128.png
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:02:32Z"
   release_tag: 4.3.1

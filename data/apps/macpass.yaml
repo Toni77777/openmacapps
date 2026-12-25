@@ -27,6 +27,11 @@ screenshots:
     - path: Assets/Screenshots/MacPass.png
       width: 904
       height: 761
+icon:
+  commit: 98cc411ac524bbb6f171775e06ca55c9e577f4cc
+  path: Assets/App icon/MacPass.icns
+  license: GPL-3.0
+  credit: Michael Starke and all MacPass contributors
 bundle:
   checked_at: "2026-12-25T01:06:04Z"
   release_tag: 0.8.2

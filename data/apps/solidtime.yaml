@@ -44,3 +44,8 @@ screenshots:
     - path: build/flatpak/screenshots/3-statistics.png
       width: 1280
       height: 960
+icon:
+  commit: 2f20e8243ca46c0bb901e00d9f1b0ba84964abc1
+  path: build/icon.icns
+  license: AGPL-3.0
+  credit: Gregor Vostrak and Constantin Graf

@@ -19,6 +19,10 @@ github:
     published_at: "2026-12-16T10:28:57Z"
   archived: false
   status: active
+icon:
+  commit: 4605ab7f55626a31414dc7d1131b9ff92bc4a2e7
+  path: images/icon.png
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:11:55Z"
   release_tag: 10.6.0

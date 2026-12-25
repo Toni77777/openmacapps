@@ -19,3 +19,7 @@ github:
     published_at: "2026-12-15T13:58:53Z"
   archived: false
   status: active
+icon:
+  commit: cf2f7e028bb5c141a0b22fee74b0eb2c16ef2602
+  path: logo.png
+  license: GPL-3.0

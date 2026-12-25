@@ -25,3 +25,7 @@ screenshots:
     - path: apps/tangent-website/static/shots/focus-mode-dark.jpeg
       width: 1400
       height: 788
+icon:
+  commit: 81c20371372c45e438c60dec5401c2decbbc35a0
+  path: apps/tangent-electron/build/icon.icns
+  license: Apache-2.0

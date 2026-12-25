@@ -31,3 +31,7 @@ github:
     published_at: "2024-10-29T19:29:03Z"
   archived: false
   status: slow
+icon:
+  commit: 11edd39115f3f43a83ae114b5348df6a0e1741cf
+  path: Ice/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: GPL-3.0

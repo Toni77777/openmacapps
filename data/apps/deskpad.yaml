@@ -30,6 +30,11 @@ screenshots:
     - path: demonstration.gif
       width: 1280
       height: 800
+icon:
+  commit: c3349f0e237e000cb4826fb3ea1cdd1c44949461
+  path: DeskPad/Assets.xcassets/AppIcon.appiconset/Icon-1024.png
+  license: MIT
+  credit: Bastian Andelefski
 bundle:
   checked_at: "2026-12-25T01:02:24Z"
   release_tag: v1.3.2

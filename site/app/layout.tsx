@@ -41,7 +41,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <a href={`${REPOSITORY_URL}/tree/main/data/apps`}>edit the data</a>. See{" "}
               <a href={METHODOLOGY_URL}>how we check</a>.
             </p>
-            <p>The app icons are drawn for this catalogue. They are not the real ones.</p>
+            <p>
+              App icons are shown only to identify the apps. Some come from the apps’ own
+              repositories and keep their license, the others are drawn for this catalogue.
+            </p>
             <p>
               Product names and trademarks belong to their owners and are used here only to identify
               the products. {SITE_NAME} is an independent project. It is not affiliated with,

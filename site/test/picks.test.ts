@@ -10,6 +10,7 @@ function entry(id: string, values: Partial<Entry> = {}): Entry {
     id,
     name: id,
     description: "",
+    hasIcon: false,
     alternativeTo: [],
     stars: null,
     sizeBytes: null,

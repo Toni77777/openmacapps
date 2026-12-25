@@ -40,3 +40,8 @@ screenshots:
     - path: .github/images/pomotroid-stats.png
       width: 996
       height: 1253
+icon:
+  commit: dda06e6bf412bebe5ef8668a4357c52d974dc874
+  path: src-tauri/icons/icon.icns
+  license: MIT
+  credit: Christopher Murphy
