@@ -19,3 +19,11 @@ github:
     published_at: "2026-10-23T21:51:01Z"
   archived: false
   status: active
+screenshots:
+  commit: d29a46b7d9483fcfbc4ee3989a71a063119bcd3a
+  license: MIT
+  credit: Moballo, LLC and Sequel Pro & CocoaMySQL Teams
+  files:
+    - path: docs/images/githubScreenshot.png
+      width: 1400
+      height: 875

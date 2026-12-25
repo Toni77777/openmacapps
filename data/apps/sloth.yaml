@@ -19,3 +19,14 @@ github:
     published_at: "2026-04-22T15:33:08Z"
   archived: false
   status: active
+screenshots:
+  commit: c843830d793aa52874bd2219a739367274501f1c
+  license: BSD-3-Clause
+  credit: Sveinbjorn Thordarson
+  files:
+    - path: resources/sloth_screenshot1.jpg
+      width: 1400
+      height: 995
+    - path: resources/sloth_screenshot2.jpg
+      width: 1400
+      height: 1072

@@ -18,3 +18,13 @@ github:
     published_at: "2026-12-13T01:33:30Z"
   archived: false
   status: active
+screenshots:
+  commit: bbb8e529b18fe00d5a426da0a5bbaba814bcfa4d
+  license: AGPL-3.0
+  files:
+    - path: packages/docs/.gitbook/assets/album.png
+      width: 1400
+      height: 788
+    - path: packages/docs/.gitbook/assets/favorite-artists.png
+      width: 1400
+      height: 788

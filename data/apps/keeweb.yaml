@@ -19,3 +19,11 @@ github:
     published_at: "2021-07-18T14:53:06Z"
   archived: false
   status: slow
+screenshots:
+  commit: ad7891de92cf666400a6b4c859eeb731b0f68761
+  license: MIT
+  credit: Antelle
+  files:
+    - path: img/screenshot.png
+      width: 1400
+      height: 849

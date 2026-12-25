@@ -30,3 +30,11 @@ github:
     published_at: "2026-12-21T05:01:30Z"
   archived: false
   status: active
+screenshots:
+  commit: 2702060b88a78951c8d7b559ab474968683ed437
+  license: MIT
+  credit: Tzu-ping Chung
+  files:
+    - path: MacDown/Resources/Images/screenshot.png
+      width: 1024
+      height: 601

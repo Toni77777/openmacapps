@@ -17,3 +17,11 @@ github:
   last_release: null
   archived: false
   status: active
+screenshots:
+  commit: 1afdf5a57ec004887e2f107ef270513e3d0d6ee2
+  license: CC-BY-4.0
+  credit: Peter Rudenko
+  files:
+    - path: Docs/images/screen-v3.png
+      width: 1024
+      height: 650

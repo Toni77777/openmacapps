@@ -20,3 +20,10 @@ github:
     published_at: "2026-04-20T05:20:24Z"
   archived: false
   status: active
+screenshots:
+  commit: 418ea22b265c1e380fedeb6ce717f92af20d628a
+  license: MPL-2.0
+  files:
+    - path: .github/screenshots.jpg
+      width: 1400
+      height: 563

@@ -17,8 +17,9 @@ npm test
 | `app` | Pages and global styles |
 | `components` | Interface parts |
 | `lib` | Reading app files, search, filters and formatting |
+| `public/screenshots` | Screenshots of the apps, each with its license. [How to add them](../CONTRIBUTING.md#add-screenshots) |
 
-App icons are drawn from [Lucide](https://lucide.dev) glyphs, not taken from the apps. `lib/glyphs.ts` picks the glyph for each app; an app without an entry gets the glyph of its category. Categories, with their labels and glyphs, are listed in `lib/categories.ts`, and the panels on the home page in `lib/picks.ts`.
+App icons are drawn from [Lucide](https://lucide.dev) glyphs, not taken from the apps. `lib/glyphs.ts` picks the glyph for each app; an app without an entry gets the glyph of its category. The cover of an app page takes its colours from the same glyph entry. Categories, with their labels and glyphs, are listed in `lib/categories.ts`, and the panels on the home page in `lib/picks.ts`.
 
 Set `BASE_PATH` when the site is not served from the root of a domain, for example `BASE_PATH=/openmacapps`.
 

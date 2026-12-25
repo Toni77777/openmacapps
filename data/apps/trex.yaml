@@ -30,3 +30,14 @@ github:
     published_at: "2026-12-20T17:06:24Z"
   archived: false
   status: active
+screenshots:
+  commit: 0e94338f1fdde420a8dfe6f4cef7e69956a7cbdd
+  license: MIT
+  credit: Ameba Labs
+  files:
+    - path: Resources/screenshot.png
+      width: 1336
+      height: 834
+    - path: Resources/raycast.png
+      width: 1280
+      height: 800

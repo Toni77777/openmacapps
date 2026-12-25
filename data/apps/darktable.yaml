@@ -18,3 +18,10 @@ github:
     published_at: "2026-12-21T11:02:17Z"
   archived: false
   status: active
+screenshots:
+  commit: 45980b69bf45617097508ffc25bb575b0199b0e1
+  license: GPL-3.0
+  files:
+    - path: .github/screenshot_lighttable.jpg
+      width: 1400
+      height: 817

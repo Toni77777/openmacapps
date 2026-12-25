@@ -1,66 +1,78 @@
-.facts {
+.tiles,
+.missing {
+  margin-top: 1.5rem;
+}
+
+.tiles {
   display: grid;
-  gap: 0.125rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.875rem;
 }
 
-.facts > :first-child {
-  border-radius: 1.625rem 1.625rem 0 0;
-}
-
-.facts > :nth-child(2) {
-  border-radius: 0 0 1.625rem 1.625rem;
-}
-
-.main,
-.more {
-  display: grid;
-  gap: 1.25rem 1rem;
-  padding: 1.375rem 1.5rem;
+.tiles > div,
+.missing {
+  padding: 1.25rem 1.375rem;
+  border-radius: 1.5rem;
   background: var(--tint);
 }
 
-.main {
-  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+.missing + .missing {
+  margin-top: 0.875rem;
 }
 
-.more {
-  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+.tiles svg {
+  display: block;
+  width: 1.875rem;
+  height: 1.875rem;
+  margin-bottom: 0.75rem;
+  color: var(--accent);
 }
 
-.facts dt {
-  color: var(--muted);
-  font-size: 0.9375rem;
-}
-
-.facts dd {
-  font-weight: 650;
-  line-height: 1.3;
+.tiles dd {
+  font-size: 1.25rem;
+  font-weight: var(--weight-name);
+  letter-spacing: -0.02em;
+  line-height: 1.25;
   overflow-wrap: anywhere;
 }
 
-.main dd {
-  font-size: 1.5rem;
-  font-weight: 750;
-  letter-spacing: -0.03em;
-  line-height: 1.2;
-}
-
-.facts small {
+.tiles small,
+.more small {
   display: block;
   color: var(--muted);
-  font-size: 0.9375rem;
+  font-size: var(--text-small);
   font-weight: 400;
   letter-spacing: 0;
+  line-height: 1.5;
 }
 
-.missing {
-  padding: 1.375rem 1.5rem;
-  background: var(--tint);
+.more {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: 1.25rem 1rem;
+  margin-top: 1.5rem;
+  padding-inline: 0.25rem;
+}
+
+.more dt {
+  color: var(--muted);
+  font-size: var(--text-small);
+}
+
+.more dd {
+  overflow-wrap: anywhere;
 }
 
 .source {
-  padding-top: 0.625rem;
+  margin-top: 1.25rem;
+  padding-inline: 0.25rem;
   color: var(--muted);
-  font-size: 0.875rem;
+  font-size: var(--text-small);
   overflow-wrap: anywhere;
+}
+
+@media (min-width: 45rem) {
+  .tiles {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }

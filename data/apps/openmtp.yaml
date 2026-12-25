@@ -19,3 +19,14 @@ github:
     published_at: "2026-08-22T16:28:55Z"
   archived: false
   status: active
+screenshots:
+  commit: 5da350b69c6d0d4aed67a063498ee89c7448400a
+  license: MIT
+  credit: Ganesh Rathinavel
+  files:
+    - path: blobs/images/file-explorer-bluebg.jpg
+      width: 1300
+      height: 1106
+    - path: blobs/images/file-transfer-bluebg.jpg
+      width: 1200
+      height: 964

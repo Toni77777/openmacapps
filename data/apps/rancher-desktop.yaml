@@ -19,3 +19,10 @@ github:
     published_at: "2026-11-05T23:41:36Z"
   archived: false
   status: active
+screenshots:
+  commit: 86955e618c178e62cefd8a54e21a66a8d7468933
+  license: Apache-2.0
+  files:
+    - path: screenshots/extensions/logs-explorer-0.2.2.png
+      width: 1400
+      height: 788

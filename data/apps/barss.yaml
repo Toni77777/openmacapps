@@ -31,3 +31,11 @@ github:
     published_at: "2026-01-11T21:15:30Z"
   archived: false
   status: slow
+screenshots:
+  commit: a2d6f7b1312dd59898fb9b835a52867be101fa5e
+  license: MIT
+  credit: relikd
+  files:
+    - path: screenshot.png
+      width: 520
+      height: 400

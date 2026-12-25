@@ -19,3 +19,14 @@ github:
     published_at: "2024-10-04T09:43:47Z"
   archived: false
   status: slow
+screenshots:
+  commit: c3349f0e237e000cb4826fb3ea1cdd1c44949461
+  license: MIT
+  credit: Bastian Andelefski
+  files:
+    - path: screenshot.jpg
+      width: 1400
+      height: 586
+    - path: demonstration.gif
+      width: 1280
+      height: 800

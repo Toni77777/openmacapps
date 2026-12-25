@@ -1,0 +1,50 @@
+.comparison {
+  margin-top: 2.25rem;
+}
+
+.comparison h2 {
+  font-size: var(--text-section);
+}
+
+.comparison ul {
+  margin-top: 0.75rem;
+}
+
+.comparison li {
+  display: grid;
+  grid-template-columns: minmax(6rem, 10rem) minmax(0, 1fr) 4.5rem;
+  align-items: center;
+  gap: 1rem;
+  min-height: 2.5rem;
+}
+
+.comparison li > :first-child {
+  overflow-wrap: anywhere;
+  line-height: 1.25;
+}
+
+.current {
+  font-weight: var(--weight-name);
+}
+
+.track {
+  height: 0.875rem;
+  border-radius: 0.4375rem;
+  background: var(--tint);
+}
+
+.track > span {
+  display: block;
+  min-width: 0.875rem;
+  height: 100%;
+  border-radius: inherit;
+  background: color-mix(in oklab, var(--accent) 35%, var(--tint));
+}
+
+.current .track > span {
+  background: var(--accent);
+}
+
+.size {
+  text-align: end;
+}

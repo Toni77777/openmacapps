@@ -19,3 +19,10 @@ github:
     published_at: "2026-08-03T17:16:14Z"
   archived: false
   status: active
+screenshots:
+  commit: 07a61a0ddc73f37ff2e14a10afe4cec50f69184d
+  license: GPL-3.0
+  files:
+    - path: Screenshots/Screenshot.png
+      width: 1388
+      height: 818

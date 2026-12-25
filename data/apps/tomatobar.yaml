@@ -30,3 +30,11 @@ github:
     published_at: "2026-02-19T14:22:32Z"
   archived: false
   status: slow
+screenshots:
+  commit: 90a77d664dfe33c016bf24f89b0c82e77f9aec84
+  license: MIT
+  credit: Ilya Voronin
+  files:
+    - path: screenshot.png
+      width: 684
+      height: 638

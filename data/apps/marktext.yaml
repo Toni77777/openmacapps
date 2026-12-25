@@ -29,3 +29,11 @@ github:
     published_at: "2026-12-01T18:08:25Z"
   archived: false
   status: active
+screenshots:
+  commit: b35418715b83cc1f83b66014a1d12c52886966fb
+  license: MIT
+  credit: Luo Ran and MarkText Contributors
+  files:
+    - path: docs/assets/marktext.png
+      width: 1400
+      height: 917

@@ -19,3 +19,10 @@ github:
     published_at: "2026-11-23T06:15:27Z"
   archived: false
   status: active
+screenshots:
+  commit: 1095c13b02c541aa7b412909701a9b261103f725
+  license: GPL-3.0
+  files:
+    - path: docs/screenshots/diff.png
+      width: 1400
+      height: 769

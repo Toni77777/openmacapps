@@ -28,3 +28,13 @@ github:
     published_at: "2026-12-22T01:49:02Z"
   archived: false
   status: active
+screenshots:
+  commit: 943c9800df86462db9ff8aadea1f71c8977b2312
+  license: AGPL-3.0
+  files:
+    - path: public/home.png
+      width: 1400
+      height: 933
+    - path: public/screenshot-frames/originals/ai.png
+      width: 1400
+      height: 879

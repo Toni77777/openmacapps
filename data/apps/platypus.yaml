@@ -18,3 +18,11 @@ github:
     published_at: "2025-12-02T14:35:54Z"
   archived: false
   status: slow
+screenshots:
+  commit: fda6025c28e4f6027be5ae757a144fedb629a537
+  license: BSD-3-Clause
+  credit: Sveinbjorn Thordarson
+  files:
+    - path: Documentation/images/basic_interface.png
+      width: 1328
+      height: 1114

@@ -31,3 +31,14 @@ github:
     published_at: "2026-12-20T08:58:49Z"
   archived: false
   status: active
+screenshots:
+  commit: 24125d8d7f9de1e3dfdbd2573d1ba644b0e8b114
+  license: MIT
+  credit: HomieLab
+  files:
+    - path: docs/screenshots/light-full.png
+      width: 1400
+      height: 1030
+    - path: docs/screenshots/dark-full.png
+      width: 964
+      height: 616

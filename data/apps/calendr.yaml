@@ -31,3 +31,11 @@ github:
     published_at: "2026-12-15T05:27:50Z"
   archived: false
   status: active
+screenshots:
+  commit: e4ebba5c23673a668d9cda3853b27acce7737848
+  license: MIT
+  credit: Carlos César Neves Enumo
+  files:
+    - path: resources/smart-event-entry.png
+      width: 650
+      height: 687

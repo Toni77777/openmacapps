@@ -19,3 +19,13 @@ github:
     published_at: "2026-10-02T10:18:37Z"
   archived: false
   status: active
+screenshots:
+  commit: 3a0cdcd40c5f53584a2fd9cf9dde6007276b31ce
+  license: GPL-3.0
+  files:
+    - path: assets/img/preview_quicklook.png
+      width: 1400
+      height: 1154
+    - path: assets/img/preview_shortcut.png
+      width: 1400
+      height: 1180

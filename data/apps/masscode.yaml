@@ -30,3 +30,10 @@ github:
     published_at: "2026-12-23T06:35:24Z"
   archived: false
   status: active
+screenshots:
+  commit: e49b71c5b986a7278bbc651c00c1768868301a21
+  license: AGPL-3.0
+  files:
+    - path: docs/website/public/preview.png
+      width: 1400
+      height: 603

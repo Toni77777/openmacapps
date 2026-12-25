@@ -19,3 +19,10 @@ github:
     published_at: "2026-11-26T18:33:38Z"
   archived: false
   status: active
+screenshots:
+  commit: 422b04ef5a7464bccff9c6d296ef54a0a29caf34
+  license: AGPL-3.0
+  files:
+    - path: data/screenshots/theming_dark_mode.png
+      width: 1400
+      height: 848

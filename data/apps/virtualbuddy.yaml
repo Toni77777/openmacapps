@@ -19,3 +19,14 @@ github:
     published_at: "2026-10-19T12:42:29Z"
   archived: false
   status: active
+screenshots:
+  commit: 584ca234a6e10976fcede4d02c155b2b6e409833
+  license: BSD-2-Clause
+  credit: Guilherme Rambo
+  files:
+    - path: assets/Showcase.webp
+      width: 1400
+      height: 919
+    - path: assets/GuestApp.webp
+      width: 1400
+      height: 683

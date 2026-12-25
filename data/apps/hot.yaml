@@ -31,3 +31,14 @@ github:
     published_at: "2024-07-10T08:35:53Z"
   archived: false
   status: abandoned
+screenshots:
+  commit: 9405e2a9d7e5d07c50f5e17be81eaa290f2c442a
+  license: MIT
+  credit: Jean-David Gadina
+  files:
+    - path: Assets/sensors.png
+      width: 1400
+      height: 931
+    - path: Assets/menu.png
+      width: 538
+      height: 825

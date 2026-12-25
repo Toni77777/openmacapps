@@ -19,3 +19,10 @@ github:
     published_at: "2026-12-23T13:21:59Z"
   archived: false
   status: active
+screenshots:
+  commit: c8841fbb2f08b4dc3db8c1b48d6879e6ab97cbcf
+  license: GPL-3.0
+  files:
+    - path: README_ASSETS/desktop.png
+      width: 1400
+      height: 1023

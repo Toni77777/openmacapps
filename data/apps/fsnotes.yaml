@@ -30,3 +30,11 @@ github:
     published_at: "2026-12-06T19:54:56Z"
   archived: false
   status: active
+screenshots:
+  commit: e91d3190e6f34575205c2eb1b91fc2ef03dfa716
+  license: MIT
+  credit: Oleksandr Glushchenko
+  files:
+    - path: Resources/Screens/fsnotes-macos.png
+      width: 1318
+      height: 857

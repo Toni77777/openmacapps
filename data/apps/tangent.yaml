@@ -15,3 +15,13 @@ github:
   last_release: null
   archived: false
   status: active
+screenshots:
+  commit: 81c20371372c45e438c60dec5401c2decbbc35a0
+  license: Apache-2.0
+  files:
+    - path: apps/tangent-website/static/shots/blades-map-dark.jpeg
+      width: 1400
+      height: 788
+    - path: apps/tangent-website/static/shots/focus-mode-dark.jpeg
+      width: 1400
+      height: 788

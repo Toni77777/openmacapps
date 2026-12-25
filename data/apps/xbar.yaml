@@ -31,3 +31,14 @@ github:
     published_at: "2021-10-29T10:42:32Z"
   archived: false
   status: abandoned
+screenshots:
+  commit: d624239058997c80118eaebe2e7f8331b3c765e0
+  license: MIT
+  credit: Mat Ryer + contributors
+  files:
+    - path: xbarapp.com/public/img/xbar-app-preview.png
+      width: 1400
+      height: 965
+    - path: xbarapp.com/public/img/xbar-menu-preview.png
+      width: 868
+      height: 444

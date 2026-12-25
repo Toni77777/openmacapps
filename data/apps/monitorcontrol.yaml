@@ -31,3 +31,16 @@ github:
     published_at: "2026-09-15T09:41:29Z"
   archived: false
   status: active
+screenshots:
+  commit: 21f88557399d53ef389e5169558684f7beee6981
+  license: MIT
+  files:
+    - path: .github/screenshot.png
+      width: 1400
+      height: 1258
+    - path: .github/pref_1.png
+      width: 714
+      height: 540
+    - path: .github/pref_4.png
+      width: 714
+      height: 631

@@ -28,3 +28,13 @@ github:
     published_at: "2026-10-17T04:43:07Z"
   archived: false
   status: active
+screenshots:
+  commit: 1d6c00f1cec4a8aeda81e2c1e441108ce7aee02d
+  license: AGPL-3.0
+  files:
+    - path: help/6.png
+      width: 1400
+      height: 886
+    - path: help/2.png
+      width: 1400
+      height: 793

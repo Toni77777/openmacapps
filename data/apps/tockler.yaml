@@ -28,3 +28,16 @@ github:
     published_at: "2025-04-10T08:05:08Z"
   archived: false
   status: active
+screenshots:
+  commit: a00e23379e007abf3fa8bcfbdfe817a4ab01fc3d
+  license: GPL-2.0
+  files:
+    - path: screenshots/light/tockler-summary-chart.png
+      width: 1400
+      height: 887
+    - path: screenshots/light/tockler-search.png
+      width: 1400
+      height: 887
+    - path: screenshots/light/tockler-timeline.png
+      width: 1400
+      height: 887

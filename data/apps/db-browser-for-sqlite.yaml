@@ -19,3 +19,10 @@ github:
     published_at: "2024-10-16T08:42:55Z"
   archived: false
   status: active
+screenshots:
+  commit: 07f6b3a3385bbcee1c80d21ab9de486560f345b1
+  license: GPL-3.0
+  files:
+    - path: images/sqlitebrowser.png
+      width: 950
+      height: 620

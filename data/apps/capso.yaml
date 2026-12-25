@@ -32,3 +32,14 @@ github:
     published_at: "2026-12-24T08:38:49Z"
   archived: false
   status: active
+screenshots:
+  commit: 5cee073135b3264b9dec985764cab9de1905398f
+  license: MIT
+  credit: lzhgus
+  files:
+    - path: .github/assets/all-in-one.jpg
+      width: 1400
+      height: 875
+    - path: .github/assets/magnifier.jpg
+      width: 1400
+      height: 875

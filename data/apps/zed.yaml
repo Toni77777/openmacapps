@@ -19,3 +19,11 @@ github:
     published_at: "2026-12-16T17:49:42Z"
   archived: false
   status: active
+screenshots:
+  commit: 51241d4560e98778bbf56a645655652b45993e96
+  license: GPL-3.0
+  credit: Zed Industries, Inc.
+  files:
+    - path: assets/readme/screenshot.png
+      width: 1400
+      height: 878
