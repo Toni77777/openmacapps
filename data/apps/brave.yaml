@@ -20,11 +20,11 @@ github:
   archived: false
   status: active
 bundle:
-  checked_at: "2026-12-25T01:01:05Z"
+  checked_at: "2026-12-25T01:25:04Z"
   release_tag: v1.101.68
   source_url: https://github.com/brave/brave-browser/releases/download/v1.101.68/Brave-Browser-universal.dmg
   runtime: other
-  framework: null
+  framework: Chromium
   size_bytes: 967368747
   architectures:
     - arm64

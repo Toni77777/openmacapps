@@ -22,7 +22,7 @@ export function namedArch(name) {
 // Next to an arm64 file, a file that names no architecture is usually the Intel build.
 const ARCH_ORDER = ["universal", "arm64", null, "x86_64"];
 
-const FORMATS = [/\.dmg$/i, /\.zip$/i, /\.(tar\.(gz|xz|bz2)|tgz|tbz)$/i, /\.pkg$/i];
+const FORMATS = [/\.dmg$/i, /\.zip$/i, /\.(tar\.(gz|xz|bz2)|tgz|txz|tbz2?)$/i, /\.pkg$/i];
 
 /**
  * Orders the release files that can hold a Mac app, best first: files that say they are for
@@ -44,10 +44,9 @@ export function rankAssets(assets) {
     .map(({ asset }) => asset);
 }
 
-/** Returns the latest full release, or null when the repository has none. */
-export async function fetchLatestRelease(repository, token) {
+async function requestReleases(repository, path, token) {
   const { owner, name } = parseRepoUrl(repository);
-  const response = await fetch(`https://api.github.com/repos/${owner}/${name}/releases/latest`, {
+  const response = await fetch(`https://api.github.com/repos/${owner}/${name}/releases${path}`, {
     signal: AbortSignal.timeout(30_000),
     headers: {
       accept: "application/vnd.github+json",
@@ -57,8 +56,30 @@ export async function fetchLatestRelease(repository, token) {
   });
   if (response.status === 404) return null;
   if (!response.ok) throw new Error(`GitHub API answered ${response.status} for ${owner}/${name}`);
-  const { tag_name: tag, assets } = await response.json();
-  return { tag, assets: assets.map((asset) => ({ name: asset.name, url: asset.browser_download_url })) };
+  return response.json();
+}
+
+const toRelease = ({ tag_name: tag, assets }) => ({
+  tag,
+  assets: assets.map((asset) => ({ name: asset.name, url: asset.browser_download_url })),
+});
+
+/** Returns the latest full release, or null when the repository has none. */
+export async function fetchLatestRelease(repository, token) {
+  const release = await requestReleases(repository, "/latest", token);
+  return release && toRelease(release);
+}
+
+/**
+ * Returns the newest of the last 30 releases with a file for macOS, or null. Finds the Mac build of
+ * projects that release each platform on its own, or only publish pre-releases.
+ */
+export async function fetchLatestMacRelease(repository, token) {
+  const releases = (await requestReleases(repository, "?per_page=30", token)) ?? [];
+  return releases
+    .filter(({ draft }) => !draft)
+    .map(toRelease)
+    .find(({ assets }) => rankAssets(assets).some(({ name }) => /\.dmg$/i.test(name) || MAC.test(name))) ?? null;
 }
 
 /**
@@ -120,8 +141,8 @@ function extract(archive, directory, path) {
 const plain = (name) => name.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 
 // An archive in an archive: an installer in a disk image, the tar in a .tar.gz, and the payload of
-// an installer, which is a compressed cpio archive that 7-Zip shows as "Payload~".
-const NESTED = /(^|[/\\])(Payload~?|[^/\\]+\.(dmg|zip|pkg|tar))$/i;
+// an installer, which is a compressed cpio archive.
+const NESTED = /(^|[/\\])(Payload|[^/\\]+\.(dmg|zip|pkg|tar))$/i;
 
 /**
  * Unpacks the app of a release file, also from an installer. When there are several apps, takes the
@@ -133,19 +154,22 @@ export function unpackApp(archive, directory, appName = "", depth = 4) {
   const isWanted = (path) => plain(path.split(/[/\\]/).at(-1).slice(0, -4)) === plain(appName);
   const apps = paths
     .map((path) => /^(.+\.app)[/\\]Contents[/\\]Info\.plist$/.exec(path)?.[1])
-    .filter((path) => path && !/\.app[/\\]/.test(path) && !path.startsWith("__MACOSX"))
+    .filter((path) => path && !path.startsWith("__MACOSX"))
+    // Leaves out helpers inside an app, and installers, whose size and frameworks say nothing about
+    // the app. The app itself can be inside its installer.
+    .filter((path) => isWanted(path) || (!/\.app[/\\]/.test(path) && !/\b(un)?install(er)?\b[^/\\]*$/i.test(path)))
     .sort((a, b) => isWanted(b) - isWanted(a) || a.length - b.length || a.localeCompare(b));
   // Only the .app is unpacked: disk images also hold a link to /Applications, which 7-Zip rejects.
   if (apps.length > 0) return extract(archive, directory, apps[0]);
 
+  // A compressed file holds one file, which can have any name or none.
+  const isCompressed = /^Type = (gzip|xz|bzip2)$/.test(/^Type = .+$/m.exec(listing.stdout)?.[0]);
   // The first path is the archive itself. A folder can also be called .pkg.
-  const nested = paths.slice(1).filter((path) =>
+  const nested = isCompressed ? [undefined] : paths.slice(1).filter((path) =>
     NESTED.test(path) && !path.startsWith("__MACOSX") && !paths.some((other) => other.startsWith(`${path}/`)));
   if (nested.length === 0 && listing.status !== 0) {
     throw new Error(`7-Zip cannot read the file: ${listing.stderr.trim()}`);
   }
-  // 7-Zip shows no name for the one file in a .xz or .bz2.
-  if (paths.length === 1 && /^Type = (xz|bzip2)$/m.test(listing.stdout)) nested.push(undefined);
   if (depth === 0) return null;
   mkdirSync(directory, { recursive: true });
   for (const path of nested) {

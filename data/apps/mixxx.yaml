@@ -23,14 +23,3 @@ icon:
   commit: d7148f6ed987b4fbf970c4dd9990a689a6d99db0
   path: res/osx/application.icns
   license: GPL-2.0
-bundle:
-  checked_at: "2026-12-25T01:17:11Z"
-  release_tag: 2.6.1
-  source_url: https://downloads.mixxx.org/releases/2.6.1/mixxx-2.6.1-macosarm.dmg
-  runtime: native
-  framework: AppKit
-  size_bytes: 220979917
-  architectures:
-    - arm64
-    - x86_64
-  min_macos: "11.0"

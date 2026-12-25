@@ -60,17 +60,17 @@ A [scheduled workflow](.github/workflows/bundle-data.yml) looks for new releases
 
 The script reads `.dmg`, `.zip`, `.pkg` and tar files. Among them, it prefers files marked for macOS, then universal builds, then builds for Apple Silicon.
 
-Some projects do not attach a Mac build to their latest GitHub release. If such an app can be installed with Homebrew, the script reads the file that Homebrew downloads, which usually comes from the project's own site. `release_tag` is then the version in Homebrew.
+Some projects do not attach a Mac build to their latest GitHub release. If such an app can be installed with Homebrew, the script reads the file that Homebrew downloads, which usually comes from the project's own site. `release_tag` is then the version in Homebrew. If that fails too, it takes the newest of the last 30 GitHub releases with a file for macOS, which can be a pre-release or older than the latest release.
 
-If neither source has a file with an app in it, the data stays as it was. `bundle: null` is written only for apps whose sole install method is `source`.
+Installer apps are ignored unless the app itself is inside. If no source has a file with an app in it, the data stays as it was. `bundle: null` is written only for apps whose sole install method is `source`.
 
 ### Native, Electron or other
 
 | `runtime` | Meaning |
 |---|---|
 | `electron` | The app contains the Electron framework |
-| `other` | The app uses another cross-platform toolkit, such as Qt, Flutter, Tauri or Java, or it is a Rust or Go program whose toolkit was not recognised |
-| `native` | None of the above was found and the app is built on Apple's own frameworks |
+| `other` | The app uses another cross-platform toolkit, such as Qt, Flutter, Tauri or Java, or it draws its own interface and the toolkit was not recognised |
+| `native` | None of the above was found and there is evidence of Apple's own frameworks: Swift code, interface files made with Xcode, or Objective-C code in an app that is not written in C++, Rust or Go |
 
 `framework` names the toolkit. For native apps it is one of these:
 

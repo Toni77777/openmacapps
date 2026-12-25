@@ -17,14 +17,3 @@ github:
   last_release: null
   archived: false
   status: active
-bundle:
-  checked_at: "2026-12-25T01:20:38Z"
-  release_tag: "11.0"
-  source_url: https://download.zotero.org/client/release/11.0/Zotero-11.0.dmg
-  runtime: other
-  framework: null
-  size_bytes: 471768754
-  architectures:
-    - arm64
-    - x86_64
-  min_macos: 10.9.0

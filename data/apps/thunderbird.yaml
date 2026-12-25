@@ -22,14 +22,3 @@ icon:
   path: mail/branding/thunderbird/thunderbird.icns
   license: MPL-2.0
   terms_url: https://www.mozilla.org/en-US/foundation/trademarks/policy/
-bundle:
-  checked_at: "2026-12-25T01:20:04Z"
-  release_tag: "162.0"
-  source_url: https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/162.0/mac/en-US/Thunderbird%20162.0.dmg
-  runtime: other
-  framework: null
-  size_bytes: 581412536
-  architectures:
-    - arm64
-    - x86_64
-  min_macos: 10.15.0

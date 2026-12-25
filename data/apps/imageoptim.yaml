@@ -21,14 +21,3 @@ icon:
   commit: 8a4651e14ca53022f6a318071d08bb132fc56ce9
   path: imageoptim/ImageOptim.icns
   license: GPL-2.0
-bundle:
-  checked_at: "2026-12-25T01:15:50Z"
-  release_tag: 1.9.3
-  source_url: https://imageoptim.com/ImageOptim1.9.3.tar.xz
-  runtime: native
-  framework: AppKit
-  size_bytes: 17646220
-  architectures:
-    - arm64
-    - x86_64
-  min_macos: "10.15"

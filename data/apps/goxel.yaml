@@ -24,11 +24,11 @@ icon:
   path: osx/goxel/goxel/Assets.xcassets/AppIcon.appiconset/1024.png
   license: GPL-3.0
 bundle:
-  checked_at: "2026-12-25T01:04:47Z"
+  checked_at: "2026-12-25T01:24:45Z"
   release_tag: v0.15.1
   source_url: https://github.com/guillaumechereau/goxel/releases/download/v0.15.1/goxel-0.15.1-mac.zip
-  runtime: native
-  framework: AppKit
+  runtime: other
+  framework: Dear ImGui
   size_bytes: 7026551
   architectures:
     - arm64

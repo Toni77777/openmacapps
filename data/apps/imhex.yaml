@@ -23,11 +23,11 @@ icon:
   path: resources/dist/macos/AppIcon.icns
   license: GPL-2.0
 bundle:
-  checked_at: "2026-12-25T01:04:58Z"
+  checked_at: "2026-12-25T01:24:48Z"
   release_tag: v1.38.1
   source_url: https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-arm64.dmg
   runtime: other
-  framework: null
+  framework: Dear ImGui
   size_bytes: 162042567
   architectures:
     - arm64

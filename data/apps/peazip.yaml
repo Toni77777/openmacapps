@@ -24,11 +24,11 @@ icon:
   path: PeaZip.ShellEx/PeaZip.Package/Assets/AppList.targetsize-256.png
   license: LGPL-3.0
 bundle:
-  checked_at: "2026-12-25T01:08:14Z"
+  checked_at: "2026-12-25T01:24:54Z"
   release_tag: 11.5.0
   source_url: https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.DARWIN.aarch64.dmg
-  runtime: native
-  framework: AppKit
+  runtime: other
+  framework: Lazarus
   size_bytes: 64520226
   architectures:
     - arm64
