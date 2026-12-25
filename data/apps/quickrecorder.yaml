@@ -29,7 +29,7 @@ github:
     tag: 1.6.9
     published_at: "2025-06-11T07:45:22Z"
   archived: false
-  status: slow
+  status: quiet
 screenshots:
   commit: e82051787f013ec2e811fcceab2d7de80e9d4dbe
   license: AGPL-3.0

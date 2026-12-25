@@ -30,7 +30,7 @@ github:
     tag: v1.6.2
     published_at: "2021-08-05T03:32:04Z"
   archived: false
-  status: abandoned
+  status: inactive
 icon:
   commit: b5c3bd0a5be2679ca7e22da676be5ac73e300f4a
   path: Resource/Assets.xcassets/AppIcon.appiconset/eul@1024px.png

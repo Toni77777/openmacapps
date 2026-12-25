@@ -30,7 +30,7 @@ github:
     tag: 1.9.4
     published_at: "2024-07-10T08:35:53Z"
   archived: false
-  status: abandoned
+  status: inactive
 screenshots:
   commit: 9405e2a9d7e5d07c50f5e17be81eaa290f2c442a
   license: MIT

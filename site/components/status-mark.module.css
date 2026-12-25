@@ -12,14 +12,19 @@
   background: var(--accent);
 }
 
-/* Half full, so that the states differ without color. */
-.mark[data-status="slow"] {
-  border-color: var(--slow);
-  background: linear-gradient(to top, var(--slow) 50%, transparent 50%);
+/* The states differ in shape too, so that they can be told apart without color. */
+.mark[data-status="old-release"] {
+  border-color: var(--caution);
+  background: linear-gradient(to right, var(--caution) 50%, transparent 50%);
 }
 
-.mark[data-status="abandoned"] {
-  border-color: var(--abandoned);
+.mark[data-status="quiet"] {
+  border-color: var(--caution);
+}
+
+.mark[data-status="inactive"] {
+  border-color: var(--inactive);
+  border-radius: 0.125em;
 }
 
 .mark[data-status="unchecked"] {

@@ -30,7 +30,7 @@ github:
     tag: v1.0
     published_at: "2021-12-26T04:27:59Z"
   archived: false
-  status: slow
+  status: quiet
 screenshots:
   commit: a7d74a2947e9e72008cd5547a0fadd85efd4d924
   license: MIT

@@ -30,7 +30,7 @@ github:
     tag: 5.6.2
     published_at: "2026-03-06T21:12:22Z"
   archived: false
-  status: slow
+  status: quiet
 screenshots:
   commit: 983df24d0f6948289801848f271272bf845034e3
   license: Apache-2.0

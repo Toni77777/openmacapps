@@ -30,7 +30,7 @@ github:
     tag: v2.4.0
     published_at: "2024-09-24T11:30:31Z"
   archived: false
-  status: abandoned
+  status: inactive
 icon:
   commit: 58e4a643a32018b861d378ac8b51f4662328f5af
   path: Application/Application/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png

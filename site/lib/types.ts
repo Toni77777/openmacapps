@@ -3,7 +3,7 @@
 import type { Category } from "./categories.ts";
 
 export type Runtime = "native" | "electron" | "other";
-export type Status = "active" | "slow" | "abandoned";
+export type Status = "active" | "old-release" | "quiet" | "inactive";
 
 export type InstallMethod =
   | { method: "homebrew"; cask: string }
