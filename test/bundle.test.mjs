@@ -143,6 +143,7 @@ const otherEvidence = [
     files: { "PlugIns/Runtime.jre/libjvm.dylib": "", "Resources/en.lproj/Browser.nib": "" },
   }],
   ["other", "Dear ImGui", "Dear ImGui", { executable: machO({ ...COCOA_APP, text: "ImGui" }) }],
+  ["other", "JUCE", "JUCE", { executable: machO({ ...COCOA_APP, text: "JUCEView_" }) }],
   ["other", "Gecko", "Gecko", { files: { "MacOS/XUL": "" } }],
   ["other", "Qt", "Qt next to CEF", {
     files: { "Frameworks/QtCore.framework/QtCore": "", "Frameworks/Chromium Embedded Framework.framework/x": "" },
@@ -158,6 +159,9 @@ for (const [runtime, framework, what, options] of otherEvidence) {
 test("finds the main program like macOS does", () => {
   assert.equal(analyse({ info: { CFBundleExecutable: "EXAMPLE" } }).framework, "AppKit");
   assert.equal(analyse({ info: { CFBundleExecutable: "" } }).framework, "AppKit");
+  const elsewhere = { info: { CFBundleExecutable: "../Resources/bin/app" }, executable: "" };
+  assert.equal(analyse({ ...elsewhere, files: { "Resources/bin/app": machO(COCOA_APP) } }).framework, "AppKit");
+  assert.throws(() => analyse({ info: { CFBundleExecutable: "../../../outside" }, executable: "" }), /no 64-bit/);
   const files = { "MacOS/helper": machO({ arch: "x86_64" }), "MacOS/program": machO({ ...COCOA_APP, text: "larger" }) };
   assert.equal(analyse({ executable: "#!/bin/sh\n", files }).framework, "AppKit");
 });
@@ -212,6 +216,7 @@ test("reads the architecture from a file name", () => {
   assert.equal(namedArch("App-x86_64.dmg"), "x86_64");
   assert.equal(namedArch("App-arm64-x64.dmg"), "universal");
   assert.equal(namedArch("App.dmg"), null);
+  assert.equal(namedArch("App-Universal-i386-x86_64.dmg"), "x86_64");
 });
 
 const facts = { runtime: "native", framework: "AppKit", size_bytes: 1, architectures: ["arm64"], min_macos: "13.0" };
