@@ -7,12 +7,13 @@ import { test } from "node:test";
 import { build, buildBinary } from "plist";
 import { analyseApp } from "../scripts/bundle/analyse.mjs";
 import { namedArch, rankAssets } from "../scripts/bundle/assets.mjs";
+import { KNOWN_FAILURES, knownFailureReason } from "../scripts/bundle/known-failures.mjs";
 import { readMachO } from "../scripts/bundle/macho.mjs";
 import { createSources, fetchCask, fetchLatestMacRelease, fetchLatestRelease } from "../scripts/bundle/sources.mjs";
 import { unpackApp } from "../scripts/bundle/unpack.mjs";
 import { analyseRelease, updateBundle } from "../scripts/bundle/update.mjs";
 import { createClient } from "../scripts/github/client.mjs";
-import { setSection } from "../scripts/shared/app-file.mjs";
+import { listAppIds, setSection } from "../scripts/shared/app-file.mjs";
 import { checkApp } from "../scripts/shared/check-app.mjs";
 
 const CPU = { arm64: 0x0100000c, x86_64: 0x01000007, i386: 7 };
@@ -346,6 +347,26 @@ test("an app that is only built from source has no bundle", async () => {
   const install = [{ method: "source" }];
   assert.deepEqual((await update({ install })).saved, [null]);
   assert.deepEqual((await update({ install, current: null })).saved, []);
+});
+
+test("expects only the described error of a build that is known to be unreadable", () => {
+  const notFound = (version) => new Error(
+    `download answered 404: https://github.com/bardsoftware/ganttproject/releases/download/ganttproject-${version}/ganttproject-${version}-silicon.dmg`,
+  );
+  const unreadable = new Error("7-Zip cannot read the file: ERROR: /tmp/bundle-1/Shutter%20Encoder%2020.6%20Mac%2064bits.pkg\nOpen ERROR");
+
+  assert.match(knownFailureReason("ganttproject", notFound("3.3.3323")), /no longer exists/);
+  assert.match(knownFailureReason("shutter-encoder", unreadable), /cannot open/);
+
+  assert.equal(knownFailureReason("ganttproject", notFound("3.5.1")), null);
+  assert.equal(knownFailureReason("ganttproject", new Error("fetch failed")), null);
+  assert.equal(knownFailureReason("shutter-encoder", new Error("7-Zip is not installed (looked for 7zz and 7z)")), null);
+  assert.equal(knownFailureReason("joplin", unreadable), null);
+});
+
+test("the list of unreadable builds names apps of the catalogue", () => {
+  const ids = listAppIds();
+  assert.deepEqual(Object.keys(KNOWN_FAILURES).filter((id) => !ids.includes(id)), []);
 });
 
 test("looks at the latest release, then Homebrew, then earlier releases", async (t) => {

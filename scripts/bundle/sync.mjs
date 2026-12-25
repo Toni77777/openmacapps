@@ -12,6 +12,7 @@ import { listAppIds, openSection } from "../shared/app-file.mjs";
 import { describeError } from "../shared/cli.mjs";
 import { withTemporaryDirectory } from "../shared/temporary.mjs";
 import { analyseApp } from "./analyse.mjs";
+import { knownFailureReason } from "./known-failures.mjs";
 import { createSources } from "./sources.mjs";
 import { unpackApp } from "./unpack.mjs";
 import { updateBundle } from "./update.mjs";
@@ -48,7 +49,10 @@ const update = (id) => updateBundle(openSection(id, "bundle"), options);
 for await (const { id, result, error } of updateEach(ids, update)) {
   if (error) {
     console.error(`${id}: failed: ${describeError(error)}`);
-    process.exitCode = 1;
+    const reason = knownFailureReason(id, error);
+    // "::warning::" becomes an annotation on the GitHub Actions run page.
+    if (reason) console.log(`::warning::${id} was not updated: ${reason}`);
+    else process.exitCode = 1;
   } else {
     console.log(`${id}: ${result}`);
   }
