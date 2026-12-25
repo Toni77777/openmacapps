@@ -205,6 +205,8 @@ test("ranks release files", () => {
     "App-1.0-universal.dmg", "App-1.0-arm64.dmg", "App-1.0-arm64-mac.zip", "App-darwin.zip", "App-1.0-x64.dmg", "extra.zip",
   ]);
   assert.equal(rankAssets([{ name: "WindowManager.zip" }]).length, 1);
+  const legacy = rankAssets([{ name: "App-1.0-legacy.dmg" }, { name: "App-1.0.dmg" }]);
+  assert.equal(legacy[0].name, "App-1.0.dmg");
   const others = ["App.pkg", "App-macos.tar.gz", "App-1.0.tar.gz", "App-linux.tar.xz", "App-mac.zip", "App.exe"];
   assert.deepEqual(rankAssets(others.map((name) => ({ name }))).map(({ name }) => name), [
     "App-mac.zip", "App-macos.tar.gz", "App.pkg",
