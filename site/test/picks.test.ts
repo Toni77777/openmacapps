@@ -1,35 +1,16 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import type { Entry } from "../lib/catalogue.ts";
 import { CATEGORIES } from "../lib/categories.ts";
+import type { Entry } from "../lib/entry.ts";
 import { appGlyph } from "../lib/glyphs.ts";
 import { findAlternatives, findPopular, SMALL_MENU_BAR_APPS } from "../lib/picks.ts";
-
-function entry(id: string, values: Partial<Entry> = {}): Entry {
-  return {
-    id,
-    name: id,
-    description: "",
-    hasIcon: false,
-    alternativeTo: [],
-    stars: null,
-    sizeBytes: null,
-    framework: null,
-    category: "system",
-    subcategory: "displays",
-    isMenuBarApp: true,
-    runtime: "native",
-    license: "MIT",
-    status: "active",
-    ...values,
-  };
-}
+import { makeEntry } from "../testing/make-entry.ts";
 
 test("groups open source apps by the product they are an alternative to", () => {
   const alternatives = findAlternatives([
-    entry("one", { alternativeTo: ["Product B"] }),
-    entry("two", { alternativeTo: ["Product B", "Product A"] }),
-    entry("three"),
+    makeEntry("one", { alternativeTo: ["Product B"] }),
+    makeEntry("two", { alternativeTo: ["Product B", "Product A"] }),
+    makeEntry("three"),
   ]);
   assert.deepEqual(
     alternatives.map(({ product, first, others }) => [product, first.id, others.map(({ id }) => id)]),
@@ -41,7 +22,7 @@ test("groups open source apps by the product they are an alternative to", () => 
 });
 
 test("small menu bar apps need a measured size below the limit", () => {
-  const includes = (values: Partial<Entry>) => SMALL_MENU_BAR_APPS.includes(entry("app", values));
+  const includes = (values: Partial<Entry>) => SMALL_MENU_BAR_APPS.includes(makeEntry("app", { isMenuBarApp: true, ...values }));
   assert.equal(includes({ sizeBytes: 9_999_999 }), true);
   assert.equal(includes({ sizeBytes: 10_000_000 }), false);
   assert.equal(includes({ sizeBytes: null }), false);
@@ -59,10 +40,10 @@ test("an app without its own icon gets the icon of its category", () => {
 test("lists popular apps only when their release was inspected", () => {
   const popular = findPopular(
     [
-      entry("unchecked"),
-      entry("first", { sizeBytes: 5_000_000 }),
-      entry("second", { sizeBytes: 6_000_000 }),
-      entry("third", { sizeBytes: 7_000_000 }),
+      makeEntry("unchecked"),
+      makeEntry("first", { sizeBytes: 5_000_000 }),
+      makeEntry("second", { sizeBytes: 6_000_000 }),
+      makeEntry("third", { sizeBytes: 7_000_000 }),
     ],
     2,
   );

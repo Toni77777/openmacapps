@@ -1,5 +1,5 @@
 /** Nearly black icons without a background of their own. Dark mode shows them on a light tile. */
-const DARK_ICONS = new Set([
+export const DARK_ICONS: ReadonlySet<string> = new Set([
   "background-music",
   "blockblock",
   "oversight",

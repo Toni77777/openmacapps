@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { fileURLToPath } from "node:url";
 import { test } from "node:test";
 import { getApp, getApps } from "../lib/apps.ts";
-import { toEntry } from "../lib/catalogue.ts";
+import { toEntry } from "../lib/entry.ts";
 
 const fixtures = fileURLToPath(new URL("../../test/fixtures", import.meta.url));
 const catalogue = fileURLToPath(new URL("../../data/apps", import.meta.url));

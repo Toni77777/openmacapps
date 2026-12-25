@@ -1,11 +1,13 @@
 import Link from "next/link";
-import { builtWithLabel, type Entry, UNCHECKED, valueLabel } from "@/lib/catalogue";
+import { type Entry, UNCHECKED } from "@/lib/entry";
+import { builtWithLabel, valueLabel } from "@/lib/facets";
 import { formatSize } from "@/lib/format";
+import { appPath } from "@/lib/routes";
 import { AppIcon } from "./app-icon";
 import styles from "./app-list.module.css";
 import { StatusMark } from "./status-mark";
 
-export function AppList({ entries }: { entries: Entry[] }) {
+export function AppList({ entries }: { entries: readonly Entry[] }) {
   return (
     <ul className={styles.list}>
       {entries.map((entry) => (
@@ -13,7 +15,7 @@ export function AppList({ entries }: { entries: Entry[] }) {
           <AppIcon app={entry} />
           <div className={styles.about}>
             <h3>
-              <Link href={`/apps/${entry.id}/`} prefetch={false}>
+              <Link href={appPath(entry.id)} prefetch={false}>
                 {entry.name}
               </Link>
             </h3>

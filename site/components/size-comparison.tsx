@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { formatSize } from "@/lib/format";
+import { appPath } from "@/lib/routes";
 import type { SizedApp } from "@/lib/sizes";
 import styles from "./size-comparison.module.css";
 
@@ -15,7 +16,7 @@ export function SizeComparison({ id, apps }: { id: string; apps: SizedApp[] }) {
             {app.id === id ? (
               <span>{app.name}</span>
             ) : (
-              <Link href={`/apps/${app.id}/`} prefetch={false}>
+              <Link href={appPath(app.id)} prefetch={false}>
                 {app.name}
               </Link>
             )}

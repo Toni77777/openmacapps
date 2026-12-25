@@ -1,26 +1,27 @@
 import Link from "next/link";
-import { getApps } from "@/lib/apps";
 import { CATEGORIES, CATEGORY_IDS } from "@/lib/categories";
+import { getEntries } from "@/lib/entries";
+import { ALL_APPS_PATH, categoryPath, HOME_PATH } from "@/lib/routes";
 import { METHODOLOGY_URL, REPOSITORY_URL, SITE_NAME, SUGGEST_URL } from "@/lib/site";
 import { CategoryNav, type NavItem } from "./category-nav";
 import { SearchBox } from "./search-box";
 import styles from "./sidebar.module.css";
 
 export function Sidebar() {
-  const apps = getApps();
+  const entries = getEntries();
   const items: NavItem[] = [
-    { href: "/", label: "Home", glyph: "house" },
-    { href: "/apps/", label: "All apps", glyph: "layout-grid", count: apps.length },
+    { href: HOME_PATH, label: "Home", glyph: "house" },
+    { href: ALL_APPS_PATH, label: "All apps", glyph: "layout-grid", count: entries.length },
     ...CATEGORY_IDS.map((id) => ({
       ...CATEGORIES[id],
-      href: `/categories/${id}/`,
-      count: apps.filter((app) => app.category === id).length,
+      href: categoryPath(id),
+      count: entries.filter((entry) => entry.category === id).length,
     })).filter(({ count }) => count > 0),
   ];
 
   return (
     <header className={styles.sidebar}>
-      <Link href="/" className={styles.wordmark}>
+      <Link href={HOME_PATH} className={styles.wordmark}>
         {SITE_NAME}
       </Link>
       <SearchBox />

@@ -1,23 +1,30 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { AppIcon } from "@/components/app-icon";
 import { AppList } from "@/components/app-list";
 import { Hills } from "@/components/hills";
-import type { Entry } from "@/lib/catalogue";
 import { getEntries } from "@/lib/entries";
+import type { Entry } from "@/lib/entry";
 import { pageMetadata } from "@/lib/metadata";
 import { type Alternative, findAlternatives, findPopular, SMALL_MENU_BAR_APPS } from "@/lib/picks";
-import { SITE_DESCRIPTION, SITE_NAME } from "@/lib/site";
+import {
+  ALL_APPS_PATH,
+  appPath,
+  categoryPath,
+  collectionPath,
+  HOME_PATH,
+  searchPath,
+} from "@/lib/routes";
+import { SITE_DESCRIPTION, SITE_TITLE } from "@/lib/site";
 import styles from "./page.module.css";
 
 const LISTED_APPS = 6;
 const LISTED_ALTERNATIVES = 8;
 
-const title = `${SITE_NAME}: open source Mac apps`;
-
 export const metadata: Metadata = {
-  ...pageMetadata({ title, description: SITE_DESCRIPTION, path: "/" }),
-  title: { absolute: title },
+  ...pageMetadata({ title: SITE_TITLE, description: SITE_DESCRIPTION, path: HOME_PATH }),
+  title: { absolute: SITE_TITLE },
 };
 
 export default function HomePage() {
@@ -40,21 +47,22 @@ export default function HomePage() {
       </div>
 
       <div className={styles.panels}>
-        <Link href={`/collections/${featured.id}/`} className={`${styles.panel} ${styles.dusk}`}>
+        <Panel
+          href={collectionPath(featured.id)}
+          title={featured.title}
+          note={`${featuredEntries.length} native apps, each under 10 MB`}
+          icons={featuredEntries.slice(0, 5)}
+          className={styles.dusk}
+        >
           <Hills className={styles.hills} />
-          <div className={styles.text}>
-            <h2>{featured.title}</h2>
-            <p>{featuredEntries.length} native apps, each under 10 MB</p>
-          </div>
-          <Icons entries={featuredEntries.slice(0, 5)} />
-        </Link>
-        <Link href="/categories/screenshots/#screenshots" className={`${styles.panel} ${styles.coral}`}>
-          <div className={styles.text}>
-            <h2>Better screenshots</h2>
-            <p>{screenshots.length} apps to pick from</p>
-          </div>
-          <Icons entries={screenshots.slice(0, 4)} />
-        </Link>
+        </Panel>
+        <Panel
+          href={`${categoryPath("screenshots")}#screenshots`}
+          title="Better screenshots"
+          note={`${screenshots.length} apps to pick from`}
+          icons={screenshots.slice(0, 4)}
+          className={styles.coral}
+        />
       </div>
 
       <section className={styles.section}>
@@ -72,7 +80,7 @@ export default function HomePage() {
       <section className={styles.section}>
         <h2>Popular apps</h2>
         <AppList entries={findPopular(entries, LISTED_APPS)} />
-        <Link href="/apps/" className={styles.all}>
+        <Link href={ALL_APPS_PATH} className={styles.all}>
           See all {entries.length} apps
         </Link>
       </section>
@@ -80,19 +88,36 @@ export default function HomePage() {
   );
 }
 
-function Icons({ entries }: { entries: Entry[] }) {
+interface PanelProps {
+  href: string;
+  title: string;
+  note: string;
+  icons: Entry[];
+  /** Sets the colours. */
+  className: string | undefined;
+  /** The background. */
+  children?: ReactNode;
+}
+
+function Panel({ href, title, note, icons, className, children }: PanelProps) {
   return (
-    <div className={styles.icons}>
-      {entries.map((entry) => (
-        <AppIcon key={entry.id} app={entry} />
-      ))}
-    </div>
+    <Link href={href} className={`${styles.panel} ${className}`}>
+      {children}
+      <div className={styles.text}>
+        <h2>{title}</h2>
+        <p>{note}</p>
+      </div>
+      <div className={styles.icons}>
+        {icons.map((entry) => (
+          <AppIcon key={entry.id} app={entry} />
+        ))}
+      </div>
+    </Link>
   );
 }
 
 function AlternativeCard({ alternative: { product, first, others } }: { alternative: Alternative }) {
-  const href =
-    others.length === 0 ? `/apps/${first.id}/` : `/apps/?${new URLSearchParams({ q: product })}`;
+  const href = others.length === 0 ? appPath(first.id) : searchPath(product);
 
   return (
     <li>

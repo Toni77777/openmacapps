@@ -1,74 +1,23 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { facetOptions } from "../lib/facets.ts";
 import {
   countValues,
-  type Entry,
-  facetOptions,
   filterEntries,
   NO_FILTERS,
   parseFilters,
   serializeFilters,
-  sortEntries,
-  toEntry,
-} from "../lib/catalogue.ts";
-import type { App } from "../lib/types.ts";
-
-function entry(id: string, values: Partial<Entry> = {}): Entry {
-  return {
-    id,
-    name: id,
-    description: "",
-    hasIcon: false,
-    alternativeTo: [],
-    stars: 0,
-    sizeBytes: null,
-    framework: null,
-    category: "notes",
-    subcategory: "knowledge-bases",
-    isMenuBarApp: false,
-    runtime: "native",
-    license: "MIT",
-    status: "active",
-    ...values,
-  };
-}
+} from "../lib/filters.ts";
+import { makeEntry } from "../testing/make-entry.ts";
 
 const entries = [
-  entry("Alpha", { description: "Takes notes", alternativeTo: ["Notes Pro"] }),
-  entry("Beta", { runtime: "electron", license: "unknown" }),
-  entry("Gamma", { category: "tasks", license: "GPL-3.0", status: "slow", runtime: "unchecked" }),
+  makeEntry("Alpha", { description: "Takes notes", alternativeTo: ["Notes Pro"] }),
+  makeEntry("Beta", { runtime: "electron", license: "unknown" }),
+  makeEntry("Gamma", { category: "tasks", license: "GPL-3.0", status: "slow", runtime: "unchecked" }),
 ];
 const options = facetOptions(entries);
 const ids = (filters: Partial<typeof NO_FILTERS>) =>
   filterEntries(entries, { ...NO_FILTERS, ...filters }).map(({ id }) => id);
-
-const app: App = {
-  id: "app",
-  name: "App",
-  description: "An app for tests.",
-  category: "notes",
-  subcategory: "knowledge-bases",
-  repository: "https://github.com/example/app",
-  install: [{ method: "source" }],
-};
-
-test("tells apart facts that are missing, unknown and not applicable", () => {
-  assert.equal(toEntry(app).runtime, "unchecked");
-  assert.equal(toEntry({ ...app, bundle: null }).runtime, "no-build");
-  assert.equal(toEntry(app).license, "unchecked");
-  assert.equal(toEntry(app).hasIcon, false);
-  const github = {
-    checked_at: "2026-01-31T12:00:00Z",
-    license: null,
-    stars: 1,
-    language: null,
-    last_commit_at: "2026-01-31T12:00:00Z",
-    last_release: null,
-    archived: false,
-    status: "active" as const,
-  };
-  assert.equal(toEntry({ ...app, github }).license, "unknown");
-});
 
 test("search needs every word and covers alternatives and categories", () => {
   assert.deepEqual(ids({ query: "" }), ["Alpha", "Beta", "Gamma"]);
@@ -112,12 +61,7 @@ test("ignores values in the URL that are not on offer", () => {
   });
 });
 
-test("sorts by stars, then by name, with missing data last", () => {
-  const sorted = sortEntries([
-    entry("c", { stars: null }),
-    entry("b", { stars: 0 }),
-    entry("a", { stars: 0 }),
-    entry("d", { stars: 5 }),
-  ]);
-  assert.deepEqual(sorted.map(({ id }) => id), ["d", "a", "b", "c"]);
+test("ignores a facet that the page does not offer", () => {
+  const filters = parseFilters("?category=tasks&license=MIT", options, ["license", "status"]);
+  assert.deepEqual(filters, { ...NO_FILTERS, license: ["MIT"] });
 });

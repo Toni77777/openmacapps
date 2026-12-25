@@ -6,10 +6,14 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { build, buildBinary } from "plist";
 import { analyseApp } from "../scripts/bundle/analyse.mjs";
+import { namedArch, rankAssets } from "../scripts/bundle/assets.mjs";
 import { readMachO } from "../scripts/bundle/macho.mjs";
-import { fetchCask, fetchLatestMacRelease, fetchLatestRelease, namedArch, rankAssets, unpackApp } from "../scripts/bundle/release.mjs";
-import { analyseRelease, writeBundle } from "../scripts/bundle/sync.mjs";
-import { checkApp } from "../scripts/validate.mjs";
+import { createSources, fetchCask, fetchLatestMacRelease, fetchLatestRelease } from "../scripts/bundle/sources.mjs";
+import { unpackApp } from "../scripts/bundle/unpack.mjs";
+import { analyseRelease, updateBundle } from "../scripts/bundle/update.mjs";
+import { createClient } from "../scripts/github/client.mjs";
+import { setSection } from "../scripts/shared/app-file.mjs";
+import { checkApp } from "../scripts/shared/check-app.mjs";
 
 const CPU = { arm64: 0x0100000c, x86_64: 0x01000007, i386: 7 };
 const APPKIT = "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit";
@@ -245,7 +249,7 @@ test("moves on when a file holds no app, and reports when none does", async () =
 test("writes a section that passes the schema and keeps the rest", async () => {
   const complete = readFileSync(new URL("fixtures/complete.yaml", import.meta.url), "utf8");
   const bundle = await analyseRelease("1.0", [asset("App.dmg")], async () => facts);
-  const text = writeBundle(complete, bundle);
+  const text = setSection(complete, "bundle", bundle);
   const { app, errors } = checkApp("example-app.yaml", text);
   assert.deepEqual(errors, []);
   assert.deepEqual(app.bundle, bundle);
@@ -260,11 +264,11 @@ test("reads the latest release from the GitHub API", async (t) => {
   ];
   const mock = t.mock.method(globalThis, "fetch", async () => answers.shift());
   const repository = "https://github.com/example/example-app";
-  assert.deepEqual(await fetchLatestRelease(repository, "secret"), { tag: "v2", assets: [asset("App.dmg")] });
+  assert.deepEqual(await fetchLatestRelease(createClient({ token: "secret" }), repository), { tag: "v2", assets: [asset("App.dmg")] });
   assert.equal(mock.mock.calls[0].arguments[0], "https://api.github.com/repos/example/example-app/releases/latest");
   assert.equal(mock.mock.calls[0].arguments[1].headers.authorization, "Bearer secret");
-  assert.equal(await fetchLatestRelease(repository), null);
-  await assert.rejects(fetchLatestRelease(repository), /403/);
+  assert.equal(await fetchLatestRelease(createClient(), repository), null);
+  await assert.rejects(fetchLatestRelease(createClient(), repository), /403/);
 });
 
 test("finds the newest release with a Mac build", async (t) => {
@@ -273,7 +277,7 @@ test("finds the newest release with a Mac build", async (t) => {
     release("v4", "App.dmg", { draft: true }), release("windows/3", "App.exe"), release("cli-3", "tool.zip"),
     release("v2-beta", "App-mac.zip", { prerelease: true }), release("v1", "App.dmg"),
   ]));
-  const { tag, assets } = await fetchLatestMacRelease("https://github.com/example/example-app");
+  const { tag, assets } = await fetchLatestMacRelease(createClient(), "https://github.com/example/example-app");
   assert.deepEqual([tag, assets], ["v2-beta", [asset("App-mac.zip")]]);
 });
 
@@ -288,12 +292,73 @@ test("reads the build that Homebrew installs", async (t) => {
   };
   const answers = [Response.json(cask), new Response("", { status: 404 }), new Response("", { status: 500 })];
   t.mock.method(globalThis, "fetch", async () => answers.shift());
-  const { tag, files } = await fetchCask("app");
+  const { tag, assets } = await fetchCask("app");
   assert.equal(tag, "3.0");
-  assert.deepEqual(files, [asset("App-3.0-arm64.dmg"), { ...asset("App-3.0-intel64.dmg"), arch: "x86_64" }]);
+  assert.deepEqual(assets, [asset("App-3.0-arm64.dmg"), { ...asset("App-3.0-intel64.dmg"), arch: "x86_64" }]);
   assert.equal(await fetchCask("missing"), null);
   assert.equal(await fetchCask("someone/tap/app"), null);
   await assert.rejects(fetchCask("app"), /500/);
+});
+
+/** Runs updateBundle on an app with made-up sources. A source is a tag and file names, or null. */
+async function update({ current, releases = [], install = [{ method: "download" }], force, holdsApp = () => true }) {
+  const analysed = [];
+  const saved = [];
+  const message = await updateBundle(
+    { app: { name: "App", install }, current, save: (bundle) => saved.push(bundle) },
+    {
+      force,
+      sources: releases.map((release, index) => ({
+        name: `source ${index + 1}`,
+        find: async () => release && { tag: release[0], assets: release[1].map(asset), candidates: release[1].map(asset) },
+      })),
+      analyse: async ({ name }, appName) => {
+        assert.equal(appName, "App");
+        analysed.push(name);
+        return holdsApp(name) ? { ...facts, architectures: ["arm64", "x86_64"] } : null;
+      },
+    },
+  );
+  return { message, analysed, saved };
+}
+
+test("takes the first source with an app", async () => {
+  const releases = [null, ["v2", ["cli.zip"]], ["v1", ["App.dmg"]], ["v0", ["Old.dmg"]]];
+  const { message, analysed, saved } = await update({ releases, holdsApp: (name) => name !== "cli.zip" });
+  assert.match(message, /^updated: /);
+  assert.deepEqual(analysed, ["cli.zip", "App.dmg"]);
+  assert.deepEqual(saved.map(({ release_tag, source_url }) => [release_tag, source_url]), [["v1", asset("App.dmg").url]]);
+});
+
+test("reads a known release again only when it is told to", async () => {
+  const known = { current: { release_tag: "v1" }, releases: [["v1", ["App.dmg"]]] };
+  assert.deepEqual(await update(known), { message: "unchanged: v1 from source 1", analysed: [], saved: [] });
+  assert.equal((await update({ ...known, force: true })).saved.length, 1);
+});
+
+test("keeps the data when no source has an app, and says what there was", async () => {
+  const { message, saved } = await update({ releases: [["v2", ["a.zip", "b.zip"]], null, ["v1", []]], holdsApp: () => false });
+  assert.equal(message, "skipped: no Mac app found in source 1: v2 (a.zip, b.zip); source 2: none; source 3: v1 (no files)");
+  assert.deepEqual(saved, []);
+});
+
+test("an app that is only built from source has no bundle", async () => {
+  const install = [{ method: "source" }];
+  assert.deepEqual((await update({ install })).saved, [null]);
+  assert.deepEqual((await update({ install, current: null })).saved, []);
+});
+
+test("looks at the latest release, then Homebrew, then earlier releases", async (t) => {
+  const calls = [];
+  t.mock.method(globalThis, "fetch", async (url) => {
+    calls.push(url.replace(/^https:\/\/[^/]+/, ""));
+    return new Response("", { status: 404 });
+  });
+  const app = { repository: "https://github.com/example/app", install: [{ method: "homebrew", cask: "app" }] };
+  for (const { find } of createSources(createClient())) assert.equal(await find(app), null);
+  assert.deepEqual(calls, [
+    "/repos/example/app/releases/latest", "/api/cask/app.json", "/repos/example/app/releases?per_page=30",
+  ]);
 });
 
 const sevenZip = ["7zz", "7z"].find((command) => !spawnSync(command).error);

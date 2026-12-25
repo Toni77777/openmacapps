@@ -1,13 +1,13 @@
 import type { ReactNode } from "react";
-import { valueLabel } from "@/lib/catalogue";
+import { valueLabel } from "@/lib/facets";
 import { formatDate, formatInteger, formatSize } from "@/lib/format";
 import type { App, BundleFacts, GitHubFacts } from "@/lib/types";
-import styles from "./app-facts.module.css";
+import styles from "./fact-sheet.module.css";
 import { Glyph } from "./glyph";
 import { StatusMark } from "./status-mark";
 
 /** Everything that was checked about an app, with the date and the source. */
-export function AppFacts({ app: { bundle, github, repository } }: { app: App }) {
+export function FactSheet({ app: { bundle, github, repository } }: { app: App }) {
   return (
     <section aria-label="Facts">
       {bundle ? (

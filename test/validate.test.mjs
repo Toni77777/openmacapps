@@ -3,7 +3,8 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
-import { checkApp, checkDirectory } from "../scripts/validate.mjs";
+import { checkApp } from "../scripts/shared/check-app.mjs";
+import { checkDirectory } from "../scripts/validate.mjs";
 
 const complete = readFileSync(new URL("fixtures/complete.yaml", import.meta.url), "utf8");
 const minimal = `name: Example App

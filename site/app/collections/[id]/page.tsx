@@ -5,6 +5,7 @@ import { PageHeading } from "@/components/page-heading";
 import { getEntries } from "@/lib/entries";
 import { pageMetadata } from "@/lib/metadata";
 import { COLLECTIONS } from "@/lib/picks";
+import { collectionPath } from "@/lib/routes";
 
 export const dynamicParams = false;
 
@@ -20,7 +21,7 @@ export async function generateMetadata({
   const collection = findCollection((await params).id);
   if (!collection) return {};
   const { id, title, description } = collection;
-  return pageMetadata({ title, description, path: `/collections/${id}/` });
+  return pageMetadata({ title, description, path: collectionPath(id) });
 }
 
 export default async function CollectionPage({ params }: PageProps<"/collections/[id]">) {

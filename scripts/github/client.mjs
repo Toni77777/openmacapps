@@ -12,7 +12,7 @@ export function parseRepoUrl(url) {
 }
 
 /**
- * Create a function that reads the metadata of one repository.
+ * Create a client for the GitHub API. It retries when the network or the server fails.
  *
  * @param {object} options
  * @param {string} [options.token] GitHub token; without it the limit is 60 requests an hour
@@ -26,31 +26,35 @@ export function createClient({
 } = {}) {
   const headers = {
     accept: "application/vnd.github+json",
-    "user-agent": "openmacapps-metadata-sync",
+    "user-agent": "openmacapps",
     "x-github-api-version": "2022-11-28",
     ...(token && { authorization: `Bearer ${token}` }),
   };
 
-  async function request(path) {
-    for (let attempt = 0; ; attempt++) {
-      let response;
-      let failure;
-      try {
-        response = await fetch(API + path, { headers, signal: AbortSignal.timeout(30_000) });
-      } catch (error) {
-        failure = error;
+  /** One try. Returns the answer, or the problem and whether another try can help. */
+  async function attempt(path) {
+    try {
+      const response = await fetch(API + path, { headers, signal: AbortSignal.timeout(30_000) });
+      // The connection can also break while the body arrives, so read it here.
+      if (response.ok) return { data: await response.json() };
+      if (isRateLimited(response)) {
+        return { error: new RateLimitError(`GitHub API rate limit reached on ${path}`) };
       }
-      if (response?.ok) return response.json();
+      const { status } = response;
+      const error = Object.assign(new Error(`GET ${path}: HTTP ${status}`), { status });
+      return { error, canRetry: status >= 500 };
+    } catch (cause) {
+      return { error: new Error(`GET ${path}`, { cause }), canRetry: true };
+    }
+  }
 
-      if (response && isRateLimited(response)) {
-        throw new RateLimitError(`GitHub API rate limit reached on ${path}`);
-      }
-      const retryable = !response || response.status >= 500;
-      if (!retryable || attempt >= RETRY_DELAYS_MS.length) {
-        const reason = response ? `HTTP ${response.status}` : failure.message;
-        throw Object.assign(new Error(`GET ${path}: ${reason}`), { status: response?.status });
-      }
-      await sleep(RETRY_DELAYS_MS[attempt]);
+  /** Returns the answer to a GET request. */
+  async function request(path) {
+    for (const delay of [...RETRY_DELAYS_MS, null]) {
+      const { data, error, canRetry } = await attempt(path);
+      if (!error) return data;
+      if (!canRetry || delay === null) throw error;
+      await sleep(delay);
     }
   }
 
@@ -64,26 +68,7 @@ export function createClient({
     }
   }
 
-  return async function fetchMetadata(repoUrl) {
-    const { owner, name } = parseRepoUrl(repoUrl);
-    const repo = await request(`/repos/${owner}/${name}`);
-    // Use the name from the response, because a renamed repository answers under its old one.
-    const base = `/repos/${repo.full_name}`;
-    const branch = encodeURIComponent(repo.default_branch);
-    const [commit] = await request(`${base}/commits?sha=${branch}&per_page=1`);
-    const release = await requestOrNull(`${base}/releases/latest`);
-
-    return {
-      fullName: repo.full_name,
-      renamed: repo.full_name.toLowerCase() !== `${owner}/${name}`.toLowerCase(),
-      archived: repo.archived,
-      stars: repo.stargazers_count,
-      license: spdxId(repo.license),
-      language: repo.language ?? null,
-      lastCommitAt: commit.commit.committer.date,
-      lastRelease: release && { tag: release.tag_name, publishedAt: release.published_at },
-    };
-  };
+  return { request, requestOrNull };
 }
 
 function isRateLimited(response) {
@@ -92,10 +77,4 @@ function isRateLimited(response) {
     response.status === 403 &&
     (response.headers.get("x-ratelimit-remaining") === "0" || response.headers.has("retry-after"))
   );
-}
-
-/** GitHub reports NOASSERTION when there is a license file that it cannot identify. */
-function spdxId(license) {
-  const id = license?.spdx_id;
-  return id && id !== "NOASSERTION" ? id : null;
 }

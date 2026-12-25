@@ -4,8 +4,9 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
 import { RateLimitError } from "../scripts/github/client.mjs";
-import { syncDirectory, toGithubSection, updateAppFile } from "../scripts/github/sync.mjs";
-import { checkApp } from "../scripts/validate.mjs";
+import { syncDirectory, toGithubSection } from "../scripts/github/sync.mjs";
+import { setSection } from "../scripts/shared/app-file.mjs";
+import { checkApp } from "../scripts/shared/check-app.mjs";
 
 const complete = readFileSync(new URL("fixtures/complete.yaml", import.meta.url), "utf8");
 const now = new Date("2026-12-24T12:00:00.123Z");
@@ -40,7 +41,7 @@ async function inDirectory(files, run) {
 }
 
 test("adds a valid section and keeps the hand-written text", () => {
-  const updated = updateAppFile(app("one"), toGithubSection(metadata, now));
+  const updated = setSection(app("one"), "github", toGithubSection(metadata, now));
   assert.ok(updated.startsWith(app("one")));
   assert.deepEqual(checkApp("one.yaml", updated).errors, []);
   assert.deepEqual(checkApp("one.yaml", updated).app.github, {
@@ -56,7 +57,7 @@ test("adds a valid section and keeps the hand-written text", () => {
 });
 
 test("replaces an existing section in place and touches nothing else", () => {
-  const updated = updateAppFile(complete, toGithubSection({ ...metadata, lastRelease: null }, now));
+  const updated = setSection(complete, "github", toGithubSection({ ...metadata, lastRelease: null }, now));
   const outside = (text) => text.replace(/^github:\n(?: .*\n)+/m, "");
   assert.equal(outside(updated), outside(complete));
   assert.deepEqual(checkApp("a.yaml", updated).errors, []);

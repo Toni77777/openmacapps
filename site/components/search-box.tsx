@@ -2,6 +2,7 @@
 
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useRef } from "react";
+import { ALL_APPS_PATH, isSamePath } from "@/lib/routes";
 import { Glyph } from "./glyph";
 import styles from "./sidebar.module.css";
 
@@ -32,7 +33,7 @@ const INPUT_PROPS = {
 
 function SearchInput() {
   const router = useRouter();
-  const isResultsPage = usePathname().replace(/\/$/, "") === "/apps";
+  const isResultsPage = isSamePath(usePathname(), ALL_APPS_PATH);
   const searchParams = useSearchParams();
   const urlQuery = isResultsPage ? (searchParams.get("q") ?? "") : "";
   const input = useRef<HTMLInputElement>(null);
@@ -64,9 +65,9 @@ function SearchInput() {
       window.history.replaceState(null, "", window.location.pathname + queryString);
     } else if (isOpeningResults) {
       // Typed faster than the results page opens: one entry in the history is enough.
-      router.replace(`/apps/${queryString}`);
+      router.replace(ALL_APPS_PATH + queryString);
     } else {
-      router.push(`/apps/${queryString}`);
+      router.push(ALL_APPS_PATH + queryString);
     }
   }
 

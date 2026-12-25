@@ -1,4 +1,5 @@
 export const SITE_NAME = "openmacapps";
+export const SITE_TITLE = `${SITE_NAME}: open source Mac apps`;
 export const SITE_DESCRIPTION =
   "A catalogue of open source apps for macOS. See an app's license and activity and, once its release is inspected, what it is built with and how big it is.";
 export const REPOSITORY_URL = "https://github.com/Toni77777/openmacapps";

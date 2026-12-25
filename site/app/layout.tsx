@@ -7,6 +7,7 @@ import {
   REPOSITORY_URL,
   SITE_DESCRIPTION,
   SITE_NAME,
+  SITE_TITLE,
   SUGGEST_URL,
 } from "@/lib/site";
 import "./globals.css";
@@ -19,7 +20,7 @@ const onest = localFont({
 });
 
 export const metadata: Metadata = {
-  title: { default: `${SITE_NAME}: open source Mac apps`, template: `%s · ${SITE_NAME}` },
+  title: { default: SITE_TITLE, template: `%s · ${SITE_NAME}` },
   description: SITE_DESCRIPTION,
 };
 

@@ -1,4 +1,4 @@
-import type { Entry } from "./catalogue.ts";
+import type { Entry } from "./entry.ts";
 
 const COMPARED_APPS = 4;
 
@@ -12,7 +12,7 @@ export interface SizedApp {
  * An app and the best known apps of its subcategory, smallest first.
  * Empty when there is nothing to compare: its size or the size of all the others is unknown.
  */
-export function compareSizes(id: string, entries: Entry[]): SizedApp[] {
+export function compareSizes(id: string, entries: readonly Entry[]): SizedApp[] {
   const app = entries.find((entry) => entry.id === id);
   if (!app || app.sizeBytes === null) return [];
   const others = entries
