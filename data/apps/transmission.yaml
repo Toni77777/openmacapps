@@ -19,6 +19,10 @@ github:
     published_at: "2026-12-08T13:42:58Z"
   archived: false
   status: active
+icon:
+  commit: 4c99ee734cd91797f003b66efc371c7e5915ece2
+  path: macosx/Images/Images.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:10:54Z"
   release_tag: 4.1.5

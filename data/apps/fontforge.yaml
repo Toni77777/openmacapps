@@ -18,3 +18,7 @@ github:
     published_at: "2025-10-09T19:23:52Z"
   archived: false
   status: active
+icon:
+  commit: eeab715407695a209804c3916bc9c443ff83f9f1
+  path: osx/FontForge.app/Contents/Resources/FontForge.icns
+  license: GPL-3.0

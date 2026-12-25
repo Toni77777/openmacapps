@@ -19,6 +19,10 @@ github:
     published_at: "2026-11-02T10:01:34Z"
   archived: false
   status: active
+icon:
+  commit: f29cf3d9220dcf8fd053c54064fdd70976bc57d9
+  path: au3/mac/Resources/Audacity.icns
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:00:45Z"
   release_tag: Audacity-4.0.2

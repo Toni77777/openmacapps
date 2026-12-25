@@ -42,3 +42,8 @@ screenshots:
     - path: xbarapp.com/public/img/xbar-menu-preview.png
       width: 868
       height: 444
+icon:
+  commit: d624239058997c80118eaebe2e7f8331b3c765e0
+  path: archive/bitbar/App/BitBar/Images.xcassets/AppIcon.appiconset/bitbar-1024.png
+  license: MIT
+  credit: Mat Ryer + contributors

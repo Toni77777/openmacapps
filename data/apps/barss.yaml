@@ -39,3 +39,8 @@ screenshots:
     - path: screenshot.png
       width: 520
       height: 400
+icon:
+  commit: a2d6f7b1312dd59898fb9b835a52867be101fa5e
+  path: baRSS/Artwork/AppIcon.icns
+  license: MIT
+  credit: relikd

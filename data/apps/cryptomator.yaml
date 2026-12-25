@@ -19,6 +19,13 @@ github:
     published_at: "2026-12-17T11:33:48Z"
   archived: false
   status: active
+icon:
+  commit: ba97d53e665087b5164bd1b5eac816a9b17e6e8f
+  path: dist/mac/resources/Cryptomator.icns
+  license: CC-BY-SA-4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  credit: Katharina Hagemann
+  terms_url: https://community.cryptomator.org/t/license-of-the-logo/3683
 bundle:
   checked_at: "2026-12-25T01:02:06Z"
   release_tag: 1.20.0

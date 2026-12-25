@@ -17,3 +17,8 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 5087d6fa7c838975ab2b2cad161d607fe94ca187
+  path: release/freedesktop/icons/scalable/apps/blender.svg
+  license: GPL-2.0
+  terms_url: https://www.blender.org/about/logo/

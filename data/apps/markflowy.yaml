@@ -38,3 +38,7 @@ screenshots:
     - path: public/screenshot-frames/originals/ai.png
       width: 1400
       height: 879
+icon:
+  commit: 943c9800df86462db9ff8aadea1f71c8977b2312
+  path: apps/desktop/src-tauri/icons/icon.icns
+  license: AGPL-3.0

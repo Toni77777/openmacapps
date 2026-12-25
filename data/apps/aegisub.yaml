@@ -19,6 +19,11 @@ github:
     published_at: "2026-10-17T17:31:17Z"
   archived: false
   status: active
+icon:
+  commit: b8896988512daa1cc4577182c9d1732afbf0d628
+  path: packages/osx_bundle/Contents/Resources/Aegisub.icns
+  license: BSD-3-Clause
+  credit: Aegisub Project
 bundle:
   checked_at: "2026-12-25T01:00:37Z"
   release_tag: v3.5.1

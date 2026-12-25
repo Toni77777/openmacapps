@@ -38,3 +38,7 @@ screenshots:
     - path: help/2.png
       width: 1400
       height: 793
+icon:
+  commit: 1d6c00f1cec4a8aeda81e2c1e441108ce7aee02d
+  path: build/icon.icns
+  license: AGPL-3.0

@@ -42,3 +42,8 @@ screenshots:
     - path: Screenshots/02.png
       width: 846
       height: 846
+icon:
+  commit: ef090dfe3a2ca4144906275efe29204061bf0f6f
+  path: Icon.png
+  license: MIT
+  credit: LunarBar.app

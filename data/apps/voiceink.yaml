@@ -19,6 +19,10 @@ github:
     published_at: "2026-12-23T18:57:41Z"
   archived: false
   status: active
+icon:
+  commit: 83c3e45cfc01fbdca742efaed2d99020a5b12265
+  path: VoiceInk/Assets.xcassets/AppIcon.appiconset/1024-mac.png
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:11:40Z"
   release_tag: v2.31

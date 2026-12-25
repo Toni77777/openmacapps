@@ -4,7 +4,8 @@ import { basename, join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
-import { convert, findContent, writeScreenshots } from "../scripts/screenshots/add.mjs";
+import { findContent, writeSection } from "../scripts/repository.mjs";
+import { convert } from "../scripts/screenshots/add.mjs";
 import { checkApp } from "../scripts/validate.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
@@ -43,14 +44,14 @@ test("convert does not enlarge a small image", async () => {
   assert.deepEqual([width, height], [300, 200]);
 });
 
-test("writeScreenshots keeps comments and passes validation", () => {
+test("writeSection keeps comments and passes validation", () => {
   const text = readFileSync(join(root, "test/fixtures/complete.yaml"), "utf8");
   const screenshots = {
     commit: "0123456789abcdef0123456789abcdef01234567",
     license: "MIT",
     files: [{ path: "docs/a.png", width: 10, height: 20 }],
   };
-  const { app, errors } = checkApp("complete.yaml", writeScreenshots(`# note\n${text}`, screenshots));
+  const { app, errors } = checkApp("complete.yaml", writeSection(`# note\n${text}`, "screenshots", screenshots));
   assert.deepEqual(errors, []);
   assert.deepEqual(app.screenshots, screenshots);
 });

@@ -19,6 +19,10 @@ github:
     published_at: "2026-11-19T02:45:45Z"
   archived: false
   status: active
+icon:
+  commit: db7a65f452ac20fd2551ace720c45fe9e3f42f09
+  path: NAPS2.App.Mac/Icon.icns
+  license: GPL-2.0
 bundle:
   checked_at: "2026-12-25T01:24:52Z"
   release_tag: v8.6.1

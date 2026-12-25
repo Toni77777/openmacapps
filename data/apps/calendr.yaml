@@ -39,3 +39,8 @@ screenshots:
     - path: resources/smart-event-entry.png
       width: 650
       height: 687
+icon:
+  commit: e4ebba5c23673a668d9cda3853b27acce7737848
+  path: resources/AppIcon.icns
+  license: MIT
+  credit: Carlos César Neves Enumo

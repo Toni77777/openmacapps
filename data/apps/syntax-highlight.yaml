@@ -29,6 +29,10 @@ screenshots:
     - path: assets/settings_format.png
       width: 1400
       height: 862
+icon:
+  commit: 49effbbb016d248d6f81435919030795cfab798a
+  path: Application/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x@2x.png
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:10:35Z"
   release_tag: 2.1.32

@@ -19,6 +19,10 @@ github:
     published_at: "2026-02-26T10:52:34Z"
   archived: false
   status: active
+icon:
+  commit: f3928953b584a91ed74d0402ddd6dfb2f9b97629
+  path: Hammerspoon/Images.xcassets/AppIcon.appiconset/1024.png
+  license: MIT
 bundle:
   checked_at: "2026-12-25T01:04:48Z"
   release_tag: 1.1.1

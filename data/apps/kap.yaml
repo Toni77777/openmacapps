@@ -30,3 +30,8 @@ github:
     published_at: "2022-10-27T18:41:50Z"
   archived: false
   status: abandoned
+icon:
+  commit: c42692fa63ac71ed192e01684beb78a1b864aa88
+  path: build/icon.icns
+  license: MIT
+  credit: Wulkano

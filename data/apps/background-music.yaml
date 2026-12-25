@@ -27,6 +27,10 @@ screenshots:
     - path: Images/README/Screenshot.png
       width: 602
       height: 782
+icon:
+  commit: 8c25450e9b0d3867417c4872018b03fb30c0c85c
+  path: BGMApp/BGMApp/Images.xcassets/AppIcon.appiconset/appicon_1024.png
+  license: GPL-2.0
 bundle:
   checked_at: "2026-12-25T01:12:33Z"
   release_tag: v0.5.0

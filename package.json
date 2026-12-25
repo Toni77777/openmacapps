@@ -10,6 +10,7 @@
     "test": "node --test",
     "sync:github": "node scripts/github/sync.mjs",
     "sync:bundles": "node scripts/bundle/sync.mjs",
+    "add:icon": "node scripts/icons/add.mjs",
     "add:screenshots": "node scripts/screenshots/add.mjs"
   },
   "devDependencies": {

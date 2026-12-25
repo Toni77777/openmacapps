@@ -19,6 +19,11 @@ github:
     published_at: "2026-12-20T19:02:19Z"
   archived: false
   status: active
+icon:
+  commit: 6b5c0a13ce5d541e916a92340b7d2d1fc7e0de7c
+  path: macosx/HandBrake.icns
+  license: CC-BY-SA-4.0
+  credit: HandBrake Team
 bundle:
   checked_at: "2026-12-25T01:24:51Z"
   release_tag: 1.12.0

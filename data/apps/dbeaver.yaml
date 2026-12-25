@@ -19,6 +19,10 @@ github:
     published_at: "2026-12-20T18:45:41Z"
   archived: false
   status: active
+icon:
+  commit: 53585cc429e5dc2b80be37f4c54e231166526e14
+  path: product/community/icons/dbeaver.icns
+  license: Apache-2.0
 bundle:
   checked_at: "2026-12-25T01:02:17Z"
   release_tag: 26.3.1

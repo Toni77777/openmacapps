@@ -19,6 +19,11 @@ github:
     published_at: "2026-06-16T01:27:33Z"
   archived: false
   status: active
+icon:
+  commit: 37f2f39f64b4bee057ae712874c8102da949ba48
+  path: app/assets/icon.icns
+  license: Apache-2.0
+  credit: Jaroslaw Kowalski
 bundle:
   checked_at: "2026-12-25T01:05:45Z"
   release_tag: v0.23.1

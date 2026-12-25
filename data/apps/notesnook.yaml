@@ -39,3 +39,7 @@ screenshots:
     - path: resources/screenshots/web.jpg
       width: 1200
       height: 780
+icon:
+  commit: 193d9549f2df3d1a05d803c7d1e4c6724bf3cb60
+  path: apps/desktop/assets/icons/app.icns
+  license: GPL-3.0

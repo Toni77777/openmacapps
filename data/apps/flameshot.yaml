@@ -29,3 +29,7 @@ bundle:
     - arm64
     - x86_64
   min_macos: "14.0"
+icon:
+  commit: 51c4157ea1adb33bd82bc65704fb2ffa63443980
+  path: packaging/macos/flameshot.icns
+  license: LAL-1.3

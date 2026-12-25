@@ -17,3 +17,8 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 3522c0c1d1b0d1ef3ab59d1e3b5622731611688c
+  path: sysui/desktop/icons/macos/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: GPL-3.0
+  terms_url: https://wiki.documentfoundation.org/TradeMark_Policy

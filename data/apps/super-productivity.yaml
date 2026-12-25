@@ -30,3 +30,8 @@ github:
     published_at: "2026-12-18T18:39:45Z"
   archived: false
   status: active
+icon:
+  commit: d7228380f5751fdf443535bea83c8383b3355a7a
+  path: build/icon.icns
+  license: MIT
+  credit: Johannes Millan

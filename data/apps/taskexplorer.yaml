@@ -19,6 +19,10 @@ github:
     published_at: "2026-11-10T14:58:33Z"
   archived: false
   status: active
+icon:
+  commit: 0148b16234f3efa11a5bbf969b686e9f37a2a1d5
+  path: App/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:10:38Z"
   release_tag: v3.1.1

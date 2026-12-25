@@ -18,6 +18,10 @@ github:
     published_at: "2026-11-16T00:14:53Z"
   archived: false
   status: active
+icon:
+  commit: 6a5db58a4dac8b195c48791c697b674572270c21
+  path: icons/icon.icns
+  license: Apache-2.0
 bundle:
   checked_at: "2026-12-25T01:06:24Z"
   release_tag: v1.35.8

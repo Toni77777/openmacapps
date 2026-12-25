@@ -18,3 +18,7 @@ github:
     published_at: "2022-11-26T00:48:14Z"
   archived: false
   status: active
+icon:
+  commit: 65c3c60a520b22b0079eddf2917a9e058059f94c
+  path: Gui/Resources/Images/natronIcon.icns
+  license: GPL-2.0

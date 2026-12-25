@@ -32,6 +32,20 @@ export interface BundleFacts {
   min_macos: string | null;
 }
 
+export interface Icon {
+  /** Commit that the image was copied from. */
+  commit: string;
+  path: string;
+  /** SPDX id of the license that covers the image. */
+  license: string;
+  /** Missing: the text is in public/icons/<app id>/LICENSE.txt. */
+  license_url?: string;
+  /** Copyright holder or author. Missing: the project names nobody. */
+  credit?: string;
+  /** The project's rules that allow others to show its logo. */
+  terms_url?: string;
+}
+
 export interface Screenshots {
   /** Commit that the images were copied from. */
   commit: string;
@@ -55,6 +69,8 @@ export interface App {
   repository: string;
   install: InstallMethod[];
   alternative_to?: string[];
+  /** Missing: the site draws an icon. */
+  icon?: Icon;
   screenshots?: Screenshots;
   /** Missing: not fetched yet. */
   github?: GitHubFacts;

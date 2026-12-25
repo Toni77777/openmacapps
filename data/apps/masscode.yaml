@@ -37,3 +37,7 @@ screenshots:
     - path: docs/website/public/preview.png
       width: 1400
       height: 603
+icon:
+  commit: e49b71c5b986a7278bbc651c00c1768868301a21
+  path: build/icons/icon.icns
+  license: AGPL-3.0

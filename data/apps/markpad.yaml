@@ -38,3 +38,8 @@ screenshots:
     - path: pics/2.7.0/editor-toolbar.png
       width: 1400
       height: 1002
+icon:
+  commit: d8b3dad727e79614def653d1cf26b13a0067b302
+  path: src-tauri/icons/icon.icns
+  license: BSD-3-Clause
+  credit: Alec Ames

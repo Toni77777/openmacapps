@@ -32,3 +32,8 @@ screenshots:
     - path: apps/chrome-extension/store-assets/screenshot-5-share.png
       width: 1280
       height: 800
+icon:
+  commit: 0e9d98a81a12c2269f79e61a99a7b46fceaeddd8
+  path: apps/desktop-gpui/icons/macos/icon.icns
+  license: AGPL-3.0
+  credit: Cap Software, Inc.

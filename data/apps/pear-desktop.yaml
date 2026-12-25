@@ -19,6 +19,11 @@ github:
     published_at: "2026-11-15T07:44:26Z"
   archived: false
   status: active
+icon:
+  commit: 95f62878aca9852ac80b03c9a1f0ddc94dd2d532
+  path: assets/icon.png
+  license: MIT
+  credit: th-ch
 bundle:
   checked_at: "2026-12-25T01:08:12Z"
   release_tag: v3.12.1

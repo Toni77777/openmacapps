@@ -26,6 +26,10 @@ screenshots:
     - path: README_ASSETS/desktop.png
       width: 1400
       height: 1023
+icon:
+  commit: c8841fbb2f08b4dc3db8c1b48d6879e6ab97cbcf
+  path: packages/target-electron/build/icon-mac.icns
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:02:23Z"
   release_tag: v2.73.1

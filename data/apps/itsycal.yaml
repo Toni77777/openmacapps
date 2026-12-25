@@ -18,6 +18,11 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 0f01e13a47b5d948c2eb1100cdad1d995f9fd145
+  path: Itsycal/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/AppIcon.icns
+  license: MIT
+  credit: Sanjay Madan
 bundle:
   checked_at: "2026-12-25T01:15:54Z"
   release_tag: 0.29.0

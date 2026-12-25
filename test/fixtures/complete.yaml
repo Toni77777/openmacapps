@@ -33,3 +33,10 @@ bundle:
   size_bytes: 12345678
   architectures: [arm64, x86_64]
   min_macos: "13.0"
+icon:
+  commit: 0123456789abcdef0123456789abcdef01234567
+  path: build/icon.icns
+  license: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  credit: Example Authors
+  terms_url: https://example.com/logo

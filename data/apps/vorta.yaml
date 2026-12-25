@@ -19,6 +19,10 @@ github:
     published_at: "2026-11-15T16:59:32Z"
   archived: false
   status: active
+icon:
+  commit: b1dd827b3692eaa092ba274fda0d4f0c19a217ac
+  path: package/icon.icns
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:11:42Z"
   release_tag: v0.12.2

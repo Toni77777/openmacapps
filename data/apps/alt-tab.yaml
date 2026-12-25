@@ -19,6 +19,10 @@ github:
     published_at: "2026-12-15T08:37:27Z"
   archived: false
   status: active
+icon:
+  commit: 88e404ca37221a95e5f673a865eed5a96dd0df40
+  path: resources/icons/app/app.png
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:00:38Z"
   release_tag: v11.12.0

@@ -26,6 +26,10 @@ screenshots:
     - path: docs/screencaps/sigil.png
       width: 1400
       height: 975
+icon:
+  commit: 92229b6f44ceaf5e97fe9d5f3eb0131b62cf372a
+  path: src/Resource_Files/icon/app_icons_orig/Sigil.icns
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:19:16Z"
   release_tag: 2.8.7

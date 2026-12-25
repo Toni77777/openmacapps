@@ -6,6 +6,28 @@
   width: var(--size);
   height: var(--size);
   border-radius: calc(var(--size) * 0.235);
+}
+
+/* The files leave room for a shadow: the icon fills 88% of them, as set in scripts/icons/add.mjs. */
+.icon img {
+  width: calc(var(--size) / 0.88);
+  height: calc(var(--size) / 0.88);
+  max-width: none;
+  /* Half of what is wider than the box, so that the grid does not grow and the icon is centred. */
+  margin: calc((var(--size) - var(--size) / 0.88) / 2);
+}
+
+@media (prefers-color-scheme: dark) {
+  .icon[data-dark] {
+    background: #f4f6ff;
+  }
+
+  .icon[data-dark] img {
+    scale: 0.75;
+  }
+}
+
+.drawn {
   background: linear-gradient(160deg, var(--from), var(--to));
   box-shadow:
     inset 0 1px 0 rgb(255 255 255 / 50%),
@@ -13,7 +35,7 @@
   color: var(--drawing);
 }
 
-.icon svg {
+.drawn svg {
   width: 54%;
   height: 54%;
 }

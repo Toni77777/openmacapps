@@ -29,3 +29,8 @@ github:
     published_at: "2026-12-23T19:36:33Z"
   archived: false
   status: active
+icon:
+  commit: 7b93fcdc3cb31ad947cfc61de3a3dda28f77a081
+  path: build/icon.icns
+  license: BSD-2-Clause
+  credit: Jan Hovancik

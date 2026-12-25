@@ -29,3 +29,7 @@ github:
     published_at: "2026-12-24T02:12:51Z"
   archived: false
   status: active
+icon:
+  commit: 0abc01b265f002bd78842f113a129ace460e1c41
+  path: src/data/core/icons/vnote.icns
+  license: LGPL-3.0

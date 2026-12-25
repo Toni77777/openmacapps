@@ -19,6 +19,10 @@ github:
     published_at: "2023-03-05T20:51:08Z"
   archived: false
   status: active
+icon:
+  commit: fd8cf0066620e0963f3b3ccf337cd3b7432d1032
+  path: icons/freac.svg
+  license: GPL-2.0
 bundle:
   checked_at: "2026-12-25T01:03:18Z"
   release_tag: v1.1.7

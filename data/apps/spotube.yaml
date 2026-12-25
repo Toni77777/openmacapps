@@ -19,6 +19,10 @@ github:
     published_at: "2026-12-08T03:28:41Z"
   archived: false
   status: active
+icon:
+  commit: 8fbb86ea430c663362832a790f60914e2371fe5b
+  path: composeApp/icons/stable/icon.icns
+  license: AGPL-3.0
 bundle:
   checked_at: "2026-12-25T01:10:08Z"
   release_tag: v6.2.0

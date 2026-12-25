@@ -42,3 +42,8 @@ screenshots:
     - path: Images/Spaceman_Example.png
       width: 1400
       height: 486
+icon:
+  commit: a7d74a2947e9e72008cd5547a0fadd85efd4d924
+  path: Spaceman/Assets.xcassets/AppIcon.appiconset/icon_512@2x.png
+  license: MIT
+  credit: Sasindu Jayasinghe

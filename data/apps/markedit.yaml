@@ -47,3 +47,8 @@ screenshots:
     - path: Screenshots/extensions.png
       width: 1400
       height: 1029
+icon:
+  commit: 9b4b60d554254a7de843747175d81f91423e27ac
+  path: Icon.png
+  license: MIT
+  credit: MarkEdit.app

@@ -18,6 +18,11 @@ github:
     published_at: "2026-12-03T20:47:57Z"
   archived: true
   status: abandoned
+icon:
+  commit: 268881053d9ff1321d8ea75501ef0e31fdc983d6
+  path: assets/Build/app-icon-dark-transparent.png
+  license: MIT
+  credit: Oliver Schwendener
 bundle:
   checked_at: "2026-12-25T01:11:04Z"
   release_tag: v9.29.2

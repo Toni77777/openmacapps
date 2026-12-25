@@ -17,3 +17,8 @@ github:
   last_release: null
   archived: false
   status: active
+icon:
+  commit: 878c1c96d85577adc5109424749cafb2035bdb83
+  path: browser/branding/official/firefox.icns
+  license: MPL-2.0
+  terms_url: https://www.mozilla.org/en-US/foundation/trademarks/policy/

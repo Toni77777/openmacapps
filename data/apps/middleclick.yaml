@@ -31,3 +31,7 @@ github:
     published_at: "2026-11-14T08:41:26Z"
   archived: false
   status: active
+icon:
+  commit: 46a7fe7ebaca9cf8e5998f92d46706d03807f8ae
+  path: MiddleClick/Images.xcassets/AppIcon.appiconset/icon_256p.png
+  license: GPL-3.0

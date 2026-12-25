@@ -38,3 +38,7 @@ screenshots:
     - path: screenshot.png
       width: 1400
       height: 875
+icon:
+  commit: c8deee4907933883ba2bd08f5f425844d5611efd
+  path: MeetingBar/Assets.xcassets/AppIcon.appiconset/512x512@2x.png
+  license: Apache-2.0

@@ -19,6 +19,11 @@ github:
     published_at: "2026-12-20T17:50:42Z"
   archived: false
   status: active
+icon:
+  commit: 68a1b42d24aec7af1e51564161727201598cb805
+  path: Mac/ShareExtension/icon.icns
+  license: MIT
+  credit: Brent Simmons
 bundle:
   checked_at: "2026-12-25T01:17:43Z"
   release_tag: 7.4.1

@@ -19,6 +19,10 @@ github:
     published_at: "2026-12-18T06:48:08Z"
   archived: false
   status: active
+icon:
+  commit: eb26b84238fc7087dfb5035ad2ce00c9a66de4cc
+  path: build/icon-mac.icns
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:09:40Z"
   release_tag: v1.19.2

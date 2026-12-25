@@ -32,6 +32,10 @@ screenshots:
     - path: screenshots/calendar.webp
       width: 1400
       height: 875
+icon:
+  commit: c1b76cb4f8e04be963a77c6249ce17207964c2d7
+  path: app/build/resources/mac/mailspring.icns
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:06:11Z"
   release_tag: 2.0.3

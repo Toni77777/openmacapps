@@ -18,6 +18,11 @@ github:
     published_at: "2026-12-22T15:59:32Z"
   archived: false
   status: active
+icon:
+  commit: 99ffd153f5dba60ceabbbe0da36f2db284ddbc99
+  path: assets/graphics/icons/icon.icns
+  license: MIT
+  credit: Orama Interactive and contributors
 bundle:
   checked_at: "2026-12-25T01:08:24Z"
   release_tag: v1.2.5

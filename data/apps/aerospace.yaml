@@ -19,6 +19,11 @@ github:
     published_at: "2026-12-24T21:12:40Z"
   archived: false
   status: active
+icon:
+  commit: fa7f7c087344477ddf13810760977c7b93fccb6b
+  path: resources/Assets.xcassets/AppIcon.appiconset/icon.png
+  license: MIT
+  credit: Nikita Bobko
 bundle:
   checked_at: "2026-12-25T01:00:37Z"
   release_tag: v0.23.0-Beta

@@ -19,6 +19,11 @@ github:
     published_at: "2025-10-03T10:30:47Z"
   archived: false
   status: active
+icon:
+  commit: 678bb135599c063f7fc8f0ce9d6f1e22bcb7df6b
+  path: apps/finicky/assets/Resources/finicky.icns
+  license: MIT
+  credit: John Sterling
 bundle:
   checked_at: "2026-12-25T01:03:05Z"
   release_tag: v4.2.2

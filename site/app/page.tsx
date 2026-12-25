@@ -84,7 +84,7 @@ function Icons({ entries }: { entries: Entry[] }) {
   return (
     <div className={styles.icons}>
       {entries.map((entry) => (
-        <AppIcon key={entry.id} id={entry.id} category={entry.category} />
+        <AppIcon key={entry.id} app={entry} />
       ))}
     </div>
   );
@@ -101,7 +101,7 @@ function AlternativeCard({ alternative: { product, first, others } }: { alternat
           <span>Alternative to</span> {product}
         </h3>
         <p>
-          <AppIcon id={first.id} category={first.category} />
+          <AppIcon app={first} />
           <span>
             {first.name}
             {others.length > 0 && <small>and {others.length} more</small>}

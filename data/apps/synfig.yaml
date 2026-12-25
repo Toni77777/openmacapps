@@ -18,6 +18,10 @@ github:
     published_at: "2026-03-16T08:26:12Z"
   archived: false
   status: active
+icon:
+  commit: 714deeead952312e56aa57ca4f2020d620d788d0
+  path: autobuild/osx/app-template/Contents/Resources/SynfigStudio.icns
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:10:34Z"
   release_tag: v1.5.5

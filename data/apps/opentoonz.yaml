@@ -18,6 +18,11 @@ github:
     published_at: "2026-06-19T06:16:15Z"
   archived: false
   status: active
+icon:
+  commit: 0a794c66a84aa54551275cfdc639cee933fc93fa
+  path: toonz/sources/toonz/OpenToonz.icns
+  license: BSD-3-Clause
+  credit: DWANGO Co., Ltd
 bundle:
   checked_at: "2026-12-25T01:18:04Z"
   release_tag: v1.8.0

@@ -19,6 +19,11 @@ github:
     published_at: "2026-10-29T21:29:19Z"
   archived: false
   status: active
+icon:
+  commit: 5912070309759eff37204a5046caba3c780fa4c0
+  path: build/icon.icns
+  license: BSD-3-Clause
+  credit: Haoyuan Liu
 bundle:
   checked_at: "2026-12-25T01:03:10Z"
   release_tag: v1.3.2

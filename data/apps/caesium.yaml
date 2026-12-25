@@ -17,6 +17,10 @@ github:
     published_at: "2025-05-17T12:01:31Z"
   archived: false
   status: active
+icon:
+  commit: 586552c9ec7566928ffdf05b2e58ebdabbbcc8c0
+  path: resources/icons/icon.icns
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:01:42Z"
   release_tag: v2.8.5

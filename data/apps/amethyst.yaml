@@ -19,6 +19,11 @@ github:
     published_at: "2026-11-21T21:36:24Z"
   archived: false
   status: active
+icon:
+  commit: b130b3b54ecc27b29619d4d6248e71467f571b7c
+  path: Amethyst/Images.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+  license: MIT
+  credit: Ian Ynda-Hummel
 bundle:
   checked_at: "2026-12-25T01:00:39Z"
   release_tag: v0.25.1

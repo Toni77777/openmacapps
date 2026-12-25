@@ -44,3 +44,7 @@ screenshots:
     - path: .github/pref_4.png
       width: 714
       height: 631
+icon:
+  commit: 21f88557399d53ef389e5169558684f7beee6981
+  path: MonitorControl/Assets.xcassets/AppIcon.appiconset/Icon-1024.png
+  license: MIT

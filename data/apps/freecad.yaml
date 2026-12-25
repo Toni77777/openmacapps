@@ -26,6 +26,11 @@ screenshots:
     - path: .github/images/partdesign.jpg
       width: 1400
       height: 862
+icon:
+  commit: f1fb305943948d8ca463593315b803bf82970846
+  path: package/bundle/osx/resources/freecad.icns
+  license: LGPL-2.1
+  terms_url: https://fpa.freecad.org/handbook/process/logo.html
 bundle:
   checked_at: "2026-12-25T01:15:28Z"
   release_tag: "26.3"

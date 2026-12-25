@@ -38,3 +38,8 @@ screenshots:
     - path: screenshots/tray.png
       width: 566
       height: 432
+icon:
+  commit: 8288167d8bcfd396120a005ad3528a1e73904f2a
+  path: app/build/icon.png
+  license: MIT
+  credit: Mentor Palokaj

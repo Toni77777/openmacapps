@@ -38,3 +38,8 @@ screenshots:
     - path: assets/readme/screenshot-editor.jpg
       width: 1400
       height: 954
+icon:
+  commit: cec03908f41cdf2f3463acf2eb89e61635f2d412
+  path: Branding/Shotnix.icns
+  license: MIT
+  credit: Shotnix Contributors

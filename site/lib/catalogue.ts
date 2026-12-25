@@ -6,6 +6,8 @@ export interface Entry {
   id: string;
   name: string;
   description: string;
+  /** false: the site draws an icon. */
+  hasIcon: boolean;
   /** Closed source products that do a similar job. */
   alternativeTo: string[];
   /** null: not checked yet. */
@@ -70,6 +72,7 @@ export function toEntry(app: App): Entry {
     id: app.id,
     name: app.name,
     description: app.description,
+    hasIcon: app.icon !== undefined,
     alternativeTo: app.alternative_to ?? [],
     stars: github?.stars ?? null,
     sizeBytes: bundle?.size_bytes ?? null,

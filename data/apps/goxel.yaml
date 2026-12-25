@@ -19,6 +19,10 @@ github:
     published_at: "2024-07-28T05:22:54Z"
   archived: false
   status: active
+icon:
+  commit: 33be5c8ed826105ab35746f893065e9ef00d3134
+  path: osx/goxel/goxel/Assets.xcassets/AppIcon.appiconset/1024.png
+  license: GPL-3.0
 bundle:
   checked_at: "2026-12-25T01:24:45Z"
   release_tag: v0.15.1

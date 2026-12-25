@@ -4,7 +4,7 @@ Each app is one file: `data/apps/<id>.yaml`. The file name is the app id, in low
 
 - People write `name`, `description`, `category`, `subcategory`, `repository`, `install` and, optionally, `menu_bar` and `alternative_to`.
 - Scripts write `github` and `bundle`. Leave them out of a new file. A missing section means "not checked yet".
-- A script that a person runs writes `screenshots`. See [Screenshots](#screenshots).
+- Scripts that a person runs write `icon` and `screenshots`. See [Icons](#icons) and [Screenshots](#screenshots).
 - `bundle: null` means the project publishes no ready-made build.
 
 Put versions and dates in quotes (`"13.0"`), otherwise YAML reads them as numbers and dates.
@@ -14,6 +14,12 @@ Put versions and dates in quotes (`"13.0"`), otherwise YAML reads them as number
 Every field is described in [`schema/app.schema.json`](../schema/app.schema.json). [`test/fixtures/complete.yaml`](../test/fixtures/complete.yaml) is a made-up app with every field filled in.
 
 Check your changes with `npm ci` and `npm run validate`.
+
+## Icons
+
+`icon` names the image copied from the app's repository: its commit and path, the license that covers it and, if known, the copyright holder. `terms_url` is the page where the project allows others to show its logo, if it has such rules. The copies are in [`site/public/icons`](../site/public/icons). They are not part of the public domain data in this folder, and the logos in them can be trademarks of their owners.
+
+An app without this section gets an icon that the site draws. [CONTRIBUTING.md](../CONTRIBUTING.md#add-an-icon) explains which icons qualify and how to add them.
 
 ## Screenshots
 
