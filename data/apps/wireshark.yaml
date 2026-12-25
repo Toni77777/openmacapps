@@ -17,3 +17,14 @@ github:
   last_release: null
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:20:27Z"
+  release_tag: 5.0.1
+  source_url: https://www.wireshark.org/download/osx/all-versions/Wireshark%205.0.1.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 471640296
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.4"

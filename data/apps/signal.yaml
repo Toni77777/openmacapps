@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-18T22:57:11Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:19:21Z"
+  release_tag: 8.39.3
+  source_url: https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.39.3.zip
+  runtime: electron
+  framework: Electron
+  size_bytes: 343637440
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

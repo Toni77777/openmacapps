@@ -22,3 +22,14 @@ icon:
   path: release/freedesktop/icons/scalable/apps/blender.svg
   license: GPL-2.0
   terms_url: https://www.blender.org/about/logo/
+bundle:
+  checked_at: "2026-12-25T01:12:50Z"
+  release_tag: 5.3.1
+  source_url: https://download.blender.org/release/Blender5.3/blender-5.3.1-macos-arm64.dmg
+  runtime: native
+  framework: AppKit
+  size_bytes: 982452419
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

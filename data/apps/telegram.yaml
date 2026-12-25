@@ -22,3 +22,14 @@ icon:
   path: Telegram-Mac/Assets.xcassets/AppIcon.appiconset/Logo_1024.png
   license: GPL-2.0
   terms_url: https://telegram.org/tour/screenshots
+bundle:
+  checked_at: "2026-12-25T01:19:57Z"
+  release_tag: 13.5.0
+  source_url: https://osx.telegram.org/updates/Telegram-13.5.0.283726.app.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 512936217
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

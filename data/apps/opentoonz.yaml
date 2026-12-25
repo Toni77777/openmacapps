@@ -23,3 +23,13 @@ icon:
   path: toonz/sources/toonz/OpenToonz.icns
   license: BSD-3-Clause
   credit: DWANGO Co., Ltd
+bundle:
+  checked_at: "2026-12-25T01:18:04Z"
+  release_tag: v1.8.0
+  source_url: https://github.com/opentoonz/opentoonz/releases/download/v1.8.0/OpenToonz.pkg
+  runtime: other
+  framework: Qt
+  size_bytes: 267067242
+  architectures:
+    - x86_64
+  min_macos: "10.14"

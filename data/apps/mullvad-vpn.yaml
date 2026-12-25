@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-16T13:59:33Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:17:24Z"
+  release_tag: "2026.6"
+  source_url: https://cdn.mullvad.net/app/desktop/releases/2026.6/MullvadVPN-2026.6.pkg
+  runtime: electron
+  framework: Electron
+  size_bytes: 612203668
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

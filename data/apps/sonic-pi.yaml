@@ -23,3 +23,14 @@ icon:
   commit: 68a38d07b8bd7e261e05649228f365635641b55c
   path: app/gui/images/app.icns
   license: AGPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:19:45Z"
+  release_tag: 5.1.0
+  source_url: https://sonic-pi.net/files/releases/v5.1.0/Sonic-Pi-for-Mac-arm64-v5.1.0.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 337218273
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.4"

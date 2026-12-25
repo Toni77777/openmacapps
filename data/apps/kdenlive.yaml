@@ -22,3 +22,14 @@ icon:
   path: data/icons/1024-apps-kdenlive.png
   license: LGPL-3.0
   credit: Nara Oliveira and Farid Abdelnour
+bundle:
+  checked_at: "2026-12-25T01:16:14Z"
+  release_tag: 26.12.0
+  source_url: https://cdn.download.kde.org/stable/kdenlive/26.12/macOS/kdenlive-26.12.0-arm64.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 603229500
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: 13.0.0

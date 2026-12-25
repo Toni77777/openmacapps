@@ -31,3 +31,14 @@ icon:
   commit: 8c25450e9b0d3867417c4872018b03fb30c0c85c
   path: BGMApp/BGMApp/Images.xcassets/AppIcon.appiconset/appicon_1024.png
   license: GPL-2.0
+bundle:
+  checked_at: "2026-12-25T01:12:33Z"
+  release_tag: v0.5.0
+  source_url: https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.5.0/build-artifacts-v0.5.0.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 1043596
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.13"

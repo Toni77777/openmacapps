@@ -21,3 +21,14 @@ icon:
   commit: 15160d4b87ff1c4deb0d05f7d422b36c9a1fb1e3
   path: src/app/qt/kid3.icns
   license: GPL-2.0
+bundle:
+  checked_at: "2026-12-25T01:16:19Z"
+  release_tag: 3.10.2
+  source_url: https://downloads.sourceforge.net/kid3/kid3-3.10.2-Darwin-arm64.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 84554828
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

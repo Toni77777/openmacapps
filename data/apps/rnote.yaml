@@ -23,3 +23,14 @@ icon:
   commit: 0eb3da68c800fea8c832ca666115ba15fe01b6c7
   path: crates/rnote-ui/data/icons/scalable/apps/rnote.svg
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:18:36Z"
+  release_tag: 0.14.2+239
+  source_url: https://gitlab.com/api/v4/projects/44053427/packages/generic/rnote_macos/0.14.2+239/Rnote-0.14.2+239_arm64.dmg
+  runtime: other
+  framework: GTK
+  size_bytes: 121584135
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.3"

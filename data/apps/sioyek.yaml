@@ -22,3 +22,13 @@ icon:
   commit: 2f4645da091c99f3decc7563e4fea6c495ea5aeb
   path: resources/sioyek-icon-linux.png
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:19:23Z"
+  release_tag: v2.0.0
+  source_url: https://github.com/ahrm/sioyek/releases/download/v2.0.0/sioyek-release-mac.zip
+  runtime: other
+  framework: Qt
+  size_bytes: 68608882
+  architectures:
+    - x86_64
+  min_macos: "10.15"

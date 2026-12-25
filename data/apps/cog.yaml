@@ -21,3 +21,14 @@ icon:
   commit: 35feb972683cbf1ea07f924e62116faffcc4dfc3
   path: CogAssets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
   license: GPL-2.0
+bundle:
+  checked_at: "2026-12-25T01:12:58Z"
+  release_tag: "4098"
+  source_url: https://cogcdn.cog.losno.co/Cog-35feb9726.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 142497256
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

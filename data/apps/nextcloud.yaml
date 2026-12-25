@@ -19,3 +19,14 @@ github:
     published_at: "2026-12-22T17:41:52Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:17:48Z"
+  release_tag: 35.0.7
+  source_url: https://github.com/nextcloud-releases/desktop/releases/download/v35.0.7/Nextcloud-35.0.7.pkg
+  runtime: other
+  framework: Qt
+  size_bytes: 431660134
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "13.0"

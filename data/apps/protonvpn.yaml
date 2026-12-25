@@ -19,3 +19,14 @@ github:
     published_at: "2026-11-03T08:46:28Z"
   archived: false
   status: active
+bundle:
+  checked_at: "2026-12-25T01:18:20Z"
+  release_tag: 6.5.2
+  source_url: https://vpn.protondownload.com/download/macos/6.5.2/ProtonVPN_mac_v6.5.2.dmg
+  runtime: native
+  framework: SwiftUI
+  size_bytes: 244764559
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "14.0"

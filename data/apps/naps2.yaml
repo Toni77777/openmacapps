@@ -23,3 +23,14 @@ icon:
   commit: db7a65f452ac20fd2551ace720c45fe9e3f42f09
   path: NAPS2.App.Mac/Icon.icns
   license: GPL-2.0
+bundle:
+  checked_at: "2026-12-25T01:17:26Z"
+  release_tag: v8.6.1
+  source_url: https://github.com/cyanfish/naps2/releases/download/v8.6.1/naps2-8.6.1-mac-arm64.pkg
+  runtime: native
+  framework: AppKit
+  size_bytes: 76873074
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

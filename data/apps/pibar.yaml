@@ -27,3 +27,14 @@ screenshots:
     - path: .github/screenshots.jpg
       width: 1400
       height: 563
+bundle:
+  checked_at: "2026-12-25T01:18:12Z"
+  release_tag: 1.2.1
+  source_url: https://amiantos.s3.amazonaws.com/PiBar-1.2.1.zip
+  runtime: native
+  framework: AppKit + SwiftUI
+  size_bytes: 5220327
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "15.0"

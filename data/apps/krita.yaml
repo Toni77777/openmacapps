@@ -22,3 +22,14 @@ icon:
   path: packaging/macos/KritaIcon.icns
   license: GPL-3.0
   terms_url: https://krita.org/en/posts/2013/krita-trademark-policy/
+bundle:
+  checked_at: "2026-12-25T01:16:40Z"
+  release_tag: 5.3.5
+  source_url: https://download.kde.org/stable/krita/5.3.5/krita-5.3.5-signed.dmg
+  runtime: other
+  framework: Qt
+  size_bytes: 981412649
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "10.15"

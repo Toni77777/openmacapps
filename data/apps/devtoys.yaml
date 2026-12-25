@@ -23,3 +23,14 @@ icon:
   commit: 2dbbc8aa594978d11165a0e8112243c96a277dbc
   path: assets/logo/MacOS/Stable/1024-mac.png
   license: MIT
+bundle:
+  checked_at: "2026-12-25T01:13:05Z"
+  release_tag: 2.0.9.0
+  source_url: https://github.com/DevToys-app/DevToys/releases/download/v2.0.9.0/devtoys_osx_arm64.zip
+  runtime: native
+  framework: AppKit
+  size_bytes: 146811974
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "12.0"

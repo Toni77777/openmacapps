@@ -23,3 +23,14 @@ icon:
   commit: ed85e6628fdc7a7ef305cb8c32c7075f70111abf
   path: tools/osx/rawtherapee.icns
   license: GPL-3.0
+bundle:
+  checked_at: "2026-12-25T01:18:28Z"
+  release_tag: "5.13"
+  source_url: https://github.com/RawTherapee/RawTherapee/releases/download/5.13/RawTherapee_MacOS_26.0_Universal_5.13.zip
+  runtime: other
+  framework: GTK
+  size_bytes: 368920377
+  architectures:
+    - arm64
+    - x86_64
+  min_macos: "26.0"
