@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AppCover } from "@/components/app-cover";
-import { AppFacts } from "@/components/app-facts";
 import { AppList } from "@/components/app-list";
+import { FactSheet } from "@/components/fact-sheet";
 import { SizeComparison } from "@/components/size-comparison";
 import { getApp, getAppIds } from "@/lib/apps";
 import { getEntries } from "@/lib/entries";
@@ -51,7 +51,7 @@ export default async function AppPage({ params }: PageProps<"/apps/[id]">) {
         <MainLink install={app.install} repository={app.repository} />
       </AppCover>
 
-      <AppFacts app={app} />
+      <FactSheet app={app} />
 
       {sizes.length > 0 && <SizeComparison id={app.id} apps={sizes} />}
 
