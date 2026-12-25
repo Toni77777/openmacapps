@@ -15,6 +15,7 @@ const INTERFACE_GLYPHS = [
   "hard-drive",
   "laptop",
   "cpu",
+  "star",
 ];
 
 /**

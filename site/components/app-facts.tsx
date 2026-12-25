@@ -87,7 +87,10 @@ function GitHubGroup({ github }: { github: GitHubFacts }) {
         <Detail>{release && formatDate(release.published_at)}</Detail>
       </Fact>
       <Fact name="License">{github.license ?? "Unknown to GitHub"}</Fact>
-      <Fact name="Stars">{formatInteger(github.stars)}</Fact>
+      <Fact name="Stars">
+        <Glyph name="star" className={styles.star} />
+        {formatInteger(github.stars)}
+      </Fact>
       <Fact name="Main language">{github.language ?? "None reported"}</Fact>
     </dl>
   );
