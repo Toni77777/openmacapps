@@ -3,6 +3,8 @@ description: Note-taking and to-do app that synchronises between devices.
 category: notes
 subcategory: knowledge-bases
 repository: https://github.com/laurent22/joplin
+license: AGPL-3.0
+license_url: https://github.com/laurent22/joplin/blob/651ce8ff7138a74f279f46eeff8c1295dc654fcc/LICENSE
 install:
   - method: homebrew
     cask: joplin

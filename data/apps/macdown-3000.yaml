@@ -3,6 +3,8 @@ description: Edits Markdown with a live preview. Continues the MacDown editor.
 category: notes
 subcategory: markdown-editors
 repository: https://github.com/schuyler/macdown3000
+license: MIT
+license_url: https://github.com/schuyler/macdown3000/blob/2702060b88a78951c8d7b559ab474968683ed437/LICENSE/macdown.txt
 install:
   - method: homebrew
     cask: macdown-3000

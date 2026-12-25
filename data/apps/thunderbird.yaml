@@ -3,6 +3,8 @@ description: Email client with calendars, contacts and feeds.
 category: chat
 subcategory: email
 repository: https://github.com/thunderbird/thunderbird-desktop
+license: MPL-2.0
+license_url: https://github.com/thunderbird/thunderbird-desktop/blob/0ad21b0a6011048510f59e232f83893e6963f1c8/mail/branding/thunderbird/LICENSE
 install:
   - method: homebrew
     cask: thunderbird

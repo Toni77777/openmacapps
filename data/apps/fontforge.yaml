@@ -4,6 +4,8 @@ description: Creates and edits fonts.
 category: design
 subcategory: diagrams-fonts
 repository: https://github.com/fontforge/fontforge
+license: GPL-3.0
+license_url: https://github.com/fontforge/fontforge/blob/4d63bfd93f4d19733bee79372b846d54566b461b/LICENSE
 install:
   - method: download
     url: https://github.com/fontforge/fontforge/releases/latest

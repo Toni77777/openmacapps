@@ -3,6 +3,8 @@ description: Moves and resizes windows with keyboard shortcuts and by dragging t
 category: windows-input
 subcategory: window-management
 repository: https://github.com/rxhanson/Rectangle
+license: MIT
+license_url: https://github.com/rxhanson/Rectangle/blob/79a922da41a8ecb19c5844591e19cdd90a9fb67c/LICENSE
 install:
   - method: homebrew
     cask: rectangle

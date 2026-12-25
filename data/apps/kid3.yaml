@@ -3,6 +3,8 @@ description: Edits the tags of many music files at once.
 category: audio
 subcategory: tags-conversion
 repository: https://github.com/KDE/kid3
+license: GPL-2.0
+license_url: https://github.com/KDE/kid3/blob/15160d4b87ff1c4deb0d05f7d422b36c9a1fb1e3/LICENSE
 install:
   - method: homebrew
     cask: kid3

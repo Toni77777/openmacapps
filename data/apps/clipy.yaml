@@ -4,6 +4,8 @@ category: utilities
 subcategory: clipboard-text
 menu_bar: true
 repository: https://github.com/Clipy/Clipy
+license: MIT
+license_url: https://github.com/Clipy/Clipy/blob/37127152f530025e1e448a7b6892c739c335175e/LICENSE
 install:
   - method: homebrew
     cask: clipy

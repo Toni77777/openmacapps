@@ -7,7 +7,8 @@ import { Glyph } from "./glyph";
 import { StatusMark } from "./status-mark";
 
 /** Everything that was checked about an app, with the date and the source. */
-export function FactSheet({ app: { bundle, github, repository } }: { app: App }) {
+export function FactSheet({ app }: { app: App }) {
+  const { bundle, github, repository } = app;
   return (
     <section aria-label="Facts">
       {bundle ? (
@@ -20,7 +21,7 @@ export function FactSheet({ app: { bundle, github, repository } }: { app: App })
         </p>
       )}
       {github ? (
-        <GitHubGroup github={github} />
+        <GitHubGroup app={app} github={github} />
       ) : (
         <p className={styles.missing}>GitHub data is not checked yet.</p>
       )}
@@ -71,7 +72,7 @@ function processorDetail(architectures: BundleFacts["architectures"]) {
   return architectures.includes("x86_64") ? "and Intel" : "only";
 }
 
-function GitHubGroup({ github }: { github: GitHubFacts }) {
+function GitHubGroup({ app, github }: { app: App; github: GitHubFacts }) {
   const release = github.last_release;
   return (
     <dl className={styles.more}>
@@ -86,7 +87,13 @@ function GitHubGroup({ github }: { github: GitHubFacts }) {
         {release ? release.tag : "None"}
         <Detail>{release && formatDate(release.published_at)}</Detail>
       </Fact>
-      <Fact name="License">{github.license ?? "Unknown to GitHub"}</Fact>
+      <Fact name="License">
+        {app.license ? (
+          <a href={app.license_url}>{app.license}</a>
+        ) : (
+          (github.license ?? "Unknown to GitHub")
+        )}
+      </Fact>
       <Fact name="Stars">
         <Glyph name="star" className={styles.star} />
         {formatInteger(github.stars)}

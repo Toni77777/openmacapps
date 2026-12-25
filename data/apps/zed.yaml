@@ -3,6 +3,8 @@ description: Code editor with live collaboration and AI features.
 category: developer
 subcategory: code-editors
 repository: https://github.com/zed-industries/zed
+license: GPL-3.0
+license_url: https://github.com/zed-industries/zed/blob/51241d4560e98778bbf56a645655652b45993e96/README.md
 install:
   - method: homebrew
     cask: zed

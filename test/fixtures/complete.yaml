@@ -5,6 +5,8 @@ category: tasks
 subcategory: planning
 menu_bar: true
 repository: https://github.com/example/example-app
+license: GPL-3.0 OR MPL-2.0
+license_url: https://github.com/example/example-app/blob/0123456789abcdef0123456789abcdef01234567/LICENSE
 install:
   - method: homebrew
     cask: example-app

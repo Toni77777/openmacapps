@@ -3,6 +3,8 @@ description: Scans paper documents to PDF and image files, with text recognition
 category: documents
 subcategory: pdf
 repository: https://github.com/cyanfish/naps2
+license: GPL-2.0
+license_url: https://github.com/cyanfish/naps2/blob/db7a65f452ac20fd2551ace720c45fe9e3f42f09/LICENSE
 install:
   - method: homebrew
     cask: naps2

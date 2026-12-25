@@ -3,6 +3,8 @@ description: Browses and edits MySQL and MariaDB databases.
 category: developer
 subcategory: databases
 repository: https://github.com/Sequel-Ace/Sequel-Ace
+license: MIT
+license_url: https://github.com/Sequel-Ace/Sequel-Ace/blob/d29a46b7d9483fcfbc4ee3989a71a063119bcd3a/LICENSE
 install:
   - method: homebrew
     cask: sequel-ace

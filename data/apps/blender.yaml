@@ -3,6 +3,8 @@ description: Models, animates and renders 3D scenes and edits video.
 category: 3d
 subcategory: modelling
 repository: https://github.com/blender/blender
+license: GPL-3.0
+license_url: https://github.com/blender/blender/blob/5087d6fa7c838975ab2b2cad161d607fe94ca187/README.md
 install:
   - method: homebrew
     cask: blender

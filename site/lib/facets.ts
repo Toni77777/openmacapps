@@ -29,6 +29,11 @@ export function valueLabel(facet: Facet, value: string): string {
   return VALUE_LABELS[facet][value] ?? value;
 }
 
+/** The choices that show an app. An app with two licenses is found by either of them. */
+export function facetValues(entry: Entry, facet: Facet): string[] {
+  return facet === "license" ? entry.license.split(/ (?:OR|AND) /) : [entry[facet]];
+}
+
 /** The framework when it says more than the kind of app, as in "Tauri" instead of "Other". */
 export function builtWithLabel({ runtime, framework }: Entry): string {
   const hasFramework = runtime !== "native" && runtime !== NO_BUILD;
@@ -37,7 +42,7 @@ export function builtWithLabel({ runtime, framework }: Entry): string {
 
 /** Every choice of every facet, in display order. */
 export function facetOptions(entries: readonly Entry[]): Record<Facet, Option[]> {
-  const used = (facet: Facet) => new Set<string>(entries.map((entry) => entry[facet]));
+  const used = (facet: Facet) => new Set(entries.flatMap((entry) => facetValues(entry, facet)));
   const options = (facet: Facet, values: string[]) =>
     values.map((value) => ({ value, label: valueLabel(facet, value) }));
   // These say that a fact is missing, so they are only offered when that happens.

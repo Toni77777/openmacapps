@@ -3,6 +3,8 @@ description: Web browser with its own engine, tracking protection and extensions
 category: internet
 subcategory: browsers
 repository: https://github.com/mozilla-firefox/firefox
+license: MPL-2.0
+license_url: https://github.com/mozilla-firefox/firefox/blob/76881a5ec75f46263b00a2feb9d2d513c922b342/toolkit/content/license.html.mako
 install:
   - method: homebrew
     cask: firefox

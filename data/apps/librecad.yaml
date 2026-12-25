@@ -4,6 +4,8 @@ description: Draws 2D technical plans.
 category: 3d
 subcategory: cad
 repository: https://github.com/LibreCAD/LibreCAD
+license: GPL-2.0
+license_url: https://github.com/LibreCAD/LibreCAD/blob/947d616173b6f0d674a72ba9c51b9f079083fdfa/LICENSE
 install:
   - method: download
     url: https://github.com/LibreCAD/LibreCAD/releases/latest

@@ -4,6 +4,8 @@ description: Downloads and shares files over BitTorrent, with built-in search.
 category: files
 subcategory: downloads
 repository: https://github.com/qbittorrent/qBittorrent
+license: GPL-2.0
+license_url: https://github.com/qbittorrent/qBittorrent/blob/a423f85fc6eac2907716615091979cdde6aa3d3e/COPYING
 install:
   - method: download
     url: https://www.qbittorrent.org/download

@@ -67,6 +67,10 @@ export interface App {
   /** People mainly use the app from its menu bar icon. */
   menu_bar?: true;
   repository: string;
+  /** Read by a person. Missing: GitHub identifies the license. */
+  license?: string;
+  /** Where the project states that license. */
+  license_url?: string;
   install: InstallMethod[];
   alternative_to?: string[];
   /** Missing: the site draws an icon. */

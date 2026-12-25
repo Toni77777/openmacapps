@@ -4,6 +4,8 @@ description: Produces 2D animation from scanned or digital drawings.
 category: design
 subcategory: animation
 repository: https://github.com/opentoonz/opentoonz
+license: BSD-3-Clause
+license_url: https://github.com/opentoonz/opentoonz/blob/d386ae8f8ee78ff905fbf0f79951e3811c7208e6/LICENSE.txt
 install:
   - method: download
     url: https://github.com/opentoonz/opentoonz/releases/latest

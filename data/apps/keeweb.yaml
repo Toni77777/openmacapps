@@ -3,6 +3,8 @@ description: Password manager for KeePass files, stored locally or in the cloud.
 category: security
 subcategory: passwords
 repository: https://github.com/keeweb/keeweb
+license: MIT
+license_url: https://github.com/keeweb/keeweb/blob/ad7891de92cf666400a6b4c859eeb731b0f68761/LICENSE
 install:
   - method: homebrew
     cask: keeweb

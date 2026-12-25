@@ -60,9 +60,23 @@ Open an [Add an app](https://github.com/Toni77777/openmacapps/issues/new?templat
 | `category` | yes | The one category that fits best |
 | `subcategory` | yes | The one subcategory of that category that fits best |
 | `repository` | yes | The GitHub address, without a trailing slash or `.git` |
+| `license`, `license_url` | no | The license, only if GitHub can't identify it. See [below](#license) |
 | `install` | yes | Every supported way to install the app, best one first |
 | `menu_bar` | no | `true` if people mainly use the app from its menu bar icon. Leave it out otherwise |
 | `alternative_to` | no | Closed source products that do a similar job. See [the rules](#naming-other-products) |
+
+### License
+
+GitHub usually identifies the license, and then a script fills it in. If the About box of the repository shows "View license" or no license at all, read the license file and the README and add both fields:
+
+```yaml
+license: GPL-3.0
+license_url: https://github.com/example/my-notes/blob/<commit>/LICENSE
+```
+
+- `license` is the license of the source code of the whole app, as an SPDX id. Write it as GitHub does, without `-only` or `-or-later`: `GPL-3.0`, not `GPL-3.0-or-later`.
+- Join two licenses with `OR` if people can choose, and with `AND` if parts of the app have different ones.
+- `license_url` is the file where the project says so, at the commit that you read. Press <kbd>y</kbd> on the page of the file to get that address.
 
 ### Naming other products
 

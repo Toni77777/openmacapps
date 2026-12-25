@@ -4,6 +4,8 @@ description: Creates solid 3D models from scripts.
 category: 3d
 subcategory: cad
 repository: https://github.com/openscad/openscad
+license: GPL-2.0
+license_url: https://github.com/openscad/openscad/blob/737235573b8d8b0adfb6144ebce3eab2b188abfb/COPYING
 install:
   - method: download
     url: https://www.openscad.org/

@@ -2,7 +2,7 @@
 
 Each app is one file: `data/apps/<id>.yaml`. The file name is the app id, in lowercase words joined by hyphens.
 
-- People write `name`, `description`, `category`, `subcategory`, `repository`, `install` and, optionally, `menu_bar` and `alternative_to`.
+- People write `name`, `description`, `category`, `subcategory`, `repository`, `install` and, optionally, `license` with `license_url`, `menu_bar` and `alternative_to`.
 - Scripts write `github` and `bundle`. Leave them out of a new file. A missing section means "not checked yet".
 - Scripts that a person runs write `icon` and `screenshots`. See [Icons](#icons) and [Screenshots](#screenshots).
 - `bundle: null` means the project publishes no ready-made build.

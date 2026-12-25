@@ -3,6 +3,8 @@ description: Edits and retouches images with layers, masks and filters.
 category: photo
 subcategory: editing
 repository: https://github.com/GNOME/gimp
+license: GPL-3.0
+license_url: https://github.com/GNOME/gimp/blob/aa590ebf6b1b7dc189e46f800c8a229efc1f531f/LICENSE
 install:
   - method: homebrew
     cask: gimp

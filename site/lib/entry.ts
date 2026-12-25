@@ -3,7 +3,7 @@ import type { App, Runtime, Status } from "./types.ts";
 
 /** No script has looked at the app yet. */
 export const UNCHECKED = "unchecked";
-/** GitHub was read but could not identify the license. */
+/** GitHub was read but could not identify the license, and no person has read it. */
 export const UNKNOWN = "unknown";
 export const NO_BUILD = "no-build";
 
@@ -25,7 +25,7 @@ export interface Entry {
   subcategory: string;
   isMenuBarApp: boolean;
   runtime: Runtime | typeof NO_BUILD | typeof UNCHECKED;
-  /** An SPDX id, UNKNOWN or UNCHECKED. */
+  /** SPDX ids joined by OR or AND, UNKNOWN or UNCHECKED. */
   license: string;
   status: Status | typeof UNCHECKED;
 }
@@ -45,7 +45,7 @@ export function toEntry(app: App): Entry {
     subcategory: app.subcategory,
     isMenuBarApp: app.menu_bar ?? false,
     runtime: bundle === null ? NO_BUILD : (bundle?.runtime ?? UNCHECKED),
-    license: github ? (github.license ?? UNKNOWN) : UNCHECKED,
+    license: app.license ?? (github ? (github.license ?? UNKNOWN) : UNCHECKED),
     status: github?.status ?? UNCHECKED,
   };
 }
