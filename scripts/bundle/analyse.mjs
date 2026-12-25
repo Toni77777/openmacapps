@@ -1,6 +1,6 @@
 // Works out how an unpacked .app was built. Nothing in the bundle is executed.
-import { lstatSync, readFileSync, readdirSync } from "node:fs";
-import { basename, join, relative } from "node:path";
+import { existsSync, lstatSync, readFileSync, readdirSync, realpathSync, statSync } from "node:fs";
+import { basename, join, relative, resolve, sep } from "node:path";
 import { parse, parseBinary } from "plist";
 import { readMachO } from "./macho.mjs";
 
@@ -30,6 +30,7 @@ const LINKED_TOOLKITS = [
   ["React Native", "RCTRootView"],
   ["wxWidgets", "wxEvtHandler"],
   ["Lazarus", "TCocoaW"],
+  ["JUCE", "JUCEView_"],
   ["Qt", "QGuiApplication"],
 ];
 
@@ -105,6 +106,14 @@ function detectFramework(app, entries, executable, slice) {
   return { runtime: "native", framework: links("SwiftUI") ? "SwiftUI" : null };
 }
 
+/** The declared program, if it is a path to a file elsewhere in the app. */
+function declaredPath(app, directory, declared) {
+  if (!/[/\\]/.test(declared)) return [];
+  const path = resolve(directory, declared);
+  if (!existsSync(path) || !realpathSync(path).startsWith(realpathSync(app) + sep)) return [];
+  return statSync(path).isFile() ? [path] : [];
+}
+
 /**
  * Finds the program that the app starts and its Mach-O slices. macOS ignores case in file names and
  * uses the name of the bundle if none is declared. If a script starts the app, takes the largest
@@ -113,11 +122,14 @@ function detectFramework(app, entries, executable, slice) {
 function findExecutable(app, info) {
   const directory = join(app, "Contents/MacOS");
   const files = readdirSync(directory, { withFileTypes: true }).filter((entry) => entry.isFile());
-  const wanted = basename(String(info.CFBundleExecutable || basename(app, ".app"))).toLowerCase();
+  const declared = String(info.CFBundleExecutable || basename(app, ".app"));
   const size = ({ name }) => lstatSync(join(directory, name)).size;
-  const isMain = ({ name }) => name.toLowerCase() === wanted;
-  for (const { name } of files.sort((a, b) => isMain(b) - isMain(a) || size(b) - size(a))) {
-    const executable = readFileSync(join(directory, name));
+  const isMain = ({ name }) => name.toLowerCase() === declared.toLowerCase();
+  const candidates = files
+    .sort((a, b) => isMain(b) - isMain(a) || size(b) - size(a))
+    .map(({ name }) => join(directory, name));
+  for (const path of [...declaredPath(app, directory, declared), ...candidates]) {
+    const executable = readFileSync(path);
     const slices = readMachO(executable);
     if (slices.length > 0) return { executable, slices };
   }

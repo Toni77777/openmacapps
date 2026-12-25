@@ -14,6 +14,8 @@ const INTEL = /x86[-_]?64|x64|amd64|intel/i;
 
 /** What a file name says about the architecture: "universal", "arm64", "x86_64" or null. */
 export function namedArch(name) {
+  // "Universal" next to i386 means a build for old Intel Macs.
+  if (/i386/i.test(name)) return "x86_64";
   if (/universal/i.test(name) || (ARM.test(name) && INTEL.test(name))) return "universal";
   if (ARM.test(name)) return "arm64";
   return INTEL.test(name) ? "x86_64" : null;

@@ -22,13 +22,3 @@ icon:
   commit: 65c3c60a520b22b0079eddf2917a9e058059f94c
   path: Gui/Resources/Images/natronIcon.icns
   license: GPL-2.0
-bundle:
-  checked_at: "2026-12-25T01:35:20Z"
-  release_tag: v2.5.0
-  source_url: https://github.com/NatronGitHub/Natron/releases/download/v2.5.0/Natron-2.5.0-MacOSX106-Universal-i386-x86_64.dmg
-  runtime: other
-  framework: Qt
-  size_bytes: 887427093
-  architectures:
-    - x86_64
-  min_macos: "10.6"
