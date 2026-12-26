@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://kdenlive.org/
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: GPL-3.0
-  stars: 6394
+  stars: 6407
   language: C++
-  last_commit_at: "2026-12-25T02:19:56Z"
+  last_commit_at: "2026-12-26T02:51:51Z"
   last_release: null
   archived: false
   status: active

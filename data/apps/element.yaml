@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://element.io/get-started
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: AGPL-3.0
-  stars: 13725
+  stars: 13727
   language: TypeScript
-  last_commit_at: "2026-12-25T06:32:44Z"
+  last_commit_at: "2026-12-25T15:37:29Z"
   last_release:
     tag: v1.12.38
     published_at: "2026-12-17T13:31:58Z"

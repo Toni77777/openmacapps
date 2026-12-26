@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/minbrowser/min/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: Apache-2.0
-  stars: 9302
+  stars: 9304
   language: JavaScript
   last_commit_at: "2026-12-13T20:34:24Z"
   last_release:

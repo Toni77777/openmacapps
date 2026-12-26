@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://signal.org/
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: AGPL-3.0
-  stars: 16861
+  stars: 16862
   language: TypeScript
   last_commit_at: "2026-12-17T19:26:07Z"
   last_release:

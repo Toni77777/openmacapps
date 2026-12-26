@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/alacritty/alacritty/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: Apache-2.0
-  stars: 66658
+  stars: 66678
   language: Rust
   last_commit_at: "2026-12-20T22:00:22Z"
   last_release:

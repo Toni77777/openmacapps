@@ -8,11 +8,11 @@ install:
   - method: download
     url: https://github.com/NatronGitHub/Natron/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: GPL-2.0
-  stars: 5873
+  stars: 5878
   language: C++
-  last_commit_at: "2026-12-25T10:44:37Z"
+  last_commit_at: "2026-12-26T10:19:30Z"
   last_release:
     tag: v2.5.0
     published_at: "2022-11-26T00:48:14Z"

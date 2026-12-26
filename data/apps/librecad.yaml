@@ -10,14 +10,14 @@ install:
   - method: download
     url: https://github.com/LibreCAD/LibreCAD/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: null
-  stars: 6752
+  stars: 6757
   language: C++
-  last_commit_at: "2026-12-21T20:37:56Z"
+  last_commit_at: "2026-12-25T19:40:58Z"
   last_release:
-    tag: v2.2.1.6
-    published_at: "2026-10-17T01:07:16Z"
+    tag: v2.2.1.7
+    published_at: "2026-12-25T21:34:21Z"
   archived: false
   status: active
 bundle:

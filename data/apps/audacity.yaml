@@ -11,9 +11,9 @@ install:
   - method: download
     url: https://github.com/audacity/audacity/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: null
-  stars: 19455
+  stars: 19466
   language: C++
   last_commit_at: "2026-12-24T14:31:04Z"
   last_release:

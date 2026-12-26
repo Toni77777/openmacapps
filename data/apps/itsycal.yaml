@@ -10,11 +10,11 @@ install:
   - method: download
     url: https://www.mowglii.com/itsycal/
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: MIT
   stars: 4075
   language: Objective-C
-  last_commit_at: "2026-12-02T19:19:43Z"
+  last_commit_at: "2026-12-25T21:48:02Z"
   last_release: null
   archived: false
   status: active

@@ -18,14 +18,14 @@ bundle:
     - x86_64
   min_macos: "14.0"
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: MIT
-  stars: 637
+  stars: 644
   language: Rust
-  last_commit_at: "2026-12-24T17:59:35Z"
+  last_commit_at: "2026-12-26T10:17:02Z"
   last_release:
-    tag: v1.7.5
-    published_at: "2026-12-24T19:33:25Z"
+    tag: v1.7.7
+    published_at: "2026-12-26T06:55:22Z"
   archived: false
   status: active
 icon:

@@ -10,11 +10,11 @@ install:
   - method: download
     url: https://www.qbittorrent.org/download
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: null
-  stars: 43047
+  stars: 43105
   language: C++
-  last_commit_at: "2026-12-23T08:13:37Z"
+  last_commit_at: "2026-12-26T08:40:58Z"
   last_release:
     tag: release-5.3.2
     published_at: "2026-12-24T19:59:48Z"

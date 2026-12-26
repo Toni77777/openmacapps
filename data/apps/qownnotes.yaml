@@ -19,11 +19,11 @@ bundle:
     - x86_64
   min_macos: "13.0"
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: GPL-2.0
-  stars: 6017
+  stars: 6016
   language: C++
-  last_commit_at: "2026-12-24T21:26:11Z"
+  last_commit_at: "2026-12-26T08:45:12Z"
   last_release:
     tag: v26.12.10
     published_at: "2026-12-17T19:23:09Z"

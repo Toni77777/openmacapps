@@ -11,11 +11,11 @@ install:
   - method: download
     url: https://github.com/OpenShot/openshot-qt/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: null
-  stars: 6978
+  stars: 6984
   language: Python
-  last_commit_at: "2026-12-24T02:02:47Z"
+  last_commit_at: "2026-12-25T21:04:40Z"
   last_release:
     tag: v4.3.0
     published_at: "2026-12-07T23:07:56Z"

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://www.wireshark.org/
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: GPL-2.0
-  stars: 10693
+  stars: 10705
   language: C
   last_commit_at: "2026-12-25T10:40:44Z"
   last_release: null

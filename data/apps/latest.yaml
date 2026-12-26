@@ -9,7 +9,7 @@ install:
   - method: download
     url: https://max.codes/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: GPL-3.0
   stars: 4888
   language: Swift

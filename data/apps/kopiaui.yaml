@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/kopia/kopia/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: Apache-2.0
-  stars: 15177
+  stars: 15183
   language: Go
   last_commit_at: "2026-12-23T18:43:37Z"
   last_release:

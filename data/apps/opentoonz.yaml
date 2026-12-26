@@ -10,11 +10,11 @@ install:
   - method: download
     url: https://github.com/opentoonz/opentoonz/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: null
-  stars: 8612
+  stars: 8622
   language: C++
-  last_commit_at: "2026-12-25T08:08:38Z"
+  last_commit_at: "2026-12-25T20:55:55Z"
   last_release:
     tag: v1.8.0
     published_at: "2026-06-19T06:16:15Z"

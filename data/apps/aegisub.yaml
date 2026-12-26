@@ -11,9 +11,9 @@ install:
   - method: download
     url: https://github.com/TypesettingTools/Aegisub/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: null
-  stars: 2110
+  stars: 2112
   language: C++
   last_commit_at: "2026-12-24T14:51:10Z"
   last_release:

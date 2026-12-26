@@ -11,7 +11,7 @@ install:
   - method: download
     url: https://github.com/Sequel-Ace/Sequel-Ace/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: null
   stars: 7574
   language: Objective-C

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/session-foundation/session-desktop/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: GPL-3.0
-  stars: 632
+  stars: 633
   language: TypeScript
   last_commit_at: "2026-12-21T00:12:42Z"
   last_release:

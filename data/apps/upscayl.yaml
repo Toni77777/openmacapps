@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/upscayl/upscayl/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: AGPL-3.0
-  stars: 54878
+  stars: 54951
   language: TypeScript
   last_commit_at: "2026-03-27T16:33:02Z"
   last_release:

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/yang991178/fluent-reader/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: BSD-3-Clause
-  stars: 9844
+  stars: 9845
   language: TypeScript
   last_commit_at: "2026-10-29T21:19:12Z"
   last_release:

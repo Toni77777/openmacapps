@@ -11,9 +11,9 @@ install:
   - method: download
     url: https://github.com/cyanfish/naps2/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: null
-  stars: 4967
+  stars: 4972
   language: C#
   last_commit_at: "2026-12-06T01:09:44Z"
   last_release:

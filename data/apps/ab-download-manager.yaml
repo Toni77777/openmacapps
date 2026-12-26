@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/amir1376/ab-download-manager/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: Apache-2.0
-  stars: 20059
+  stars: 20077
   language: Kotlin
   last_commit_at: "2026-12-14T07:22:29Z"
   last_release:

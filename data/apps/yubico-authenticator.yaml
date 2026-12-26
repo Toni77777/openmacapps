@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://developers.yubico.com/yubioath-flutter/
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: Apache-2.0
-  stars: 1433
+  stars: 1434
   language: Dart
   last_commit_at: "2026-12-14T11:14:50Z"
   last_release:

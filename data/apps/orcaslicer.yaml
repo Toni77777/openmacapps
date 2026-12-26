@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/OrcaSlicer/OrcaSlicer/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: AGPL-3.0
-  stars: 17051
+  stars: 17074
   language: C++
-  last_commit_at: "2026-12-24T17:20:44Z"
+  last_commit_at: "2026-12-26T03:30:26Z"
   last_release:
     tag: v2.5.4
     published_at: "2026-12-14T19:49:04Z"

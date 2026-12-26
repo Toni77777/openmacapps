@@ -11,9 +11,9 @@ install:
   - method: download
     url: https://github.com/raspberrypi/rpi-imager/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: null
-  stars: 2718
+  stars: 2720
   language: C++
   last_commit_at: "2026-12-11T14:45:27Z"
   last_release:

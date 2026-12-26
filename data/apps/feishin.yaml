@@ -7,9 +7,9 @@ install:
   - method: download
     url: https://github.com/jeffvli/feishin/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: GPL-3.0
-  stars: 10730
+  stars: 10734
   language: TypeScript
   last_commit_at: "2026-12-24T01:03:25Z"
   last_release:

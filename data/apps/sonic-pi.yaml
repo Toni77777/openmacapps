@@ -11,9 +11,9 @@ install:
   - method: download
     url: https://sonic-pi.net/
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: null
-  stars: 12355
+  stars: 12358
   language: C++
   last_commit_at: "2026-12-24T22:35:47Z"
   last_release:

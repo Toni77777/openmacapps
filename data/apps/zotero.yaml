@@ -11,9 +11,9 @@ install:
   - method: download
     url: https://www.zotero.org/
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: null
-  stars: 16296
+  stars: 16306
   language: JavaScript
   last_commit_at: "2026-12-24T03:00:34Z"
   last_release: null

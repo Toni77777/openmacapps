@@ -20,9 +20,9 @@ bundle:
     - x86_64
   min_macos: "12.3"
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: AGPL-3.0
-  stars: 8882
+  stars: 8883
   language: Swift
   last_commit_at: "2025-06-11T07:47:26Z"
   last_release:

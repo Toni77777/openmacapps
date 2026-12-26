@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://iina.io/
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: GPL-3.0
-  stars: 47683
+  stars: 47699
   language: Swift
   last_commit_at: "2026-12-23T17:43:27Z"
   last_release:

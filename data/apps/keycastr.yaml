@@ -9,7 +9,7 @@ install:
   - method: download
     url: https://github.com/keycastr/keycastr/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: BSD-3-Clause
   stars: 15236
   language: Objective-C

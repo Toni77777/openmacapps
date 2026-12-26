@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://brave.com/
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: MPL-2.0
-  stars: 24595
+  stars: 24608
   language: null
-  last_commit_at: "2026-12-25T06:33:33Z"
+  last_commit_at: "2026-12-25T16:03:49Z"
   last_release:
     tag: v1.101.68
     published_at: "2026-12-22T02:38:11Z"

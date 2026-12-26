@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/jurplel/qView/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: GPL-3.0
-  stars: 3846
+  stars: 3852
   language: C++
   last_commit_at: "2026-11-04T06:43:03Z"
   last_release:

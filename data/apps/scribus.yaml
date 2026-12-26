@@ -11,11 +11,11 @@ install:
   - method: download
     url: https://www.scribus.net/
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: null
   stars: 673
   language: C++
-  last_commit_at: "2026-12-23T15:55:55Z"
+  last_commit_at: "2026-12-25T10:43:51Z"
   last_release: null
   archived: false
   status: active

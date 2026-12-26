@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/Hammerspoon/hammerspoon/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: MIT
-  stars: 16612
+  stars: 16618
   language: Objective-C
   last_commit_at: "2026-11-22T21:43:13Z"
   last_release:

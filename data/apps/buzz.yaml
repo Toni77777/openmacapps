@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/chidiwilliams/buzz/releases/latest
 github:
-  checked_at: "2026-12-25T11:35:45Z"
+  checked_at: "2026-12-26T11:00:37Z"
   license: MIT
-  stars: 23652
+  stars: 23670
   language: Python
   last_commit_at: "2026-12-23T10:03:23Z"
   last_release:
