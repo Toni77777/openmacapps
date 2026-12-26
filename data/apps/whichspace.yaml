@@ -10,12 +10,12 @@ install:
   - method: download
     url: https://github.com/gechr/WhichSpace/releases/latest
 bundle:
-  checked_at: "2026-12-24T22:28:11Z"
-  release_tag: v1.6.0
-  source_url: https://github.com/gechr/WhichSpace/releases/download/v1.6.0/WhichSpace.zip
+  checked_at: "2026-12-26T11:46:10Z"
+  release_tag: v1.7.0
+  source_url: https://github.com/gechr/WhichSpace/releases/download/v1.7.0/WhichSpace.zip
   runtime: native
   framework: SwiftUI
-  size_bytes: 15161335
+  size_bytes: 15537730
   architectures:
     - arm64
     - x86_64

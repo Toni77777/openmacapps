@@ -21,12 +21,12 @@ github:
   archived: false
   status: active
 bundle:
-  checked_at: "2026-12-25T01:05:50Z"
-  release_tag: v2.2.1.6
-  source_url: https://github.com/LibreCAD/LibreCAD/releases/download/v2.2.1.6/LibreCAD-v2.2.1.6-arm64.dmg
+  checked_at: "2026-12-26T11:45:17Z"
+  release_tag: v2.2.1.7
+  source_url: https://github.com/LibreCAD/LibreCAD/releases/download/v2.2.1.7/LibreCAD-v2.2.1.7-arm64.dmg
   runtime: other
   framework: Qt
-  size_bytes: 287761727
+  size_bytes: 290049790
   architectures:
     - arm64
     - x86_64

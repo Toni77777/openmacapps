@@ -24,12 +24,12 @@ icon:
   path: composeApp/icons/stable/icon.icns
   license: AGPL-3.0
 bundle:
-  checked_at: "2026-12-25T01:10:08Z"
-  release_tag: v6.2.0
-  source_url: https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-macos-apple-silicon.dmg
+  checked_at: "2026-12-26T11:45:49Z"
+  release_tag: v6.3.0
+  source_url: https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-macos-apple-silicon.dmg
   runtime: other
   framework: Java
-  size_bytes: 218778771
+  size_bytes: 193306687
   architectures:
     - arm64
     - x86_64

@@ -8,12 +8,12 @@ install:
   - method: download
     url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/latest
 bundle:
-  checked_at: "2026-12-25T01:10:53Z"
-  release_tag: v0.15.1
-  source_url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.15.1/TidGi-darwin-arm64-0.15.1.zip
+  checked_at: "2026-12-26T11:46:00Z"
+  release_tag: v0.16.0
+  source_url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.16.0/TidGi-darwin-arm64-0.16.0.zip
   runtime: electron
   framework: Electron
-  size_bytes: 539867659
+  size_bytes: 539957906
   architectures:
     - arm64
     - x86_64
