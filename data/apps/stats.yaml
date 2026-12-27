@@ -21,12 +21,12 @@ github:
   archived: false
   status: active
 bundle:
-  checked_at: "2026-12-24T21:48:12Z"
-  release_tag: v3.1.5
-  source_url: https://github.com/exelban/stats/releases/download/v3.1.5/Stats.dmg
+  checked_at: "2026-12-27T11:53:41Z"
+  release_tag: v3.1.6
+  source_url: https://github.com/exelban/stats/releases/download/v3.1.6/Stats.dmg
   runtime: native
   framework: AppKit
-  size_bytes: 22209672
+  size_bytes: 22530494
   architectures:
     - arm64
     - x86_64

@@ -10,12 +10,12 @@ install:
   - method: download
     url: https://github.com/consolelabs/hidden/releases/latest
 bundle:
-  checked_at: "2026-12-24T22:27:24Z"
-  release_tag: v1.14.0
-  source_url: https://github.com/consolelabs/hidden/releases/download/v1.14.0/Hidden-Bar-macos.zip
+  checked_at: "2026-12-27T11:52:46Z"
+  release_tag: v1.15.0
+  source_url: https://github.com/consolelabs/hidden/releases/download/v1.15.0/Hidden-Bar-macos.zip
   runtime: native
   framework: AppKit
-  size_bytes: 7018209
+  size_bytes: 7643116
   architectures:
     - arm64
     - x86_64
