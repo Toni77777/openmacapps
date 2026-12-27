@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://kodi.tv/
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: GPL-2.0
-  stars: 21672
+  stars: 21681
   language: C++
-  last_commit_at: "2026-12-26T09:33:29Z"
+  last_commit_at: "2026-12-27T08:05:13Z"
   last_release:
     tag: 21.3-Omega
     published_at: "2025-10-31T17:21:33Z"

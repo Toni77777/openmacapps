@@ -19,9 +19,9 @@ bundle:
     - x86_64
   min_macos: "10.15"
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: GPL-2.0
-  stars: 15874
+  stars: 15883
   language: C++
   last_commit_at: "2026-12-24T10:38:21Z"
   last_release:

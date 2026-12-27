@@ -11,9 +11,9 @@ install:
   - method: download
     url: https://github.com/keeweb/keeweb/releases/latest
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: null
-  stars: 13060
+  stars: 13061
   language: HTML
   last_commit_at: "2026-05-08T03:29:01Z"
   last_release:

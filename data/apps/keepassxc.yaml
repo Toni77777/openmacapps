@@ -11,9 +11,9 @@ install:
   - method: download
     url: https://github.com/keepassxreboot/keepassxc/releases/latest
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: null
-  stars: 30870
+  stars: 30894
   language: C++
   last_commit_at: "2026-12-26T02:41:19Z"
   last_release:

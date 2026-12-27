@@ -9,7 +9,7 @@ install:
   - method: download
     url: https://github.com/git-up/GitUp/releases/latest
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: GPL-3.0
   stars: 12202
   language: Objective-C

@@ -11,11 +11,11 @@ install:
   - method: download
     url: https://github.com/transmission/transmission/releases/latest
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: null
-  stars: 15614
+  stars: 15626
   language: C++
-  last_commit_at: "2026-12-04T04:20:05Z"
+  last_commit_at: "2026-12-26T19:27:04Z"
   last_release:
     tag: 4.1.5
     published_at: "2026-12-08T13:42:58Z"

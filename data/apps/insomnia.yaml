@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/Kong/insomnia/releases/latest
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: Apache-2.0
-  stars: 40234
+  stars: 40235
   language: TypeScript
   last_commit_at: "2026-12-25T08:56:35Z"
   last_release:

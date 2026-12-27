@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/jgraph/drawio-desktop/releases/latest
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: GPL-3.0
-  stars: 64622
+  stars: 64631
   language: JavaScript
   last_commit_at: "2026-12-23T23:55:42Z"
   last_release:

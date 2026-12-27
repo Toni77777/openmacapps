@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/supersonic-app/supersonic/releases/latest
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: GPL-3.0
   stars: 2457
   language: Go
-  last_commit_at: "2026-12-23T17:36:48Z"
+  last_commit_at: "2026-12-27T05:15:46Z"
   last_release:
     tag: v0.22.1
     published_at: "2026-08-09T15:29:05Z"

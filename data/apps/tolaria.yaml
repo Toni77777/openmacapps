@@ -20,11 +20,11 @@ bundle:
     - x86_64
   min_macos: "10.13"
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: AGPL-3.0
   stars: 20743
   language: TypeScript
-  last_commit_at: "2026-12-26T08:20:42Z"
+  last_commit_at: "2026-12-27T10:22:10Z"
   last_release:
     tag: v2026-12-24
     published_at: "2026-12-24T10:41:35Z"

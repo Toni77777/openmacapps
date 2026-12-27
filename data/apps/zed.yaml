@@ -11,9 +11,9 @@ install:
   - method: download
     url: https://github.com/zed-industries/zed/releases/latest
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: null
-  stars: 97648
+  stars: 97694
   language: Rust
   last_commit_at: "2026-12-25T20:23:15Z"
   last_release:

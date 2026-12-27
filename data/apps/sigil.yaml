@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/Sigil-Ebook/Sigil/releases/latest
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: GPL-3.0
-  stars: 7116
+  stars: 7115
   language: C++
   last_commit_at: "2026-12-25T18:01:48Z"
   last_release:

@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/PintaProject/Pinta/releases/latest
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: MIT
-  stars: 4209
+  stars: 4212
   language: C#
-  last_commit_at: "2026-12-24T17:20:14Z"
+  last_commit_at: "2026-12-26T18:30:18Z"
   last_release:
     tag: 3.1.2
     published_at: "2026-04-02T17:27:39Z"

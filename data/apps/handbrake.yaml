@@ -11,11 +11,11 @@ install:
   - method: download
     url: https://handbrake.fr/
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: null
-  stars: 25564
+  stars: 25592
   language: C
-  last_commit_at: "2026-12-24T15:58:25Z"
+  last_commit_at: "2026-12-27T10:16:54Z"
   last_release:
     tag: 1.12.0
     published_at: "2026-12-20T19:02:19Z"

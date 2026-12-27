@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/LMMS/lmms/releases/latest
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: GPL-2.0
-  stars: 10887
+  stars: 10893
   language: C++
   last_commit_at: "2026-12-21T21:39:49Z"
   last_release:

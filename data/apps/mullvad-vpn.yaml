@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://mullvad.net/
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: GPL-3.0
-  stars: 7973
+  stars: 7979
   language: Rust
   last_commit_at: "2026-12-23T15:40:06Z"
   last_release:

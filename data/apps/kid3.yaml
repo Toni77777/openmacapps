@@ -11,9 +11,9 @@ install:
   - method: download
     url: https://kid3.kde.org/
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: null
-  stars: 221
+  stars: 222
   language: C++
   last_commit_at: "2026-12-26T02:52:08Z"
   last_release: null

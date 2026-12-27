@@ -7,7 +7,7 @@ install:
   - method: download
     url: https://www.tangentnotes.com/Download
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: Apache-2.0
   stars: 597
   language: TypeScript

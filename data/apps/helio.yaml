@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://helio.fm/
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: GPL-3.0
-  stars: 3613
+  stars: 3615
   language: C++
   last_commit_at: "2026-12-24T13:09:26Z"
   last_release: null

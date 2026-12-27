@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/SubtitleEdit/subtitleedit/releases/latest
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: MIT
-  stars: 15463
+  stars: 15473
   language: C#
-  last_commit_at: "2026-12-26T09:50:10Z"
+  last_commit_at: "2026-12-27T10:12:44Z"
   last_release:
     tag: v5.5.0
     published_at: "2026-12-19T13:11:10Z"

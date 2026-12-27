@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://www.shutterencoder.com/
 github:
-  checked_at: "2026-12-26T11:00:37Z"
+  checked_at: "2026-12-27T11:12:17Z"
   license: GPL-3.0
-  stars: 3021
+  stars: 3022
   language: Java
   last_commit_at: "2026-12-23T20:58:09Z"
   last_release:
