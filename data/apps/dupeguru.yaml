@@ -8,11 +8,11 @@ install:
   - method: download
     url: https://github.com/arsenetar/dupeguru/releases/latest
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: GPL-3.0
-  stars: 8039
+  stars: 8044
   language: Python
-  last_commit_at: "2026-12-27T06:25:52Z"
+  last_commit_at: "2026-12-28T03:25:16Z"
   last_release:
     tag: 4.3.1
     published_at: "2022-07-09T00:31:52Z"

@@ -19,14 +19,14 @@ bundle:
     - arm64
   min_macos: "15.0"
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: GPL-3.0
-  stars: 989
+  stars: 998
   language: Swift
-  last_commit_at: "2026-12-27T05:22:14Z"
+  last_commit_at: "2026-12-28T13:16:03Z"
   last_release:
-    tag: v0.12.2
-    published_at: "2026-12-27T05:43:58Z"
+    tag: v0.13.3
+    published_at: "2026-12-28T11:28:56Z"
   archived: false
   status: active
 screenshots:

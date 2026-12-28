@@ -20,9 +20,9 @@ bundle:
     - x86_64
   min_macos: "10.13"
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: GPL-3.0
-  stars: 2126
+  stars: 2127
   language: Vue
   last_commit_at: "2026-10-17T12:52:36Z"
   last_release:

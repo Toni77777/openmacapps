@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://www.tunnelblick.net/
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: GPL-2.0
-  stars: 3320
+  stars: 3321
   language: Objective-C
   last_commit_at: "2026-12-25T12:40:27Z"
   last_release:

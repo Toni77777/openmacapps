@@ -11,9 +11,9 @@ install:
   - method: download
     url: https://github.com/MacPass/MacPass/releases/latest
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: null
-  stars: 6912
+  stars: 6913
   language: Objective-C
   last_commit_at: "2026-10-29T10:07:41Z"
   last_release:

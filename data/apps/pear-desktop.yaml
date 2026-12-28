@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/pear-devs/pear-desktop/releases/latest
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: MIT
-  stars: 34307
+  stars: 34313
   language: TypeScript
-  last_commit_at: "2026-12-21T17:52:05Z"
+  last_commit_at: "2026-12-27T12:51:13Z"
   last_release:
     tag: v3.12.1
     published_at: "2026-11-15T07:44:26Z"

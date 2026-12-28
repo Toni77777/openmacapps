@@ -18,14 +18,14 @@ bundle:
     - x86_64
   min_macos: "10.13"
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: GPL-3.0
-  stars: 13171
+  stars: 13177
   language: TypeScript
-  last_commit_at: "2026-12-27T06:51:16Z"
+  last_commit_at: "2026-12-27T23:23:24Z"
   last_release:
-    tag: note-gen-v0.42.0
-    published_at: "2026-12-23T11:28:39Z"
+    tag: note-gen-v0.43.0
+    published_at: "2026-12-27T14:20:16Z"
   archived: false
   status: active
 icon:

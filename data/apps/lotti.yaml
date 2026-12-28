@@ -18,11 +18,11 @@ bundle:
     - x86_64
   min_macos: "14.0"
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: GPL-3.0
-  stars: 1219
+  stars: 1218
   language: Dart
-  last_commit_at: "2026-12-26T16:02:08Z"
+  last_commit_at: "2026-12-28T10:56:09Z"
   last_release:
     tag: 1.1.112+4502
     published_at: "2026-11-29T00:43:39Z"

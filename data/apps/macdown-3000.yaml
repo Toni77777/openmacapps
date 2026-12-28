@@ -22,11 +22,11 @@ bundle:
     - x86_64
   min_macos: "11.0"
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: null
-  stars: 543
+  stars: 544
   language: Objective-C
-  last_commit_at: "2026-12-23T07:47:00Z"
+  last_commit_at: "2026-12-28T01:03:37Z"
   last_release:
     tag: v3000.0.9
     published_at: "2026-12-21T05:01:30Z"

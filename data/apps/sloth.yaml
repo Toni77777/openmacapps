@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://sveinbjorn.org/sloth
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: BSD-3-Clause
-  stars: 9019
+  stars: 9020
   language: Objective-C
   last_commit_at: "2026-12-18T09:10:31Z"
   last_release:

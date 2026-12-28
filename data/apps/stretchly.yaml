@@ -19,9 +19,9 @@ bundle:
     - x86_64
   min_macos: "13.0"
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: BSD-2-Clause
-  stars: 6715
+  stars: 6719
   language: JavaScript
   last_commit_at: "2026-12-24T08:42:35Z"
   last_release:

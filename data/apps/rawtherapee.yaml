@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://rawtherapee.com/
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: GPL-3.0
-  stars: 4362
+  stars: 4365
   language: C++
   last_commit_at: "2026-11-29T19:36:59Z"
   last_release:

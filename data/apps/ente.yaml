@@ -9,14 +9,14 @@ install:
   - method: download
     url: https://ente.io/
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: AGPL-3.0
-  stars: 31391
+  stars: 31412
   language: Dart
-  last_commit_at: "2026-12-25T13:03:17Z"
+  last_commit_at: "2026-12-28T12:10:54Z"
   last_release:
-    tag: ente-cli-v0.4.10
-    published_at: "2026-12-23T09:35:15Z"
+    tag: photos-v1.3.73
+    published_at: "2026-12-28T12:04:16Z"
   archived: false
   status: active
 icon:

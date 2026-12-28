@@ -11,11 +11,11 @@ install:
   - method: download
     url: https://github.com/rxhanson/Rectangle/releases/latest
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: null
-  stars: 30572
+  stars: 30578
   language: Swift
-  last_commit_at: "2026-12-22T20:55:50Z"
+  last_commit_at: "2026-12-27T23:21:09Z"
   last_release:
     tag: v2.0.7
     published_at: "2026-12-22T20:50:50Z"

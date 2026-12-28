@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/johnste/finicky/releases/latest
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: MIT
-  stars: 5402
+  stars: 5405
   language: TypeScript
   last_commit_at: "2026-11-23T21:44:26Z"
   last_release:

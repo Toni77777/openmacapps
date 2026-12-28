@@ -9,14 +9,14 @@ install:
 alternative_to:
   - Adobe Lightroom
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: AGPL-3.0
-  stars: 11725
+  stars: 11755
   language: Rust
-  last_commit_at: "2026-12-27T11:10:21Z"
+  last_commit_at: "2026-12-28T12:35:22Z"
   last_release:
-    tag: v1.7.4
-    published_at: "2026-12-17T20:12:14Z"
+    tag: v1.7.5
+    published_at: "2026-12-27T14:35:26Z"
   archived: false
   status: active
 icon:

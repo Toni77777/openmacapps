@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/team-spotube/spotube/releases/latest
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: AGPL-3.0
-  stars: 51589
+  stars: 51612
   language: Kotlin
   last_commit_at: "2026-12-25T15:30:32Z"
   last_release:

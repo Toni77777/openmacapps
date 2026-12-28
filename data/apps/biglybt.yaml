@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/BiglySoftware/BiglyBT/releases/latest
 github:
-  checked_at: "2026-12-27T11:12:17Z"
+  checked_at: "2026-12-28T13:14:27Z"
   license: GPL-2.0
-  stars: 2006
+  stars: 2005
   language: Java
   last_commit_at: "2026-12-24T14:03:13Z"
   last_release:
