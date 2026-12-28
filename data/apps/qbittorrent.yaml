@@ -25,12 +25,12 @@ icon:
   path: dist/mac/qbittorrent_mac.icns
   license: GPL-3.0
 bundle:
-  checked_at: "2026-12-25T01:35:42Z"
-  release_tag: release-5.2.3
-  source_url: https://github.com/qbittorrent/qBittorrent/releases/download/release-5.2.3/qbittorrent-5.2.3_lt20.dmg
+  checked_at: "2026-12-28T14:29:05Z"
+  release_tag: release-5.3.2
+  source_url: https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent-5.3.2_lt12.dmg
   runtime: other
   framework: Qt
-  size_bytes: 104475486
+  size_bytes: 103103876
   architectures:
     - arm64
     - x86_64

@@ -9,12 +9,12 @@ install:
   - method: download
     url: https://github.com/MMFoundation/OhMyShot/releases/latest
 bundle:
-  checked_at: "2026-12-27T11:53:08Z"
-  release_tag: v0.12.2
-  source_url: https://github.com/MMFoundation/OhMyShot/releases/download/v0.12.2/OhMyShot-0.12.2.dmg
+  checked_at: "2026-12-28T14:28:50Z"
+  release_tag: v0.13.4
+  source_url: https://github.com/MMFoundation/OhMyShot/releases/download/v0.13.4/OhMyShot-0.13.4.dmg
   runtime: native
   framework: AppKit + SwiftUI
-  size_bytes: 29793603
+  size_bytes: 31265831
   architectures:
     - arm64
   min_macos: "15.0"
