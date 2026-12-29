@@ -10,12 +10,12 @@ install:
   - method: download
     url: https://github.com/jacklandrin/OnlySwitch/releases/latest
 bundle:
-  checked_at: "2026-12-27T11:53:10Z"
-  release_tag: release_3.10.2
-  source_url: https://github.com/jacklandrin/OnlySwitch/releases/download/release_3.10.2/OnlySwitch.dmg
+  checked_at: "2026-12-29T13:38:46Z"
+  release_tag: release_3.10.3
+  source_url: https://github.com/jacklandrin/OnlySwitch/releases/download/release_3.10.3/OnlySwitch.dmg
   runtime: native
   framework: SwiftUI
-  size_bytes: 95409833
+  size_bytes: 95446969
   architectures:
     - arm64
     - x86_64
