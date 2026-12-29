@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/ferdium/ferdium-app/releases/latest
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: Apache-2.0
-  stars: 4894
+  stars: 4896
   language: TypeScript
   last_commit_at: "2026-12-08T10:33:31Z"
   last_release:

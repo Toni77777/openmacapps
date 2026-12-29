@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/emuell/restic-browser/releases/latest
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: MIT
-  stars: 1349
+  stars: 1350
   language: TypeScript
   last_commit_at: "2026-03-11T08:38:05Z"
   last_release:

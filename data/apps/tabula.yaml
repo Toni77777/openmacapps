@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/tabulapdf/tabula/releases/latest
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: MIT
-  stars: 7508
+  stars: 7510
   language: CSS
   last_commit_at: "2025-03-14T14:04:33Z"
   last_release:

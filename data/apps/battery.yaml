@@ -20,9 +20,9 @@ bundle:
     - arm64
   min_macos: "10.15"
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: MIT
-  stars: 7218
+  stars: 7219
   language: Shell
   last_commit_at: "2023-02-28T11:33:39Z"
   last_release:

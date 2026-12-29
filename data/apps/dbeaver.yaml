@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://dbeaver.io/
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: Apache-2.0
-  stars: 52830
+  stars: 52839
   language: Java
-  last_commit_at: "2026-12-28T13:04:08Z"
+  last_commit_at: "2026-12-29T12:29:56Z"
   last_release:
     tag: 26.3.1
     published_at: "2026-12-20T18:45:41Z"

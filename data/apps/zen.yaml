@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/zen-browser/desktop/releases/latest
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: MPL-2.0
-  stars: 46651
+  stars: 46652
   language: C++
   last_commit_at: "2026-12-27T23:48:22Z"
   last_release:

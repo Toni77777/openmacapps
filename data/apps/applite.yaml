@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/milanvarady/Applite/releases/latest
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: MIT
-  stars: 7215
+  stars: 7218
   language: Swift
   last_commit_at: "2026-09-12T10:41:36Z"
   last_release:

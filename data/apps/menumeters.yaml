@@ -21,9 +21,9 @@ bundle:
     - x86_64
   min_macos: "12.0"
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: GPL-2.0
-  stars: 3099
+  stars: 3098
   language: Objective-C
   last_commit_at: "2026-10-28T01:21:36Z"
   last_release:

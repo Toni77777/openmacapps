@@ -8,11 +8,11 @@ install:
   - method: download
     url: https://github.com/doublecmd/doublecmd/releases/latest
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: GPL-2.0
-  stars: 4989
+  stars: 4996
   language: Pascal
-  last_commit_at: "2026-12-27T14:10:55Z"
+  last_commit_at: "2026-12-29T03:54:29Z"
   last_release:
     tag: v1.2.13
     published_at: "2026-12-26T10:29:34Z"

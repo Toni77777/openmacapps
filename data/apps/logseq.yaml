@@ -20,11 +20,11 @@ bundle:
     - x86_64
   min_macos: "12.0"
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: AGPL-3.0
-  stars: 46111
+  stars: 46114
   language: Clojure
-  last_commit_at: "2026-12-27T04:19:37Z"
+  last_commit_at: "2026-12-29T04:55:45Z"
   last_release:
     tag: 2.0.4
     published_at: "2026-12-04T15:04:03Z"

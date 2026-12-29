@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/borgbase/vorta/releases/latest
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: GPL-3.0
   stars: 2558
   language: Python
-  last_commit_at: "2026-12-25T09:58:31Z"
+  last_commit_at: "2026-12-29T07:58:17Z"
   last_release:
     tag: v0.12.3
     published_at: "2026-12-25T12:07:38Z"

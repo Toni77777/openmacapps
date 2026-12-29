@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/balena-io/etcher/releases/latest
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: Apache-2.0
-  stars: 35011
+  stars: 35026
   language: TypeScript
   last_commit_at: "2026-12-07T13:47:35Z"
   last_release:

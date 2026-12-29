@@ -10,7 +10,7 @@ install:
   - method: download
     url: https://github.com/ParetoSecurity/pareto-mac/releases/latest
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: GPL-3.0
   stars: 472
   language: Swift

@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://linearmouse.org/
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: MIT
-  stars: 7398
+  stars: 7407
   language: Swift
-  last_commit_at: "2026-12-23T02:42:07Z"
+  last_commit_at: "2026-12-29T05:21:10Z"
   last_release:
     tag: v0.14.0
     published_at: "2026-12-19T10:21:09Z"

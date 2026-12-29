@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/cryptomator/cryptomator/releases/latest
 github:
-  checked_at: "2026-12-28T13:14:27Z"
+  checked_at: "2026-12-29T12:38:59Z"
   license: GPL-3.0
-  stars: 16791
+  stars: 16796
   language: Java
   last_commit_at: "2026-12-22T06:50:05Z"
   last_release:
