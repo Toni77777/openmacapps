@@ -11,12 +11,12 @@ install:
   - method: download
     url: https://github.com/mg-chao/snow-shot/releases
 bundle:
-  checked_at: "2026-12-29T13:39:13Z"
-  release_tag: v1.9.9_snow-shot
-  source_url: https://github.com/mg-chao/snow-shot/releases/download/v1.9.9_snow-shot/snow-shot-1.9.9-macos-arm64.dmg
+  checked_at: "2026-12-30T12:56:24Z"
+  release_tag: v1.10.0_snow-shot
+  source_url: https://github.com/mg-chao/snow-shot/releases/download/v1.10.0_snow-shot/snow-shot-1.10.0-macos-arm64.dmg
   runtime: other
   framework: Qt
-  size_bytes: 132671218
+  size_bytes: 132789252
   architectures:
     - arm64
     - x86_64

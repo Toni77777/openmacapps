@@ -20,12 +20,12 @@ github:
   archived: false
   status: active
 bundle:
-  checked_at: "2026-12-25T01:24:57Z"
-  release_tag: 33.0.3
-  source_url: https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Apple.dmg
+  checked_at: "2026-12-30T12:55:51Z"
+  release_tag: 33.1.0
+  source_url: https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Apple.dmg
   runtime: other
   framework: Qt
-  size_bytes: 504093415
+  size_bytes: 504475653
   architectures:
     - arm64
     - x86_64
