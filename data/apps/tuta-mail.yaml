@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://tuta.com/
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: GPL-3.0
-  stars: 8292
+  stars: 8296
   language: TypeScript
   last_commit_at: "2026-12-28T16:04:26Z"
   last_release:

@@ -11,9 +11,9 @@ install:
 alternative_to:
   - TeamViewer
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: AGPL-3.0
-  stars: 138344
+  stars: 138582
   language: Rust
   last_commit_at: "2026-12-29T09:52:43Z"
   last_release:

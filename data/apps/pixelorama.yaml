@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/Orama-Interactive/Pixelorama/releases/latest
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: MIT
-  stars: 11627
+  stars: 11633
   language: GDScript
   last_commit_at: "2026-12-29T11:42:10Z"
   last_release:

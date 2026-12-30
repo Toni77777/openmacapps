@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/sbarex/SourceCodeSyntaxHighlight/releases/latest
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: GPL-3.0
-  stars: 4387
+  stars: 4386
   language: C++
   last_commit_at: "2026-12-18T11:47:40Z"
   last_release:

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/objective-see/LuLu/releases/latest
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: GPL-3.0
-  stars: 13971
+  stars: 13978
   language: Objective-C
   last_commit_at: "2026-12-04T06:26:39Z"
   last_release:

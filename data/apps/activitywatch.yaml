@@ -20,11 +20,11 @@ bundle:
     - x86_64
   min_macos: "12.0"
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: MPL-2.0
-  stars: 20272
+  stars: 20284
   language: Python
-  last_commit_at: "2026-12-28T21:03:40Z"
+  last_commit_at: "2026-12-30T08:04:22Z"
   last_release:
     tag: v0.14.6
     published_at: "2026-12-26T22:25:41Z"

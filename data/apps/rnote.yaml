@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://gitlab.com/dehesselle/rnote_macos/-/releases/permalink/latest
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: GPL-3.0
-  stars: 12044
+  stars: 12043
   language: Rust
-  last_commit_at: "2026-12-22T14:42:25Z"
+  last_commit_at: "2026-12-30T09:25:41Z"
   last_release:
     tag: v0.14.2
     published_at: "2026-05-01T11:07:16Z"

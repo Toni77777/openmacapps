@@ -9,14 +9,14 @@ install:
   - method: download
     url: https://obsproject.com/
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: GPL-2.0
-  stars: 81941
+  stars: 81977
   language: C
-  last_commit_at: "2026-12-23T23:53:24Z"
+  last_commit_at: "2026-12-29T22:26:38Z"
   last_release:
-    tag: 33.0.3
-    published_at: "2026-11-22T02:06:35Z"
+    tag: 33.1.0
+    published_at: "2026-12-29T23:13:14Z"
   archived: false
   status: active
 bundle:

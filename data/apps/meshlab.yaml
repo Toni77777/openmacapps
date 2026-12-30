@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/cnr-isti-vclab/meshlab/releases/latest
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: GPL-3.0
-  stars: 6040
+  stars: 6049
   language: C++
   last_commit_at: "2026-07-24T08:20:29Z"
   last_release:

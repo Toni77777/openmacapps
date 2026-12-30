@@ -22,14 +22,14 @@ bundle:
     - x86_64
   min_macos: "15.0"
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: null
-  stars: 9581
+  stars: 9687
   language: C++
-  last_commit_at: "2026-12-29T11:41:46Z"
+  last_commit_at: "2026-12-30T11:43:37Z"
   last_release:
-    tag: v1.9.9_snow-shot
-    published_at: "2026-12-28T22:55:15Z"
+    tag: v1.10.0_snow-shot
+    published_at: "2026-12-29T21:50:36Z"
   archived: false
   status: active
 icon:

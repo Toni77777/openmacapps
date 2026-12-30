@@ -20,14 +20,14 @@ bundle:
     - x86_64
   min_macos: "10.13"
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: BSD-3-Clause
-  stars: 1607
+  stars: 1609
   language: TypeScript
-  last_commit_at: "2026-12-10T04:44:24Z"
+  last_commit_at: "2026-12-30T08:27:21Z"
   last_release:
-    tag: v2.9.4
-    published_at: "2026-12-04T11:30:09Z"
+    tag: v2.9.5
+    published_at: "2026-12-30T08:47:30Z"
   archived: false
   status: active
 screenshots:

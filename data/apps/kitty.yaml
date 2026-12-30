@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/kovidgoyal/kitty/releases/latest
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: GPL-3.0
-  stars: 36271
+  stars: 36268
   language: Go
-  last_commit_at: "2026-12-29T11:54:41Z"
+  last_commit_at: "2026-12-30T10:38:31Z"
   last_release:
     tag: v0.51.1
     published_at: "2026-11-23T06:15:27Z"

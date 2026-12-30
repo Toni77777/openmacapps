@@ -7,9 +7,9 @@ install:
   - method: download
     url: https://converseen.fasterland.net/download-for-macos/
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: GPL-3.0
-  stars: 1219
+  stars: 1220
   language: C++
   last_commit_at: "2026-11-17T21:34:38Z"
   last_release:

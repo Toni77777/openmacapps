@@ -10,11 +10,11 @@ install:
   - method: download
     url: https://github.com/fontforge/fontforge/releases/latest
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: null
-  stars: 8166
+  stars: 8168
   language: C
-  last_commit_at: "2026-12-29T09:26:04Z"
+  last_commit_at: "2026-12-30T11:00:53Z"
   last_release:
     tag: "20251009"
     published_at: "2025-10-09T19:23:52Z"

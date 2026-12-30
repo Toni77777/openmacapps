@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/VSCodium/vscodium/releases/latest
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: MIT
-  stars: 34647
+  stars: 34648
   language: Shell
   last_commit_at: "2026-11-29T17:45:03Z"
   last_release:

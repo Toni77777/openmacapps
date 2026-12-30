@@ -17,7 +17,7 @@ bundle:
     - arm64
   min_macos: "13.0"
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: MIT
   stars: 197
   language: Swift

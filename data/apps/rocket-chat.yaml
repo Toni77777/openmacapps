@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/latest
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: MIT
   stars: 1709
   language: TypeScript
-  last_commit_at: "2026-12-28T23:19:16Z"
+  last_commit_at: "2026-12-30T05:27:39Z"
   last_release:
     tag: 4.20.0
     published_at: "2026-12-14T02:02:38Z"

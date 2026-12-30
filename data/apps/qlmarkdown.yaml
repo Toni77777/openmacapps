@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/sbarex/QLMarkdown/releases/latest
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: GPL-3.0
-  stars: 3858
+  stars: 3857
   language: C++
   last_commit_at: "2026-10-04T06:21:13Z"
   last_release:

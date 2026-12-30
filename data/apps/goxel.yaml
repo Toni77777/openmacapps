@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/guillaumechereau/goxel/releases/latest
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: GPL-3.0
-  stars: 3297
+  stars: 3298
   language: C++
   last_commit_at: "2026-07-26T03:18:33Z"
   last_release:

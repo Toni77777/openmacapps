@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/DevToys-app/DevToys/releases/latest
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: MIT
-  stars: 32447
+  stars: 32448
   language: C#
   last_commit_at: "2026-09-29T00:45:50Z"
   last_release:

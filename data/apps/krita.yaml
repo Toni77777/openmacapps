@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://krita.org/
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: GPL-3.0
-  stars: 11093
+  stars: 11105
   language: C++
-  last_commit_at: "2026-12-29T02:10:24Z"
+  last_commit_at: "2026-12-30T02:43:51Z"
   last_release: null
   archived: false
   status: active

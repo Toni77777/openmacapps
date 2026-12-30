@@ -10,11 +10,11 @@ install:
   - method: download
     url: https://www.openscad.org/
 github:
-  checked_at: "2026-12-29T12:38:59Z"
+  checked_at: "2026-12-30T11:56:11Z"
   license: null
-  stars: 11052
+  stars: 11077
   language: C++
-  last_commit_at: "2026-12-29T08:02:16Z"
+  last_commit_at: "2026-12-30T06:10:17Z"
   last_release:
     tag: openscad-2021.01
     published_at: "2021-02-07T00:14:34Z"
