@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/tisfeng/Easydict/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: GPL-3.0
-  stars: 15827
+  stars: 15856
   language: Swift
-  last_commit_at: "2026-12-30T09:44:28Z"
+  last_commit_at: "2026-12-30T13:21:52Z"
   last_release:
     tag: 2.30.0
     published_at: "2026-12-16T15:12:50Z"

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/lwouis/alt-tab-macos/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: GPL-3.0
-  stars: 16713
+  stars: 16714
   language: Swift
   last_commit_at: "2026-12-15T08:37:12Z"
   last_release:

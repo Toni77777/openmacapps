@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://podman-desktop.io/
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: Apache-2.0
-  stars: 8309
+  stars: 8308
   language: TypeScript
-  last_commit_at: "2026-12-30T07:33:12Z"
+  last_commit_at: "2026-12-31T09:59:15Z"
   last_release:
     tag: v1.31.0
     published_at: "2026-11-18T23:51:18Z"

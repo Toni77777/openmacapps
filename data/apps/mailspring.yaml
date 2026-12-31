@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/Foundry376/Mailspring/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: GPL-3.0
-  stars: 18157
+  stars: 18162
   language: TypeScript
   last_commit_at: "2026-12-24T00:03:17Z"
   last_release:

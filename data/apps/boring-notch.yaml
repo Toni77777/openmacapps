@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/TheBoredTeam/boring.notch/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: GPL-3.0
-  stars: 11687
+  stars: 11691
   language: Swift
   last_commit_at: "2026-10-31T15:55:35Z"
   last_release:

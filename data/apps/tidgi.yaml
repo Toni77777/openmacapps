@@ -19,14 +19,14 @@ bundle:
     - x86_64
   min_macos: "12.0"
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: MPL-2.0
   stars: 2016
   language: TypeScript
-  last_commit_at: "2026-12-30T10:59:07Z"
+  last_commit_at: "2026-12-31T07:19:23Z"
   last_release:
-    tag: v0.21.0
-    published_at: "2026-12-30T10:00:56Z"
+    tag: v0.22.0
+    published_at: "2026-12-30T21:43:06Z"
   archived: false
   status: active
 screenshots:

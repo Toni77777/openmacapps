@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/jitsi/jitsi-meet-electron/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: Apache-2.0
-  stars: 1642
+  stars: 1643
   language: TypeScript
-  last_commit_at: "2026-12-19T16:59:21Z"
+  last_commit_at: "2026-12-31T08:40:45Z"
   last_release:
     tag: v2026.12.1
     published_at: "2026-12-13T18:26:53Z"

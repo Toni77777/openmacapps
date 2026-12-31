@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/synfig/synfig/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: GPL-3.0
-  stars: 2590
+  stars: 2593
   language: C++
   last_commit_at: "2026-12-27T04:18:39Z"
   last_release:

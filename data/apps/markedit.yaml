@@ -20,11 +20,11 @@ bundle:
     - x86_64
   min_macos: "26.0"
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: MIT
-  stars: 6163
+  stars: 6166
   language: Swift
-  last_commit_at: "2026-12-30T05:07:27Z"
+  last_commit_at: "2026-12-31T10:45:10Z"
   last_release:
     tag: v1.38.0
     published_at: "2026-12-10T01:52:38Z"

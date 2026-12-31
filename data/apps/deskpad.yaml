@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/Stengo/DeskPad/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: MIT
-  stars: 7994
+  stars: 7995
   language: Swift
   last_commit_at: "2026-02-28T13:14:24Z"
   last_release:

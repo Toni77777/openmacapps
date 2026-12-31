@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/ungoogled-software/ungoogled-chromium-macos/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: BSD-3-Clause
-  stars: 740
+  stars: 741
   language: Python
   last_commit_at: "2026-12-18T22:57:39Z"
   last_release:

@@ -11,11 +11,11 @@ install:
   - method: download
     url: https://github.com/coteditor/CotEditor/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: null
-  stars: 8825
+  stars: 8829
   language: Swift
-  last_commit_at: "2026-12-29T15:01:02Z"
+  last_commit_at: "2026-12-31T08:41:00Z"
   last_release:
     tag: 7.2.1
     published_at: "2026-12-09T22:40:29Z"

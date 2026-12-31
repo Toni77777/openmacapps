@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/syncthing/syncthing-macos/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: MIT
   stars: 4122
   language: Objective-C
-  last_commit_at: "2026-12-21T18:47:13Z"
+  last_commit_at: "2026-12-31T09:53:25Z"
   last_release:
     tag: v2.2.0-1
     published_at: "2026-12-10T21:46:10Z"

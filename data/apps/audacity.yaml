@@ -11,11 +11,11 @@ install:
   - method: download
     url: https://github.com/audacity/audacity/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: null
-  stars: 19510
+  stars: 19523
   language: C++
-  last_commit_at: "2026-12-29T15:04:03Z"
+  last_commit_at: "2026-12-30T21:05:59Z"
   last_release:
     tag: Audacity-4.0.2
     published_at: "2026-11-02T10:01:34Z"

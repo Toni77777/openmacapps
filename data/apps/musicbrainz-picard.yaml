@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://picard.musicbrainz.org/
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: GPL-2.0
-  stars: 5484
+  stars: 5486
   language: Python
-  last_commit_at: "2026-12-30T01:05:43Z"
+  last_commit_at: "2026-12-31T10:46:43Z"
   last_release:
     tag: release-3.0.6
     published_at: "2026-12-01T13:11:15Z"

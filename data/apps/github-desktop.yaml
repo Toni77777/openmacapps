@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://desktop.github.com/
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: MIT
-  stars: 22316
+  stars: 22323
   language: TypeScript
-  last_commit_at: "2026-12-29T20:04:41Z"
+  last_commit_at: "2026-12-30T17:51:01Z"
   last_release:
     tag: release-4.0.1
     published_at: "2026-12-17T09:22:05Z"

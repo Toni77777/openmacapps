@@ -11,11 +11,11 @@ install:
   - method: download
     url: https://github.com/Beingpax/VoiceInk/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: null
-  stars: 7474
+  stars: 7479
   language: Swift
-  last_commit_at: "2026-12-30T11:36:26Z"
+  last_commit_at: "2026-12-31T08:29:03Z"
   last_release:
     tag: v2.31
     published_at: "2026-12-23T18:57:41Z"

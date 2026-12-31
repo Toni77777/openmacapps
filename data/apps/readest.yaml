@@ -9,14 +9,14 @@ install:
   - method: download
     url: https://github.com/readest/readest/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: AGPL-3.0
-  stars: 27939
+  stars: 27985
   language: TypeScript
-  last_commit_at: "2026-12-30T11:38:29Z"
+  last_commit_at: "2026-12-30T21:10:37Z"
   last_release:
-    tag: v0.12.26
-    published_at: "2026-11-26T18:33:38Z"
+    tag: v0.12.36
+    published_at: "2026-12-30T20:36:51Z"
   archived: false
   status: active
 screenshots:

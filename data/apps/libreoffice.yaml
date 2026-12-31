@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://www.libreoffice.org/
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: GPL-3.0
-  stars: 4863
+  stars: 4871
   language: C++
-  last_commit_at: "2026-12-30T11:35:13Z"
+  last_commit_at: "2026-12-31T09:34:41Z"
   last_release: null
   archived: false
   status: active

@@ -8,11 +8,11 @@ install:
   - method: download
     url: https://github.com/pencil2d/pencil/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: GPL-2.0
-  stars: 2005
+  stars: 2008
   language: C++
-  last_commit_at: "2026-12-28T11:25:33Z"
+  last_commit_at: "2026-12-31T10:32:32Z"
   last_release:
     tag: v0.7.2
     published_at: "2026-03-13T01:14:21Z"

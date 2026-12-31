@@ -11,11 +11,11 @@ install:
   - method: download
     url: https://www.gimp.org/
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: null
-  stars: 6696
+  stars: 6699
   language: C
-  last_commit_at: "2026-12-30T08:48:47Z"
+  last_commit_at: "2026-12-31T06:19:33Z"
   last_release: null
   archived: false
   status: active

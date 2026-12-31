@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/grishka/NearDrop/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: Unlicense
-  stars: 6391
+  stars: 6390
   language: Swift
   last_commit_at: "2026-09-19T20:40:44Z"
   last_release:

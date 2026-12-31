@@ -18,11 +18,11 @@ bundle:
     - x86_64
   min_macos: "12.0"
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: AGPL-3.0
   stars: 2180
   language: Dart
-  last_commit_at: "2026-12-28T20:08:51Z"
+  last_commit_at: "2026-12-30T19:55:50Z"
   last_release:
     tag: v2.6.5
     published_at: "2026-12-22T14:16:54Z"

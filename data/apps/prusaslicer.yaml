@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/prusa3d/PrusaSlicer/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: AGPL-3.0
-  stars: 9618
+  stars: 9620
   language: C++
   last_commit_at: "2026-12-16T10:01:39Z"
   last_release:

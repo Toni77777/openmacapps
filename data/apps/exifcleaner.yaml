@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/szTheory/exifcleaner/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: MIT
-  stars: 2991
+  stars: 2994
   language: TypeScript
   last_commit_at: "2026-11-19T18:14:12Z"
   last_release:

@@ -8,11 +8,11 @@ install:
   - method: download
     url: https://github.com/WerWolv/ImHex/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: GPL-2.0
-  stars: 56506
+  stars: 56515
   language: C++
-  last_commit_at: "2026-12-30T09:49:32Z"
+  last_commit_at: "2026-12-30T17:41:54Z"
   last_release:
     tag: v1.38.1
     published_at: "2025-12-21T18:57:18Z"

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/localsend/localsend/releases/latest
 github:
-  checked_at: "2026-12-30T11:56:11Z"
+  checked_at: "2026-12-31T12:24:37Z"
   license: Apache-2.0
-  stars: 107347
+  stars: 107546
   language: Dart
   last_commit_at: "2026-12-25T20:56:43Z"
   last_release:
