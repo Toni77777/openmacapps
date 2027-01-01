@@ -8,12 +8,12 @@ install:
   - method: download
     url: https://github.com/pbek/QOwnNotes/releases/latest
 bundle:
-  checked_at: "2026-12-27T11:53:20Z"
-  release_tag: v26.12.11
-  source_url: https://github.com/pbek/QOwnNotes/releases/download/v26.12.11/QOwnNotes.dmg
+  checked_at: "2027-01-01T13:46:34Z"
+  release_tag: v27.1.0
+  source_url: https://github.com/pbek/QOwnNotes/releases/download/v27.1.0/QOwnNotes.dmg
   runtime: other
   framework: Qt
-  size_bytes: 173503392
+  size_bytes: 178969444
   architectures:
     - arm64
     - x86_64

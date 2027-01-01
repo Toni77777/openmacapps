@@ -24,12 +24,12 @@ icon:
   path: manual/resources/logo.png
   license: GPL-3.0
 bundle:
-  checked_at: "2026-12-25T01:01:59Z"
-  release_tag: v9.21.0
-  source_url: https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-9.21.0.dmg
+  checked_at: "2027-01-01T13:45:32Z"
+  release_tag: v9.22.0
+  source_url: https://github.com/kovidgoyal/calibre/releases/download/v9.22.0/calibre-9.22.0.dmg
   runtime: other
   framework: Qt
-  size_bytes: 1482689093
+  size_bytes: 1485884211
   architectures:
     - arm64
     - x86_64

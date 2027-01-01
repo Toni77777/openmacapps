@@ -22,12 +22,12 @@ icon:
   path: setup/icons/novelwriter.svg
   license: GPL-3.0
 bundle:
-  checked_at: "2026-12-25T01:07:07Z"
-  release_tag: v26.3
-  source_url: https://github.com/saga-soft/novelWriter/releases/download/v26.3/novelwriter-26.3-aarch64.dmg
+  checked_at: "2027-01-01T13:46:19Z"
+  release_tag: v26.3.1
+  source_url: https://github.com/saga-soft/novelWriter/releases/download/v26.3.1/novelwriter-26.3.1-aarch64.dmg
   runtime: other
   framework: Qt
-  size_bytes: 79202007
+  size_bytes: 79208969
   architectures:
     - arm64
   min_macos: "15.0"
