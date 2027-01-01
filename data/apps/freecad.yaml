@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/FreeCAD/FreeCAD/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: LGPL-2.1
-  stars: 37207
+  stars: 37223
   language: C++
-  last_commit_at: "2026-12-31T12:21:46Z"
+  last_commit_at: "2027-01-01T11:43:16Z"
   last_release:
     tag: "26.3"
     published_at: "2026-12-03T15:07:52Z"

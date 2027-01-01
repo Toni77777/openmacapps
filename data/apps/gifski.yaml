@@ -7,7 +7,7 @@ install:
   - method: download
     url: https://apps.apple.com/app/id1351639930
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: MIT
   stars: 8641
   language: Swift

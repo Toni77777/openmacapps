@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://delta.chat/
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-3.0
-  stars: 1673
+  stars: 1676
   language: TypeScript
   last_commit_at: "2026-12-27T06:18:22Z"
   last_release:

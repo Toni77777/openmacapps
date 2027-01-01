@@ -21,9 +21,9 @@ bundle:
     - x86_64
   min_macos: "10.13"
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: MIT
-  stars: 7154
+  stars: 7158
   language: Objective-C
   last_commit_at: "2026-12-23T21:49:02Z"
   last_release:

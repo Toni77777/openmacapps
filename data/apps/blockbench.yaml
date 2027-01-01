@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/JannisX11/blockbench/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-3.0
-  stars: 6434
+  stars: 6439
   language: JavaScript
   last_commit_at: "2026-11-30T11:54:51Z"
   last_release:

@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/darktable-org/darktable/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-3.0
-  stars: 13897
+  stars: 13911
   language: C
   last_commit_at: "2026-12-31T10:45:38Z"
   last_release:

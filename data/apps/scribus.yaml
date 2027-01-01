@@ -11,7 +11,7 @@ install:
   - method: download
     url: https://www.scribus.net/
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: null
   stars: 673
   language: C++

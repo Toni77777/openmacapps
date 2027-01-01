@@ -20,7 +20,7 @@ bundle:
     - arm64
   min_macos: "10.15"
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: MIT
   stars: 7215
   language: Shell

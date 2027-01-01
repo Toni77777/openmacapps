@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/nukeop/nuclear/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: AGPL-3.0
-  stars: 19254
+  stars: 19260
   language: TypeScript
   last_commit_at: "2026-12-28T00:44:23Z"
   last_release:

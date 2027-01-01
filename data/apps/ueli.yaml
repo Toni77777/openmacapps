@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/oliverschwendener/ueli/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: MIT
-  stars: 4610
+  stars: 4609
   language: TypeScript
   last_commit_at: "2026-12-03T20:49:09Z"
   last_release:

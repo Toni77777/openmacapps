@@ -8,14 +8,14 @@ install:
   - method: download
     url: https://github.com/koodo-reader/koodo-reader/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: AGPL-3.0
-  stars: 29343
+  stars: 29383
   language: JavaScript
-  last_commit_at: "2026-12-31T04:02:27Z"
+  last_commit_at: "2026-12-31T22:53:17Z"
   last_release:
-    tag: v2.5.1
-    published_at: "2026-12-23T06:10:32Z"
+    tag: v2.5.2
+    published_at: "2027-01-01T01:24:03Z"
   archived: false
   status: active
 icon:

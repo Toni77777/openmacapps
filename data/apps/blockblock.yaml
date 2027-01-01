@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/objective-see/BlockBlock/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-3.0
-  stars: 904
+  stars: 907
   language: Objective-C
   last_commit_at: "2026-09-14T09:19:26Z"
   last_release:

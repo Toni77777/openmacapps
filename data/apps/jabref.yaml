@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/JabRef/jabref/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: MIT
-  stars: 5002
+  stars: 5006
   language: Java
-  last_commit_at: "2026-12-31T11:35:24Z"
+  last_commit_at: "2026-12-31T23:28:13Z"
   last_release:
     tag: v6.0
     published_at: "2026-12-14T22:45:46Z"

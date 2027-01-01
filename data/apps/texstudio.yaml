@@ -8,11 +8,11 @@ install:
   - method: download
     url: https://github.com/texstudio-org/texstudio/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-3.0
-  stars: 3764
+  stars: 3765
   language: C++
-  last_commit_at: "2026-12-31T12:26:01Z"
+  last_commit_at: "2027-01-01T09:01:24Z"
   last_release:
     tag: 4.9.10
     published_at: "2026-11-20T09:37:14Z"

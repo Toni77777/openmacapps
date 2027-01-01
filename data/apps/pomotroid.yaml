@@ -19,9 +19,9 @@ bundle:
     - x86_64
   min_macos: "10.13"
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: MIT
-  stars: 5681
+  stars: 5680
   language: Rust
   last_commit_at: "2026-10-09T22:44:23Z"
   last_release:

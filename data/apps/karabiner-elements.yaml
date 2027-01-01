@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/pqrs-org/Karabiner-Elements/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: Unlicense
-  stars: 23323
+  stars: 23326
   language: C++
   last_commit_at: "2026-12-25T12:27:36Z"
   last_release:

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://pilotmoon.com/scrollreverser/
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: Apache-2.0
-  stars: 3781
+  stars: 3780
   language: Objective-C
   last_commit_at: "2026-11-04T16:37:21Z"
   last_release:

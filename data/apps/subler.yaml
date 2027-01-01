@@ -11,7 +11,7 @@ install:
   - method: download
     url: https://github.com/SublerApp/Subler/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: null
   stars: 270
   language: Swift

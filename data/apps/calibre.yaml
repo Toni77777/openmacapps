@@ -9,14 +9,14 @@ install:
   - method: download
     url: https://calibre-ebook.com/
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-3.0
-  stars: 26923
+  stars: 26930
   language: Python
-  last_commit_at: "2026-12-31T11:42:36Z"
+  last_commit_at: "2027-01-01T12:01:35Z"
   last_release:
-    tag: v9.21.0
-    published_at: "2026-12-18T05:08:10Z"
+    tag: v9.22.0
+    published_at: "2027-01-01T06:28:36Z"
   archived: false
   status: active
 icon:

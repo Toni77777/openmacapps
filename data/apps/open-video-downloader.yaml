@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/jely2002/youtube-dl-gui/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: AGPL-3.0
-  stars: 9978
+  stars: 9986
   language: Rust
   last_commit_at: "2026-08-01T05:14:46Z"
   last_release:

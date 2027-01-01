@@ -9,7 +9,7 @@ install:
   - method: download
     url: https://github.com/MaddTheSane/Simple-Comic/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: MIT
   stars: 350
   language: Objective-C

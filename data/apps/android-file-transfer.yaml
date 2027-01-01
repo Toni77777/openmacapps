@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/whoozle/android-file-transfer-linux/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: LGPL-2.1
-  stars: 1717
+  stars: 1716
   language: C++
   last_commit_at: "2026-11-19T17:04:23Z"
   last_release:

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/ganeshrvel/openmtp/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: MIT
-  stars: 7981
+  stars: 7987
   language: JavaScript
   last_commit_at: "2026-09-23T07:45:43Z"
   last_release:

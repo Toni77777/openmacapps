@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/rancher-sandbox/rancher-desktop/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: Apache-2.0
-  stars: 7453
+  stars: 7454
   language: TypeScript
-  last_commit_at: "2026-12-31T00:06:22Z"
+  last_commit_at: "2027-01-01T11:00:06Z"
   last_release:
     tag: v1.25.0
     published_at: "2026-11-05T23:41:36Z"

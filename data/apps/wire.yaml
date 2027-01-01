@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/wireapp/wire-desktop/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-3.0
-  stars: 1131
+  stars: 1130
   language: TypeScript
   last_commit_at: "2026-12-21T07:32:38Z"
   last_release:

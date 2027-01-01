@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://www.videolan.org/vlc/
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-2.0
-  stars: 21026
+  stars: 21040
   language: C
-  last_commit_at: "2026-12-31T11:45:01Z"
+  last_commit_at: "2027-01-01T12:09:20Z"
   last_release: null
   archived: false
   status: active

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/PintaProject/Pinta/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: MIT
-  stars: 4218
+  stars: 4221
   language: C#
   last_commit_at: "2026-12-26T18:30:18Z"
   last_release:

@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/edde746/plezy/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-3.0
-  stars: 4522
+  stars: 4531
   language: Dart
   last_commit_at: "2026-11-23T19:57:33Z"
   last_release:

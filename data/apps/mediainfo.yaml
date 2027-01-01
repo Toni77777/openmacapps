@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://mediaarea.net/en/MediaInfo
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: BSD-2-Clause
-  stars: 2124
+  stars: 2125
   language: C++
   last_commit_at: "2026-12-30T01:30:23Z"
   last_release:

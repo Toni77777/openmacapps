@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://github.com/mltframework/shotcut/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-3.0
-  stars: 16120
+  stars: 16130
   language: C++
-  last_commit_at: "2026-12-31T06:33:46Z"
+  last_commit_at: "2026-12-31T18:34:33Z"
   last_release:
     tag: v26.11.15
     published_at: "2026-11-16T21:01:18Z"

@@ -9,11 +9,11 @@ install:
   - method: download
     url: https://ente.io/
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: AGPL-3.0
-  stars: 31504
+  stars: 31521
   language: Dart
-  last_commit_at: "2026-12-31T11:43:38Z"
+  last_commit_at: "2027-01-01T12:48:47Z"
   last_release:
     tag: photos-v1.3.73
     published_at: "2026-12-28T12:04:16Z"

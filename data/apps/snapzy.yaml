@@ -23,11 +23,11 @@ bundle:
     - x86_64
   min_macos: "13.0"
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: BSD-3-Clause
-  stars: 3834
+  stars: 3838
   language: Swift
-  last_commit_at: "2026-12-30T04:38:54Z"
+  last_commit_at: "2027-01-01T04:57:16Z"
   last_release:
     tag: v2.3.4
     published_at: "2026-12-16T14:33:32Z"

@@ -8,7 +8,7 @@ install:
   - method: download
     url: https://github.com/hydrogen-music/hydrogen/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-2.0
   stars: 1393
   language: C++

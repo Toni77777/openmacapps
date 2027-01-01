@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/ONLYOFFICE/DesktopEditors/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: AGPL-3.0
-  stars: 6102
+  stars: 6106
   language: null
   last_commit_at: "2026-11-13T11:10:27Z"
   last_release:

@@ -8,9 +8,9 @@ install:
   - method: download
     url: https://github.com/flameshot-org/flameshot/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-3.0
-  stars: 32052
+  stars: 32062
   language: C++
   last_commit_at: "2026-12-28T11:56:55Z"
   last_release:

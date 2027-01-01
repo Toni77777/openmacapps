@@ -7,9 +7,9 @@ install:
   - method: download
     url: https://github.com/LibreSprite/LibreSprite/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-2.0
-  stars: 9134
+  stars: 9136
   language: C++
   last_commit_at: "2026-12-25T13:54:58Z"
   last_release:

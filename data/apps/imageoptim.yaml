@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://imageoptim.com/mac
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-2.0
-  stars: 10071
+  stars: 10072
   language: HTML
   last_commit_at: "2026-07-13T18:27:49Z"
   last_release: null

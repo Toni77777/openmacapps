@@ -9,7 +9,7 @@ install:
   - method: download
     url: https://github.com/objective-see/RansomWhere/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: GPL-3.0
   stars: 137
   language: Objective-C

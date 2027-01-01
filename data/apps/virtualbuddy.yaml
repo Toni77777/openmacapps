@@ -9,9 +9,9 @@ install:
   - method: download
     url: https://github.com/insidegui/VirtualBuddy/releases/latest
 github:
-  checked_at: "2026-12-31T12:24:37Z"
+  checked_at: "2027-01-01T12:53:12Z"
   license: BSD-2-Clause
-  stars: 9266
+  stars: 9270
   language: Swift
   last_commit_at: "2026-12-23T19:30:19Z"
   last_release:
